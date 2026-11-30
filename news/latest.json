@@ -1,25 +1,75 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-11-29",
-  "generated_at_utc": "2026-11-29T15:57:17Z",
+  "digest_date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T19:52:24Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "LlamaIndex išleido OCRia-nano-1: 8,1M parametrų OCR modelį, skirtą procesoriams",
-      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-      "published_iso": "2026-11-29T05:22:39Z",
-      "published_lt": "2026-11-29 05:22 UTC",
-      "summary": "„LlamaIndex“ išleido OCRia-nano-1, 8,1 mln. parametrų atvirojo svorio OCR modelį, kuris veikia „LiteParse“ procesoriaus viduje. Jis skaito tekstą, atkuria lenteles ir atkuria išdėstymą, sulaukdamas 59,2 balo ParseBench-2 esant 426 ms puslapyje.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-01-llamaindex-isleido-ocria-nano-1-8-1m-parametru-ocr-model.svg",
+      "title": "4 years of ChatGPT",
+      "link": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "published_iso": "2026-11-30T18:46:13Z",
+      "published_lt": "2026-11-30 18:46 UTC",
+      "summary": "Santrauka nepateikta saltinyje.",
+      "source": "OpenAI",
+      "source_image_url": "https://i4.ytimg.com/vi/S01Brt-Svdw/hqdefault.jpg",
+      "image_url": "generated-images/2026-11-30-01-4-years-of-chatgpt.svg",
+      "kind": "video",
+      "video_id": "S01Brt-Svdw",
+      "bullets_lt": [
+        "Santrauka nepateikta saltinyje."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=S01Brt-Svdw",
+        "try_url": "https://www.youtube.com/watch?v=S01Brt-Svdw"
+      }
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published_iso": "2026-11-30T15:00:00Z",
+      "published_lt": "2026-11-30 15:00 UTC",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-11-30-02-we-re-rolling-out-a-new-model-training-control-for-searc.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„LlamaIndex“ išleido OCRia-nano-1, 8,1 mln.",
-        "parametrų atvirojo svorio OCR modelį, kuris veikia „LiteParse“ procesoriaus viduje.",
-        "Jis skaito tekstą, atkuria lenteles ir atkuria išdėstymą, sulaukdamas 59,2 balo ParseBench-2 esant 426 ms puslapyje.",
+        "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738"
+      }
+    },
+    {
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "published_iso": "2026-11-29T05:22:39Z",
+      "published_lt": "2026-11-29 05:22 UTC",
+      "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-11-30-03-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-mode.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU.",
+        "It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -36,19 +86,19 @@
       }
     },
     {
-      "title": "Kvantinė gravitacija, GTA 6 nulaužtas, VP prieš VNP, Claude'as tampa kvailas, GLM 5.4: AI NAUJIENOS",
+      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
       "link": "https://www.youtube.com/watch?v=QiSvwja6nkA",
       "published_iso": "2026-11-29T03:30:05Z",
       "published_lt": "2026-11-29 03:30 UTC",
-      "summary": "DIDELĖS AI NAUJIENOS: GTA 6 dekompiliuotas, fizikos proveržis, VP prieš VNP, Claude Opus sabotažas, GLM 5.4 ir kt. Ačiū mūsų rėmėjui Lumai.",
+      "summary": "HUGE AI NEWS: GTA 6 decompiled, physics breakthrough, VP vs VNP, Claude Opus sabotage, GLM 5.4 & more. Thanks to our sponsor Luma.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/QiSvwja6nkA/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-29-02-kvantine-gravitacija-gta-6-nulauztas-vp-pries-vnp-claude.svg",
+      "image_url": "generated-images/2026-11-30-04-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb.svg",
       "kind": "video",
       "video_id": "QiSvwja6nkA",
       "bullets_lt": [
-        "DIDELĖS AI NAUJIENOS: GTA 6 dekompiliuotas, fizikos proveržis, VP prieš VNP, Claude Opus sabotažas, GLM 5.4 ir kt.",
-        "Ačiū mūsų rėmėjui Lumai."
+        "HUGE AI NEWS: GTA 6 decompiled, physics breakthrough, VP vs VNP, Claude Opus sabotage, GLM 5.4 & more.",
+        "Thanks to our sponsor Luma."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -62,19 +112,19 @@
       }
     },
     {
-      "title": "„Ant Group“ išleido „LingSante-3.1-flash“: atviro svorio „MoE“ modelį su 560 B iš viso parametrų ir 25 B aktyvinimų kiekvienam žetonui",
+      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
       "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
       "published_iso": "2026-11-28T09:45:33Z",
       "published_lt": "2026-11-28 09:45 UTC",
-      "summary": "Ant Group Afu komanda atviro kodo LingSante-3.1-flash, 560B parametrų MoE medicinos AI modelis su 25B aktyviais parametrais, 1M žetono kontekstu ir MIT licencija. Jis užima pirmąją vietą tarp atvirų modelių InclusionMed.",
+      "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/11/image-150x150.jpeg",
-      "image_url": "generated-images/2026-11-29-03-ant-group-isleido-lingsante-3-1-flash-atviro-svorio-moe-.svg",
+      "image_url": "generated-images/2026-11-30-05-ant-group-releases-lingsante-3-1-flash-an-open-weight-mo.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Ant Group Afu komanda atviro kodo LingSante-3.1-flash, 560B parametrų MoE medicinos AI modelis su 25B aktyviais parametrais, 1M žetono kontekstu ir MIT licencija.",
-        "Jis užima pirmąją vietą tarp atvirų modelių InclusionMed.",
+        "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license.",
+        "It ranks first among open models on InclusionMed.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
@@ -90,18 +140,18 @@
       }
     },
     {
-      "title": "Naujasis „DeepMind“ AI ką tik pakeitė AI lenktynes",
+      "title": "DeepMind’s New AI Just Changed The AI Race",
       "link": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "published_iso": "2026-11-27T08:42:30Z",
       "published_lt": "2026-11-27 08:42 UTC",
-      "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Saugos ataskaitą galite rasti čia: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Atskiriamas subsurface sklaidantis popierius: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scatteri",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scatteri",
       "source": "Two Minute Papers",
       "source_image_url": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-29-04-naujasis-deepmind-ai-ka-tik-pakeite-ai-lenktynes.svg",
+      "image_url": "generated-images/2026-11-30-06-deepmind-s-new-ai-just-changed-the-ai-race.svg",
       "kind": "video",
       "video_id": "u6UYsl-KEoc",
       "bullets_lt": [
-        "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Saugos ataskaitą galite rasti čia: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Atskiriamas subsurface sklaidantis popierius: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scatteri.",
+        "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scatteri.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai."
       ],
       "practical": {
@@ -116,19 +166,18 @@
       }
     },
     {
-      "title": "Nexos.ai AI pritaikymo platforma suteikia daugiau nei 200 modelių po vienu AI šliuzu su biudžeto apribojimais ir integruotu valdymu",
+      "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
       "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
       "published_iso": "2026-11-27T03:43:35Z",
       "published_lt": "2026-11-27 03:43 UTC",
-      "summary": "Nexos.ai AI priėmimo platforma pateikia 200 ir daugiau modelių už vieno AI šliuzo, su biudžeto ribomis ir integruotu valdymu. Post nexos.ai AI pritaikymo platforma suteikia daugiau nei 200 modelių už vieną AI šliuzą su biudžeto apribojimais ir valdymu, pirmą kartą pasirodė MarkTechPost .",
+      "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-05-nexos-ai-ai-pritaikymo-platforma-suteikia-daugiau-nei-20.svg",
+      "image_url": "generated-images/2026-11-30-07-nexos-ai-ai-adoption-platform-puts-200-models-behind-one.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Nexos.ai AI priėmimo platforma pateikia 200 ir daugiau modelių už vieno AI šliuzo, su biudžeto ribomis ir integruotu valdymu.",
-        "Post nexos.ai AI pritaikymo platforma suteikia daugiau nei 200 modelių už vieną AI šliuzą su biudžeto apribojimais ir valdymu, pirmą kartą pasirodė MarkTechPost .",
+        "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai."
       ],
@@ -136,7 +185,7 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Redaktoriai renkasi Agentišką AI Dirbtinio intelekto AI infrastruktūros technologiją AI Shorts Programos Įmonių AI kūrėjams Kalbos modelis Didelių kalbų modelis Mašininis mokymasis Nauji leidimai Reklamuoja remiamus d...",
+        "online_limitai": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and go...",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -144,19 +193,19 @@
       }
     },
     {
-      "title": "Tencent atvirojo kodo DFly2: spekuliacinis dekodavimas, kuris pakartotinai naudoja taikinio nedidelę KV talpyklą",
+      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
       "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
       "published_iso": "2026-11-27T03:31:30Z",
       "published_lt": "2026-11-27 03:31 UTC",
-      "summary": "Tencent atvirojo kodo DFly2, spekuliatyvus dekodavimo rengėjas, skirtas mažai dėmesio skiriantiems LLM. Kiekvienas juodraščio sluoksnis pakartotinai naudoja tikslo KV talpyklą ir geriausius k indeksavimo rinkinius, nepridedamas juodraščio KV atminties ir padidindamas 64K aptarnavimo pralaidumą iki 81%.",
+      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-06-tencent-atvirojo-kodo-dfly2-spekuliacinis-dekodavimas-ku.svg",
+      "image_url": "generated-images/2026-11-30-08-tencent-open-sources-dfly2-speculative-decoding-that-reu.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Tencent atvirojo kodo DFly2, spekuliatyvus dekodavimo rengėjas, skirtas mažai dėmesio skiriantiems LLM.",
-        "Kiekvienas juodraščio sluoksnis pakartotinai naudoja tikslo KV talpyklą ir geriausius k indeksavimo rinkinius, nepridedamas juodraščio KV atminties ir padidindamas 64K aptarnavimo pralaidumą iki 81%.",
+        "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs.",
+        "Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
@@ -164,7 +213,7 @@
         "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Spekuliaciniam dekodavimui naudojamas mažas braižytojas, kad pasiūlytų žetonus.",
+        "online_limitai": "Speculative decoding uses a small drafter to propose tokens.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -172,74 +221,49 @@
       }
     },
     {
-      "title": "„Sakana AI“ išleido „Namazu Small“, 30B modelį, pastatytą ant „Nemotron 3 Nano“",
+      "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
       "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
       "published_iso": "2026-11-26T22:06:40Z",
       "published_lt": "2026-11-26 22:06 UTC",
-      "summary": "Sakana AI išleido Sakana Namazu Small, 30B-A3B samprotavimo modelį, sukurtą NVIDIA Nemotron 3 Nano. 25 etalonų vidurkis yra 60,1, o 120B Nemotron 3 Super yra 56,2. The post Sakana AI išleido Namazu Small, 30B modelį, pastatytą ant Nemotron 3 Nano appeared first on MarkTechPost.",
+      "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-07-sakana-ai-isleido-namazu-small-30b-modeli-pastatyta-ant-.svg",
+      "image_url": "generated-images/2026-11-30-09-sakana-ai-releases-namazu-small-a-30b-model-built-on-nem.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Sakana AI išleido Sakana Namazu Small, 30B-A3B samprotavimo modelį, sukurtą NVIDIA Nemotron 3 Nano.",
-        "25 etalonų vidurkis yra 60,1, o 120B Nemotron 3 Super yra 56,2.",
-        "The post Sakana AI išleido Namazu Small, 30B modelį, pastatytą ant Nemotron 3 Nano appeared first on MarkTechPost.",
+        "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano.",
+        "It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2.",
+        "The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
         "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "NVIDIA pateikia 30B iš viso ir 3B aktyvių parametrų, o kontekste - iki 1M žetonų.",
+        "online_limitai": "NVIDIA lists it at 30B total and 3B active parameters , with context up to 1M tokens.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
         "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
-      "title": "Jūs turėjote mus „Deployed“.",
-      "link": "https://www.youtube.com/watch?v=C6DENY3rgqg",
-      "published_iso": "2026-11-25T23:50:43Z",
-      "published_lt": "2026-11-25 23:50 UTC",
-      "summary": "❤️ Esame dėkingi savo klientams ir viskam, ką kuriame kartu. Dėkojame, kad pasitikite mumis ir dalinatės tuo, ką išmokote.",
-      "source": "OpenAI",
-      "source_image_url": "https://i4.ytimg.com/vi/C6DENY3rgqg/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-29-08-jus-turejote-mus-deployed.svg",
-      "kind": "video",
-      "video_id": "C6DENY3rgqg",
-      "bullets_lt": [
-        "❤️ Esame dėkingi savo klientams ir viskam, ką kuriame kartu.",
-        "Dėkojame, kad pasitikite mumis ir dalinatės tuo, ką išmokote."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=C6DENY3rgqg",
-        "try_url": "https://www.youtube.com/watch?v=C6DENY3rgqg"
-      }
-    },
-    {
-      "title": "„ByteDance Researchers“ atvirojo kodo laminatas, asinchroninio sustiprinimo mokymosi RL pomokymo sistema",
+      "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
       "link": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
       "published_iso": "2026-11-25T05:42:05Z",
       "published_lt": "2026-11-25 05:42 UTC",
-      "summary": "„Laminar“ yra atvirojo kodo asinchroninė RL sistema po treniruotės, sukurta HKU ir „ByteDance Seed“ tyrėjų. Jis atsieja treniruočių, treniruočių ir svorio sinchronizavimą ir padidino Qwen3-Coder-30B-A3B iki 52,2 % SWE-bench Verified.",
+      "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-09-bytedance-researchers-atvirojo-kodo-laminatas-asinchroni.svg",
+      "image_url": "generated-images/2026-11-30-10-bytedance-researchers-open-sources-laminar-an-async-rein.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Laminar“ yra atvirojo kodo asinchroninė RL sistema po treniruotės, sukurta HKU ir „ByteDance Seed“ tyrėjų.",
-        "Jis atsieja treniruočių, treniruočių ir svorio sinchronizavimą ir padidino Qwen3-Coder-30B-A3B iki 52,2 % SWE-bench Verified.",
+        "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers.",
+        "It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified.",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -256,18 +280,18 @@
       }
     },
     {
-      "title": "Susipažinkite su „Facebook“ savo algoritmu: kaip „Meta“ paprastos kalbos nuostatas paverčia reitingu",
+      "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
       "link": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
       "published_iso": "2026-11-24T23:06:17Z",
       "published_lt": "2026-11-24 23:06 UTC",
-      "summary": "„Meta“ inžinierių komanda paaiškina, kaip „Facebook“ jūsų algoritmas paprastosios kalbos pomėgius paverčia sklaidos kanalo ir ritinių reitingavimo signalais, naudodamas LLM patvirtinimą, 4 paieškos šaltinius, sluoksniuotą filtravimą ir tiksliai sureguliuotą LLM pervertinimo priemonę.",
+      "summary": "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-10-susipazinkite-su-facebook-savo-algoritmu-kaip-meta-papra.svg",
+      "image_url": "generated-images/2026-11-30-11-meet-facebook-s-your-algorithm-how-meta-turns-plain-lang.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Meta“ inžinierių komanda paaiškina, kaip „Facebook“ jūsų algoritmas paprastosios kalbos pomėgius paverčia sklaidos kanalo ir ritinių reitingavimo signalais, naudodamas LLM patvirtinimą, 4 paieškos šaltinius, sluoksniuotą filtravimą ir tiksliai sureguliuotą LLM pervertinimo priemonę.",
+        "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker.",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
@@ -283,18 +307,18 @@
       }
     },
     {
-      "title": "Kaip Dvyniai keičia žaidimą Golden State organizacijai ir gerbėjams.",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "published_iso": "2026-11-24T16:00:00Z",
       "published_lt": "2026-11-24 16:00 UTC",
-      "summary": "„Google Gemini“ bendradarbiauja su Golden State, kad pagerintų gerbėjų patirtį ir verslo operacijas „Warriors“, „Valkyries“ ir „Chase Center“.",
+      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-11-29-11-kaip-dvyniai-keicia-zaidima-golden-state-organizacijai-i.svg",
+      "image_url": "generated-images/2026-11-30-12-how-gemini-is-changing-the-game-for-golden-state-s-organ.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google Gemini“ bendradarbiauja su Golden State, kad pagerintų gerbėjų patirtį ir verslo operacijas „Warriors“, „Valkyries“ ir „Chase Center“.",
+        "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -306,35 +330,6 @@
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738",
         "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738"
-      }
-    },
-    {
-      "title": "„OpenAI“ ir „Cisco“ išleidžia „Shirudo“: atvirojo kodo „Linux“ vykdymo laiką, leidžiantį agentams apginti sistemas be prastovos",
-      "link": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
-      "published_iso": "2026-11-24T14:16:53Z",
-      "published_lt": "2026-11-24 14:16 UTC",
-      "summary": "„OpenAI“ ir „Cisco“ išleido „Shirudo“, išankstinio leidimo, BSD licencijuotą „eBPF“ vykdymo laiką, skirtą „Linux“. AI agentai rašo pasirašytus „skydus“, kurie blokuoja išnaudojimo kelius veikiančiose sistemose, o komandos išbando ir išleidžia tikrus pataisymus.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-11-29-12-openai-ir-cisco-isleidzia-shirudo-atvirojo-kodo-linux-vy.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„OpenAI“ ir „Cisco“ išleido „Shirudo“, išankstinio leidimo, BSD licencijuotą „eBPF“ vykdymo laiką, skirtą „Linux“.",
-        "AI agentai rašo pasirašytus „skydus“, kurie blokuoja išnaudojimo kelius veikiančiose sistemose, o komandos išbando ir išleidžia tikrus pataisymus.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Skydai blokuoja pažeidžiamą elgesį, o teisėtų užklausų srautas tęsiasi.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     }
   ]
