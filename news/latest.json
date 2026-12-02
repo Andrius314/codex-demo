@@ -1,23 +1,24 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T19:52:24Z",
+  "digest_date": "2026-12-02",
+  "generated_at_utc": "2026-12-02T03:50:37Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "4 years of ChatGPT",
-      "link": "https://www.youtube.com/watch?v=S01Brt-Svdw",
-      "published_iso": "2026-11-30T18:46:13Z",
-      "published_lt": "2026-11-30 18:46 UTC",
-      "summary": "Santrauka nepateikta saltinyje.",
-      "source": "OpenAI",
-      "source_image_url": "https://i4.ytimg.com/vi/S01Brt-Svdw/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-30-01-4-years-of-chatgpt.svg",
+      "title": "New AI breakthrough changes everything (Plato’s Key)",
+      "link": "https://www.youtube.com/watch?v=aeN8TrR-kdw",
+      "published_iso": "2026-12-02T03:16:36Z",
+      "published_lt": "2026-12-02 03:16 UTC",
+      "summary": "AI models and the Platonic representation hypothesis. Thanks to our sponsor Higgsfield.",
+      "source": "AI Search",
+      "source_image_url": "https://i2.ytimg.com/vi/aeN8TrR-kdw/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-02-01-new-ai-breakthrough-changes-everything-plato-s-key.svg",
       "kind": "video",
-      "video_id": "S01Brt-Svdw",
+      "video_id": "aeN8TrR-kdw",
       "bullets_lt": [
-        "Santrauka nepateikta saltinyje."
+        "AI models and the Platonic representation hypothesis.",
+        "Thanks to our sponsor Higgsfield."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -26,8 +27,145 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=S01Brt-Svdw",
-        "try_url": "https://www.youtube.com/watch?v=S01Brt-Svdw"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=aeN8TrR-kdw",
+        "try_url": "https://www.youtube.com/watch?v=aeN8TrR-kdw"
+      }
+    },
+    {
+      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+      "link": "https://www.youtube.com/shorts/45YGVZc8Rp4",
+      "published_iso": "2026-12-02T02:22:32Z",
+      "published_lt": "2026-12-02 02:22 UTC",
+      "summary": "Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+      "source": "OpenAI",
+      "source_image_url": "https://i1.ytimg.com/vi/45YGVZc8Rp4/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-02-02-ask-learn-try-it-yourself-openai-at-aws-re-invent.svg",
+      "kind": "video",
+      "video_id": "45YGVZc8Rp4",
+      "bullets_lt": [
+        "Get hands-on with OpenAI advisors at AWS re:Invent.",
+        "https://openai.com/events/aws-reinvent/."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/45YGVZc8Rp4",
+        "try_url": "https://www.youtube.com/shorts/45YGVZc8Rp4"
+      }
+    },
+    {
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "published_iso": "2026-12-01T16:09:13Z",
+      "published_lt": "2026-12-01 16:09 UTC",
+      "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-02-03-mistral-ai-releases-mistral-multimodal-embed-a-1-2b-open.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space.",
+        "It leads open models up to 4B on image and video retrieval.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "At matched compute, joint patch tokens scored 62.9 on video retrieval.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+      "published_iso": "2026-12-01T07:23:55Z",
+      "published_lt": "2026-12-01 07:23 UTC",
+      "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-02-04-doordash-ai-team-cuts-llm-search-costs-98-with-an-mcp-se.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway.",
+        "In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$7.90, $0.11",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+      "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+      "published_iso": "2026-12-01T06:15:49Z",
+      "published_lt": "2026-12-01 06:15 UTC",
+      "summary": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-02-05-meet-claude-bughunter-an-open-source-bug-bounty-skill-bu.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_iso": "2026-11-30T17:00:00Z",
+      "published_lt": "2026-11-30 17:00 UTC",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-02-06-how-agents-are-reshaping-software-engineering.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+        "Kaina: Labiau panasu i mokama sprendima.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Labiau panasu i mokama sprendima.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738"
       }
     },
     {
@@ -38,7 +176,7 @@
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-11-30-02-we-re-rolling-out-a-new-model-training-control-for-searc.svg",
+      "image_url": "generated-images/2026-12-02-07-we-re-rolling-out-a-new-model-training-control-for-searc.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -64,7 +202,7 @@
       "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-03-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-mode.svg",
+      "image_url": "generated-images/2026-12-02-08-llamaindex-releases-ocria-nano-1-8-1m-parameter-ocr-mode.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -86,32 +224,6 @@
       }
     },
     {
-      "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
-      "link": "https://www.youtube.com/watch?v=QiSvwja6nkA",
-      "published_iso": "2026-11-29T03:30:05Z",
-      "published_lt": "2026-11-29 03:30 UTC",
-      "summary": "HUGE AI NEWS: GTA 6 decompiled, physics breakthrough, VP vs VNP, Claude Opus sabotage, GLM 5.4 & more. Thanks to our sponsor Luma.",
-      "source": "AI Search",
-      "source_image_url": "https://i2.ytimg.com/vi/QiSvwja6nkA/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-30-04-quantum-gravity-gta-6-cracked-vp-vs-vnp-claude-gets-dumb.svg",
-      "kind": "video",
-      "video_id": "QiSvwja6nkA",
-      "bullets_lt": [
-        "HUGE AI NEWS: GTA 6 decompiled, physics breakthrough, VP vs VNP, Claude Opus sabotage, GLM 5.4 & more.",
-        "Thanks to our sponsor Luma."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=QiSvwja6nkA",
-        "try_url": "https://www.youtube.com/watch?v=QiSvwja6nkA"
-      }
-    },
-    {
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
       "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
       "published_iso": "2026-11-28T09:45:33Z",
@@ -119,7 +231,7 @@
       "summary": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/11/image-150x150.jpeg",
-      "image_url": "generated-images/2026-11-30-05-ant-group-releases-lingsante-3-1-flash-an-open-weight-mo.svg",
+      "image_url": "generated-images/2026-12-02-09-ant-group-releases-lingsante-3-1-flash-an-open-weight-mo.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -147,7 +259,7 @@
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The security report is available here: https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf Separable Subsurface Scattering paper: https://users.cg.tuwien.ac.at/zsolnai/gfx/separable-subsurface-scatteri",
       "source": "Two Minute Papers",
       "source_image_url": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg",
-      "image_url": "generated-images/2026-11-30-06-deepmind-s-new-ai-just-changed-the-ai-race.svg",
+      "image_url": "generated-images/2026-12-02-10-deepmind-s-new-ai-just-changed-the-ai-race.svg",
       "kind": "video",
       "video_id": "u6UYsl-KEoc",
       "bullets_lt": [
@@ -173,7 +285,7 @@
       "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-07-nexos-ai-ai-adoption-platform-puts-200-models-behind-one.svg",
+      "image_url": "generated-images/2026-12-02-11-nexos-ai-ai-adoption-platform-puts-200-models-behind-one.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -200,7 +312,7 @@
       "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-08-tencent-open-sources-dfly2-speculative-decoding-that-reu.svg",
+      "image_url": "generated-images/2026-12-02-12-tencent-open-sources-dfly2-speculative-decoding-that-reu.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -218,118 +330,6 @@
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
         "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
-      "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
-      "published_iso": "2026-11-26T22:06:40Z",
-      "published_lt": "2026-11-26 22:06 UTC",
-      "summary": "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2. The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-09-sakana-ai-releases-namazu-small-a-30b-model-built-on-nem.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano.",
-        "It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2.",
-        "The post Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano appeared first on MarkTechPost .",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "NVIDIA lists it at 30B total and 3B active parameters , with context up to 1M tokens.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
-      "link": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
-      "published_iso": "2026-11-25T05:42:05Z",
-      "published_lt": "2026-11-25 05:42 UTC",
-      "summary": "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-10-bytedance-researchers-open-sources-laminar-an-async-rein.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers.",
-        "It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
-      "link": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
-      "published_iso": "2026-11-24T23:06:17Z",
-      "published_lt": "2026-11-24 23:06 UTC",
-      "summary": "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-11-30-11-meet-facebook-s-your-algorithm-how-meta-turns-plain-lang.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-        "try_url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
-      }
-    },
-    {
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "published_iso": "2026-11-24T16:00:00Z",
-      "published_lt": "2026-11-24 16:00 UTC",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-11-30-12-how-gemini-is-changing-the-game-for-golden-state-s-organ.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center.",
-        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261117-1738"
       }
     }
   ]
