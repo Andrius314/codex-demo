@@ -1,7 +1,351 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "updated_at_utc": "2026-12-05T16:01:09Z",
+  "updated_at_utc": "2026-12-06T16:04:01Z",
   "digests": [
+    {
+      "digest_date": "2026-12-06",
+      "generated_at_utc": "2026-12-06T16:04:01Z",
+      "item_count": 12,
+      "items": [
+        {
+          "title": "„Amazon“ išleido „Chronos-3“, 1,5 B laiko serijos modelį, valdomą pagal tekstą",
+          "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+          "published_iso": "2026-12-06T04:15:25Z",
+          "published_lt": "2026-12-06 04:15 UTC",
+          "summary": "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pamatų modelių šeimą nuo 25M iki 1,5B parametrų. Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-01-amazon-isleido-chronos-3-1-5-b-laiko-serijos-modeli-vald.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pamatų modelių šeimą nuo 25M iki 1,5B parametrų.",
+            "Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
+            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Tada prognozuotojas kartu skaito teksto žetonus ir serijų žetonus.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kriptografijos krizė, egzotiškos sferos, Minimax M4, Qwen4 35B, Gemini 4 Tiesiogiai: AI NAUJIENOS",
+          "link": "https://www.youtube.com/watch?v=QuMcMALeG8I",
+          "published_iso": "2026-12-06T03:32:10Z",
+          "published_lt": "2026-12-06 03:32 UTC",
+          "summary": "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt. Ačiū mūsų rėmėjui Higgsfield.",
+          "source": "AI Search",
+          "source_image_url": "https://i2.ytimg.com/vi/QuMcMALeG8I/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-06-02-kriptografijos-krize-egzotiskos-sferos-minimax-m4-qwen4-.svg",
+          "kind": "video",
+          "video_id": "QuMcMALeG8I",
+          "bullets_lt": [
+            "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt.",
+            "Ačiū mūsų rėmėjui Higgsfield."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=QuMcMALeG8I",
+            "try_url": "https://www.youtube.com/watch?v=QuMcMALeG8I"
+          }
+        },
+        {
+          "title": "„Sakana AI“ pristato „HilbNets“ – vieningą geometrinio giluminio mokymosi sistemą",
+          "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "published_iso": "2026-12-05T15:18:20Z",
+          "published_lt": "2026-12-05 15:18 UTC",
+          "summary": "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją. GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-03-sakana-ai-pristato-hilbnets-vieninga-geometrinio-gilumin.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją.",
+            "GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kaip „GoDaddy“ padidina saugumą naudojant „OpenAI Daybreak“.",
+          "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
+          "published_iso": "2026-12-04T22:31:42Z",
+          "published_lt": "2026-12-04 22:31 UTC",
+          "summary": "„Žmogiškai neįmanoma padidinti saugumo tokiu tempu, kokiu judame. „GoDaddy CISO“ Sarathas Geethakumaras pasakoja, kaip jo komanda naudoja dirbtinį intelektą, kad padėtų saugumui neatsilikti nuo produktų kūrimo, nuo gaminio projektavimo ir grėsmių modeliavimo iki kodo peržiūros ir automatinio įsiskverbimo testavimo.",
+          "source": "OpenAI",
+          "source_image_url": "https://i3.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-06-04-kaip-godaddy-padidina-sauguma-naudojant-openai-daybreak.svg",
+          "kind": "video",
+          "video_id": "v_8JKG3rwQc",
+          "bullets_lt": [
+            "„Žmogiškai neįmanoma padidinti saugumo tokiu tempu, kokiu judame.",
+            "„GoDaddy CISO“ Sarathas Geethakumaras pasakoja, kaip jo komanda naudoja dirbtinį intelektą, kad padėtų saugumui neatsilikti nuo produktų kūrimo, nuo gaminio projektavimo ir grėsmių modeliavimo iki kodo peržiūros ir automatinio įsiskverbimo testavimo."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/v_8JKG3rwQc",
+            "try_url": "https://www.youtube.com/shorts/v_8JKG3rwQc"
+          }
+        },
+        {
+          "title": "„Mistral AI“ išleido „Crashtral“, 1.5B avarijų modeliavimo pagrindo modelį",
+          "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "published_iso": "2026-12-04T16:37:31Z",
+          "published_lt": "2026-12-04 16:37 UTC",
+          "summary": "„Mistral AI“ išleido „Crashtral“ – 1,5 B parametrų fizikos pagrindo modelį, kuris numato visos transporto priemonės priekinės avarijos deformaciją, įtempį ir plastinę įtampą. Tiksliniam derinimui reikia 6,8–27 kartų mažiau modeliavimo nei treniruojant nuo nulio. Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-05-mistral-ai-isleido-crashtral-1-5b-avariju-modeliavimo-pa.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Mistral AI“ išleido „Crashtral“ – 1,5 B parametrų fizikos pagrindo modelį, kuris numato visos transporto priemonės priekinės avarijos deformaciją, įtempį ir plastinę įtampą.",
+            "Tiksliniam derinimui reikia 6,8–27 kartų mažiau modeliavimo nei treniruojant nuo nulio.",
+            "Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Alibaba“ išleidžia „Qwen4-35B-A3B“: atviro svorio MoE modelį su 1 mln.",
+          "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+          "published_iso": "2026-12-04T10:50:28Z",
+          "published_lt": "2026-12-04 10:50 UTC",
+          "summary": "„Alibaba“ „Qwen“ komanda išleido „Qwen4-35B-A3B“, „Apache 2.0“ atvirojo svorio MoE modelį su 3B aktyviais parametrais, vietiniu 1M žetono kontekstu ir teksto, vaizdo ir vaizdo įvestimi. Jis lenkia Qwen3,8-27B pagal 8 diagramoje pateiktus etalonus.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-06-alibaba-isleidzia-qwen4-35b-a3b-atviro-svorio-moe-modeli.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Alibaba“ „Qwen“ komanda išleido „Qwen4-35B-A3B“, „Apache 2.0“ atvirojo svorio MoE modelį su 3B aktyviais parametrais, vietiniu 1M žetono kontekstu ir teksto, vaizdo ir vaizdo įvestimi.",
+            "Jis lenkia Qwen3,8-27B pagal 8 diagramoje pateiktus etalonus.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Prieinama kaip beta/preview."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Jis skaito tekstą, vaizdus ir vaizdo įrašus, o vietinis kontekstas yra 1 048 576 žetonai.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Prieinama kaip beta/preview.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Google AI“ išleido „MedGemma 2“: atviras medicininis AI modelis su įrankių iškvietimu",
+          "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+          "published_iso": "2026-12-04T08:17:08Z",
+          "published_lt": "2026-12-04 08:17 UTC",
+          "summary": "„Google“ išleido „MedGemma 2“ – atviro svorio medicinos modelį, sukurtą „Gemma 4“. 26B MoE balas yra 86,3 „MedAgentBench“, o E4B versija veikia neprisijungus telefonuose, planšetiniuose kompiuteriuose ir nešiojamuosiuose kompiuteriuose. Įrašas „Google AI“ išleido „MedGemma 2: Open Medical AI Model with Tool Calling“ appeared first on MarkTechPost .",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-07-google-ai-isleido-medgemma-2-atviras-medicininis-ai-mode.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Google“ išleido „MedGemma 2“ – atviro svorio medicinos modelį, sukurtą „Gemma 4“.",
+            "26B MoE balas yra 86,3 „MedAgentBench“, o E4B versija veikia neprisijungus telefonuose, planšetiniuose kompiuteriuose ir nešiojamuosiuose kompiuteriuose.",
+            "Įrašas „Google AI“ išleido „MedGemma 2: Open Medical AI Model with Tool Calling“ appeared first on MarkTechPost .",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Susipažinkite su MiniMax M4: 2,74 T atviro svorio MoE modelis, sukurtas atsižvelgiant į lustų apribojimus",
+          "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+          "published_iso": "2026-12-04T05:28:03Z",
+          "published_lt": "2026-12-04 05:28 UTC",
+          "summary": "„MiniMax“ išleido M4, 2,74 T parametro atvirojo svorio MoE modelį su 66B aktyviais parametrais ir 1M žetono kontekstu. Jis iškrauna KV talpyklą į SSD, kainuoja 0,80 USD / 3,10 USD už 1 mln. žetonų ir pirmauja atvirojo svorio lygiaverčiuose 27 iš 30 etalonų.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-08-susipazinkite-su-minimax-m4-2-74-t-atviro-svorio-moe-mod.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„MiniMax“ išleido M4, 2,74 T parametro atvirojo svorio MoE modelį su 66B aktyviais parametrais ir 1M žetono kontekstu.",
+            "Jis iškrauna KV talpyklą į SSD, kainuoja 0,80 USD / 3,10 USD už 1 mln.",
+            "žetonų ir pirmauja atvirojo svorio lygiaverčiuose 27 iš 30 etalonų.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.80, $3.10",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Ieškoti Pagrindinis puslapis Atvirojo kodo/svoriai AI agentai Balsas AI Robotika GPU lyderių informacinis biuletenis Vykdykite kampaniją Pagrindinis puslapis Redaktoriai Pasirinkite Agentišką AI Susipažinkite su MiniM...",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Pristatome instrukcijas pokalbio viduryje „Gemini“ API",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "published_iso": "2026-12-03T18:00:00Z",
+          "published_lt": "2026-12-03 18:00 UTC",
+          "summary": "Atnaujinkite sistemos instrukcijas ir įrankius pokalbio viduryje, išsaugodami greitąją atmintį.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-06-09-pristatome-instrukcijas-pokalbio-viduryje-gemini-api.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Atnaujinkite sistemos instrukcijas ir įrankius pokalbio viduryje, išsaugodami greitąją atmintį.",
+            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+          }
+        },
+        {
+          "title": "Paskutinės AI naujienos, kurias paskelbėme 2026 m. lapkričio mėn",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "published_iso": "2026-12-03T17:00:00Z",
+          "published_lt": "2026-12-03 17:00 UTC",
+          "summary": "Čia yra naujausi „Google“ AI atnaujinimai nuo 2026 m. lapkričio mėn",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-06-10-paskutines-ai-naujienos-kurias-paskelbeme-2026-m-lapkric.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Čia yra naujausi „Google“ AI atnaujinimai nuo 2026 m.",
+            "lapkričio mėn."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+          }
+        },
+        {
+          "title": "NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį",
+          "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+          "published_iso": "2026-12-03T16:11:33Z",
+          "published_lt": "2026-12-03 16:11 UTC",
+          "summary": "NVIDIA išleido CodonFM 5B ir 5B-CDWT, du atvirus 4,85B parametrų kodono lygio RNR modelius, skirtus mRNR projektavimui ir variantų įvertinimui. Įrašas NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį, pirmą kartą pasirodė MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-06-11-nvidia-isleido-codonfm-5b-atviro-kodono-lygio-rnr-fondo-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "NVIDIA išleido CodonFM 5B ir 5B-CDWT, du atvirus 4,85B parametrų kodono lygio RNR modelius, skirtus mRNR projektavimui ir variantų įvertinimui.",
+            "Įrašas NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį, pirmą kartą pasirodė MarkTechPost.",
+            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Išankstinio spausdinimo dokumente aprašomas BERT tipo dvikryptis koduotuvas su CLS ir SEP prieigos raktais, o paskelbtame config.json patvirtiname 24 sluoksnius 4096 paslėpto pločio.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "3 Dvynių atostogų tendencijos – ir raginimai išbandyti",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "published_iso": "2026-12-03T14:00:00Z",
+          "published_lt": "2026-12-03 14:00 UTC",
+          "summary": "Sužinokite, kokios Dvynių tendencijos atskleidžia 2026 m. atostogų dovanų pirkimą, kelionių planus ir virtuvės apsikeitimą – taip pat raginimai išbandyti.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-06-12-3-dvyniu-atostogu-tendencijos-ir-raginimai-isbandyti.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Sužinokite, kokios Dvynių tendencijos atskleidžia 2026 m.",
+            "atostogų dovanų pirkimą, kelionių planus ir virtuvės apsikeitimą – taip pat raginimai išbandyti.",
+            "Kaina: Labiau panasu i mokama sprendima."
+          ],
+          "practical": {
+            "kaina": "Labiau panasu i mokama sprendima.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+            "try_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+          }
+        }
+      ]
+    },
     {
       "digest_date": "2026-12-05",
       "generated_at_utc": "2026-12-05T16:01:09Z",
@@ -39614,326 +39958,6 @@
             "prieinamumas": "Panasu, kad jau galima bandyti.",
             "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718",
             "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718"
-          }
-        }
-      ]
-    },
-    {
-      "digest_date": "2026-08-07",
-      "generated_at_utc": "2026-08-07T08:08:59Z",
-      "item_count": 12,
-      "items": [
-        {
-          "title": "„Microsoft“ atvirojo kodo kodo testavimo generatorius: „Polyglot“ vieneto testavimo agentas, pasiekiantis 92,1 % užduočių atlikimo, palyginti su 78,9 % atsarginių kopilotų",
-          "link": "https://www.marktechpost.com/2026/08/06/microsoft-open-sources-code-testing-generator/",
-          "published_iso": "2026-08-07T05:42:45Z",
-          "published_lt": "2026-08-07 05:42 UTC",
-          "summary": "„Microsoft“ turi atvirojo kodo kodo testavimo generatorių, daugiakalbio vieneto testavimo agentą, kuris pristatomas MIT licencijuotoje taškų tinklo / įgūdžių saugykloje.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-01-microsoft-atvirojo-kodo-kodo-testavimo-generatorius-poly.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Microsoft“ turi atvirojo kodo kodo testavimo generatorių, daugiakalbio vieneto testavimo agentą, kuris pristatomas MIT licencijuotoje taškų tinklo / įgūdžių saugykloje."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/06/microsoft-open-sources-code-testing-generator/",
-            "try_url": "https://www.marktechpost.com/2026/08/06/microsoft-open-sources-code-testing-generator/"
-          }
-        },
-        {
-          "title": "Liquid AI išleidžia LFM2.5-2.6B: įrenginyje esantį agentinį modelį su 128K kontekstu, įrankių iškvietimu ir atvirais svoriais",
-          "link": "https://www.marktechpost.com/2026/08/06/liquid-ai-lfm2-5-2-6b-on-device-agentic-model/",
-          "published_iso": "2026-08-07T03:42:27Z",
-          "published_lt": "2026-08-07 03:42 UTC",
-          "summary": "Liquid AI išleido LFM2.5-2.6B – agentinį modelį, kuris planuoja, iškviečia įrankius ir atlieka kelių etapų užduotis visiškai įrenginyje.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-02-liquid-ai-isleidzia-lfm2-5-2-6b-irenginyje-esanti-agenti.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Liquid AI išleido LFM2.5-2.6B – agentinį modelį, kuris planuoja, iškviečia įrankius ir atlieka kelių etapų užduotis visiškai įrenginyje.",
-            "Kaina: Labiau panasu i mokama sprendima."
-          ],
-          "practical": {
-            "kaina": "Labiau panasu i mokama sprendima.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/06/liquid-ai-lfm2-5-2-6b-on-device-agentic-model/",
-            "try_url": "https://www.marktechpost.com/2026/08/06/liquid-ai-lfm2-5-2-6b-on-device-agentic-model/"
-          }
-        },
-        {
-          "title": "Kaip suplanuoti savaitės metrikos ataskaitą naudojant „ChatGPT“ darbą",
-          "link": "https://www.youtube.com/watch?v=p_slDAvPjv0",
-          "published_iso": "2026-08-06T22:29:28Z",
-          "published_lt": "2026-08-06 22:29 UTC",
-          "summary": "Nustokite leisti valandas rengdami savaitės ataskaitą. Šioje nuoseklioje demonstracijoje Eunji iš Data Science parodo, kaip ji nustato pasikartojančią užduotį programoje „ChatGPT Work“.",
-          "source": "OpenAI",
-          "source_image_url": "https://i1.ytimg.com/vi/p_slDAvPjv0/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-07-03-kaip-suplanuoti-savaites-metrikos-ataskaita-naudojant-ch.svg",
-          "kind": "video",
-          "video_id": "p_slDAvPjv0",
-          "bullets_lt": [
-            "Nustokite leisti valandas rengdami savaitės ataskaitą.",
-            "Šioje nuoseklioje demonstracijoje Eunji iš Data Science parodo, kaip ji nustato pasikartojančią užduotį programoje „ChatGPT Work“."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=p_slDAvPjv0",
-            "try_url": "https://www.youtube.com/watch?v=p_slDAvPjv0"
-          }
-        },
-        {
-          "title": "„Cloudflare“ pristato „Kitesurf“: „Agent-First“ žiniatinklio naršyklę, kuri visiškai veikia V8 izoliacijose „Cloudflare“ darbuotojams",
-          "link": "https://www.marktechpost.com/2026/08/06/cloudflare-introduces-kitesurf-an-agent-first-web-browser-that-runs-entirely-in-v8-isolates-on-cloudflare-workers/",
-          "published_iso": "2026-08-06T19:35:32Z",
-          "published_lt": "2026-08-06 19:35 UTC",
-          "summary": "„Cloudflare“ išleido „Kitesurf“ – interneto naršyklę be būsenos, sukurtą specialiai AI agentams, kuri veikia tik V8 izoliacijose „Cloudflare Workers“, o apačioje nėra chromo.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-04-cloudflare-pristato-kitesurf-agent-first-ziniatinklio-na.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Cloudflare“ išleido „Kitesurf“ – interneto naršyklę be būsenos, sukurtą specialiai AI agentams, kuri veikia tik V8 izoliacijose „Cloudflare Workers“, o apačioje nėra chromo.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/06/cloudflare-introduces-kitesurf-an-agent-first-web-browser-that-runs-entirely-in-v8-isolates-on-cloudflare-workers/",
-            "try_url": "https://www.marktechpost.com/2026/08/06/cloudflare-introduces-kitesurf-an-agent-first-web-browser-that-runs-entirely-in-v8-isolates-on-cloudflare-workers/"
-          }
-        },
-        {
-          "title": "Prisitaikantis eksperimentas su Meta's Axe: praktinis kodavimo vadovas",
-          "link": "https://www.marktechpost.com/2026/08/06/adaptive-experimentation-with-metas-ax-a-practical-coding-guide/",
-          "published_iso": "2026-08-06T17:17:52Z",
-          "published_lt": "2026-08-06 17:17 UTC",
-          "summary": "Šiame vadove mes tyrinėjame adaptyvųjį eksperimentavimą naudojant „Meta's Axe“ su modernia Client API. Mes dirbame per visą darbo eigą, kai suderiname RandomForest modelį pagal sintetinį klasifikavimo duomenų rinkinį, suderindami nuspėjamąjį tikslumą su modelio pėdsaku.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-05-prisitaikantis-eksperimentas-su-meta-s-axe-praktinis-kod.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Šiame vadove mes tyrinėjame adaptyvųjį eksperimentavimą naudojant „Meta's Axe“ su modernia Client API.",
-            "Mes dirbame per visą darbo eigą, kai suderiname RandomForest modelį pagal sintetinį klasifikavimo duomenų rinkinį, suderindami nuspėjamąjį tikslumą su modelio pėdsaku.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/06/adaptive-experimentation-with-metas-ax-a-practical-coding-guide/",
-            "try_url": "https://www.marktechpost.com/2026/08/06/adaptive-experimentation-with-metas-ax-a-practical-coding-guide/"
-          }
-        },
-        {
-          "title": "„Prime Intellect“ išleidžia pagrindinį agentą: atvirojo kodo RLM laidą, kuriame veikia antriniai agentai, skambučiai nuolatiniame IPython branduolyje",
-          "link": "https://www.marktechpost.com/2026/08/06/prime-intellect-releases-prime-agent/",
-          "published_iso": "2026-08-06T09:00:08Z",
-          "published_lt": "2026-08-06 09:00 UTC",
-          "summary": "„Prime Intellect“ turi atvirojo kodo „Prime Agent“ kodavimo ir tyrimų rinkinį, paremtą dviem abstrakcijomis: rekursyvios kalbos modeliu, kuris antrinių agentų iškvietimus paverčia funkcijomis nuolatiniame IPython branduolyje, ir „Continual Harness“, leidžiantį agentui redaguoti savo raginimus, įgūdžius, atmintį ir antrinio agento specifikacijas.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-06-prime-intellect-isleidzia-pagrindini-agenta-atvirojo-kod.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Prime Intellect“ turi atvirojo kodo „Prime Agent“ kodavimo ir tyrimų rinkinį, paremtą dviem abstrakcijomis: rekursyvios kalbos modeliu, kuris antrinių agentų iškvietimus paverčia funkcijomis nuolatiniame IPython branduolyje, ir „Continual Harness“, leidžiantį agentui redaguoti savo raginimus, įgūdžius, atmintį ir antrinio agento specifikacijas."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/06/prime-intellect-releases-prime-agent/",
-            "try_url": "https://www.marktechpost.com/2026/08/06/prime-intellect-releases-prime-agent/"
-          }
-        },
-        {
-          "title": "„Microsoft“ „SkillOpt“ rodo optimizuotus agento įgūdžių artefaktų perkėlimą į modelių skales ir tarp „Codex“ ir „Claude“ kodų diržų",
-          "link": "https://www.marktechpost.com/2026/08/05/microsoft-skillopt-agent-skill-transfer-portability/",
-          "published_iso": "2026-08-06T00:37:42Z",
-          "published_lt": "2026-08-06 00:37 UTC",
-          "summary": "Dauguma „Microsoft“ „SkillOpt“ aprėpties sutelkia dėmesį į 52/52 rezultatą. Pasekmingesnė išvada pateikta 4.3 skyriuje: eksportuotas best_skill.md toliau veikia aplinkoje, kurioje jis niekada nebuvo apmokytas.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-07-microsoft-skillopt-rodo-optimizuotus-agento-igudziu-arte.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Dauguma „Microsoft“ „SkillOpt“ aprėpties sutelkia dėmesį į 52/52 rezultatą.",
-            "Pasekmingesnė išvada pateikta 4.3 skyriuje: eksportuotas best_skill.md toliau veikia aplinkoje, kurioje jis niekada nebuvo apmokytas."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/05/microsoft-skillopt-agent-skill-transfer-portability/",
-            "try_url": "https://www.marktechpost.com/2026/08/05/microsoft-skillopt-agent-skill-transfer-portability/"
-          }
-        },
-        {
-          "title": "Galutinis Bajeso rinkodaros derinio modeliavimas naudojant „Google Meridian“: medijos matavimas, IG analizė ir biudžeto optimizavimas",
-          "link": "https://www.marktechpost.com/2026/08/05/end-to-end-bayesian-marketing-mix-modeling-with-google-meridian-media-measurement-roi-analysis-and-budget-optimization/",
-          "published_iso": "2026-08-05T21:56:03Z",
-          "published_lt": "2026-08-05 21:56 UTC",
-          "summary": "Šiame vadove mes sukuriame visą Bajeso rinkodaros rinkinio modeliavimo darbo eigą naudodami „Google Meridian“.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-08-galutinis-bajeso-rinkodaros-derinio-modeliavimas-naudoja.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Šiame vadove mes sukuriame visą Bajeso rinkodaros rinkinio modeliavimo darbo eigą naudodami „Google Meridian“."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/05/end-to-end-bayesian-marketing-mix-modeling-with-google-meridian-media-measurement-roi-analysis-and-budget-optimization/",
-            "try_url": "https://www.marktechpost.com/2026/08/05/end-to-end-bayesian-marketing-mix-modeling-with-google-meridian-media-measurement-roi-analysis-and-budget-optimization/"
-          }
-        },
-        {
-          "title": "„Meta AI“ išleido „Muse Code“ (beta): terminalo kodavimo agentą, maitinamą naujojo „Muse Spark 1.2“ modelio",
-          "link": "https://www.marktechpost.com/2026/08/05/meta-superintelligence-labs-releases-muse-code/",
-          "published_iso": "2026-08-05T20:07:32Z",
-          "published_lt": "2026-08-05 20:07 UTC",
-          "summary": "„Meta Superintelligence Labs“ išleido beta versijos terminalo kodavimo agentą „Muse Code“, kurį maitina naujas „Muse Spark 1.2“ modelis. „Muse Code“ planuoja pakeitimus, rašo kodą ir patvirtina rezultatus didelėse saugyklose. Asinchroniniai fono agentai išlieka aktyvūs visą seansą, o ne sukuria vieną užduotį.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-09-meta-ai-isleido-muse-code-beta-terminalo-kodavimo-agenta.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Meta Superintelligence Labs“ išleido beta versijos terminalo kodavimo agentą „Muse Code“, kurį maitina naujas „Muse Spark 1.2“ modelis.",
-            "„Muse Code“ planuoja pakeitimus, rašo kodą ir patvirtina rezultatus didelėse saugyklose.",
-            "Asinchroniniai fono agentai išlieka aktyvūs visą seansą, o ne sukuria vieną užduotį.",
-            "Kaina: Labiau panasu i mokama sprendima.",
-            "Prieinamumas: Prieinama kaip beta/preview."
-          ],
-          "practical": {
-            "kaina": "Labiau panasu i mokama sprendima.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Prieinama kaip beta/preview.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/05/meta-superintelligence-labs-releases-muse-code/",
-            "try_url": "https://www.marktechpost.com/2026/08/05/meta-superintelligence-labs-releases-muse-code/"
-          }
-        },
-        {
-          "title": "Milijardo dolerių AI lenktynės ką tik nutrūko",
-          "link": "https://www.youtube.com/watch?v=ppQh4Tc9BmM",
-          "published_iso": "2026-08-05T13:54:29Z",
-          "published_lt": "2026-08-05 13:54 UTC",
-          "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.ai/papers 📝 Qwen 3.8 Max: https://qwen.ai/blog?id=qwen3.8 Šaltiniai: https://x.com/loktar00/status/208258956693049297 https://x.com/CommandCodeAI/status/2084293498950590839 🙏 Norime padėkoti mūsų dosniems Patreon rėmėjams, kurie gamina Two Minut",
-          "source": "Two Minute Papers",
-          "source_image_url": "https://i1.ytimg.com/vi/ppQh4Tc9BmM/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-07-10-milijardo-doleriu-ai-lenktynes-ka-tik-nutruko.svg",
-          "kind": "video",
-          "video_id": "ppQh4Tc9BmM",
-          "bullets_lt": [
-            "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.ai/papers 📝 Qwen 3.8 Max: https://qwen.ai/blog?id=qwen3.8 Šaltiniai: https://x.com/loktar00/status/208258956693049297 https://x.com/CommandCodeAI/status/2084293498950590839 🙏 Norime padėkoti mūsų dosniems Patreon rėmėjams, kurie gamina Two Minut.",
-            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=ppQh4Tc9BmM",
-            "try_url": "https://www.youtube.com/watch?v=ppQh4Tc9BmM"
-          }
-        },
-        {
-          "title": "NVIDIA išleido „Alpamayo 2 Super“: 34B atviro matymo kalbos veiksmo modelį, skirtą „Robotaxis“ ir autonominiam vairavimui naudojant „OpenMDW-1.1“",
-          "link": "https://www.marktechpost.com/2026/08/05/nvidia-alpamayo-2-super-open-vla-model-autonomous-driving/",
-          "published_iso": "2026-08-05T08:25:11Z",
-          "published_lt": "2026-08-05 08:25 UTC",
-          "summary": "NVIDIA išleido Alpamayo 2 Super, 34B regėjimo ir kalbos veikimo modelį, skirtą autonominiam vairavimui pagal OpenMDW-1.1 – leistiną licenciją, apimančią koregavimą, išvestinius produktus ir komercinį perskirstymą.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-11-nvidia-isleido-alpamayo-2-super-34b-atviro-matymo-kalbos.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "NVIDIA išleido Alpamayo 2 Super, 34B regėjimo ir kalbos veikimo modelį, skirtą autonominiam vairavimui pagal OpenMDW-1.1 – leistiną licenciją, apimančią koregavimą, išvestinius produktus ir komercinį perskirstymą.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/05/nvidia-alpamayo-2-super-open-vla-model-autonomous-driving/",
-            "try_url": "https://www.marktechpost.com/2026/08/05/nvidia-alpamayo-2-super-open-vla-model-autonomous-driving/"
-          }
-        },
-        {
-          "title": "„CopilotKit“ atvirųjų šaltinių kanalų SDK: MIT licencijuota biblioteka, kurioje veikia bet koks AG-UI agentas „Slack“ ir „Microsoft Teams“",
-          "link": "https://www.marktechpost.com/2026/08/04/copilotkit-open-sources-channels-sdk/",
-          "published_iso": "2026-08-05T04:43:17Z",
-          "published_lt": "2026-08-05 04:43 UTC",
-          "summary": "„CopilotKit“ paskelbė „Channels SDK“ – MIT licencijuotą biblioteką, kuri naudoja esamą AG-UI agentą „Slack“ ir „Microsoft Teams“. 0.5.0 versija pristato penkis platformos adapterius ir dokumentais pagrįstą vykdymo laiką.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-07-12-copilotkit-atviruju-saltiniu-kanalu-sdk-mit-licencijuota.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„CopilotKit“ paskelbė „Channels SDK“ – MIT licencijuotą biblioteką, kuri naudoja esamą AG-UI agentą „Slack“ ir „Microsoft Teams“.",
-            "0.5.0 versija pristato penkis platformos adapterius ir dokumentais pagrįstą vykdymo laiką."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/04/copilotkit-open-sources-channels-sdk/",
-            "try_url": "https://www.marktechpost.com/2026/08/04/copilotkit-open-sources-channels-sdk/"
           }
         }
       ]
