@@ -1,33 +1,60 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T16:04:01Z",
+  "digest_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T20:25:30Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "„Amazon“ išleido „Chronos-3“, 1,5 B laiko serijos modelį, valdomą pagal tekstą",
-      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "published_iso": "2026-12-06T04:15:25Z",
-      "published_lt": "2026-12-06 04:15 UTC",
-      "summary": "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pamatų modelių šeimą nuo 25M iki 1,5B parametrų. Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-01-amazon-isleido-chronos-3-1-5-b-laiko-serijos-modeli-vald.svg",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_iso": "2026-12-07T18:00:00Z",
+      "published_lt": "2026-12-07 18:00 UTC",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-07-01-join-google-and-kaggle-s-new-ai-evaluation-intensive.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pamatų modelių šeimą nuo 25M iki 1,5B parametrų.",
-        "Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
+        "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
         "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Tada prognozuotojas kartu skaito teksto žetonus ir serijų žetonus.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+      }
+    },
+    {
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "published_iso": "2026-12-06T04:15:25Z",
+      "published_lt": "2026-12-06 04:15 UTC",
+      "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-07-02-amazon-releases-chronos-3-a-1-5b-time-series-model-steer.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters.",
+        "It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "The forecaster then reads text tokens and series tokens together.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -35,19 +62,19 @@
       }
     },
     {
-      "title": "Kriptografijos krizė, egzotiškos sferos, Minimax M4, Qwen4 35B, Gemini 4 Tiesiogiai: AI NAUJIENOS",
+      "title": "Cryptography crisis, exotic spheres, Minimax M4, Qwen4 35B, Gemini 4 Live: AI NEWS",
       "link": "https://www.youtube.com/watch?v=QuMcMALeG8I",
       "published_iso": "2026-12-06T03:32:10Z",
       "published_lt": "2026-12-06 03:32 UTC",
-      "summary": "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt. Ačiū mūsų rėmėjui Higgsfield.",
+      "summary": "HUGE AI NEWS: Minimax M4, RSA encryption cracked, OpenAI math breakthrough, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 & more. Thanks to our sponsor Higgsfield.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/QuMcMALeG8I/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-06-02-kriptografijos-krize-egzotiskos-sferos-minimax-m4-qwen4-.svg",
+      "image_url": "generated-images/2026-12-07-03-cryptography-crisis-exotic-spheres-minimax-m4-qwen4-35b-.svg",
       "kind": "video",
       "video_id": "QuMcMALeG8I",
       "bullets_lt": [
-        "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt.",
-        "Ačiū mūsų rėmėjui Higgsfield."
+        "HUGE AI NEWS: Minimax M4, RSA encryption cracked, OpenAI math breakthrough, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 & more.",
+        "Thanks to our sponsor Higgsfield."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -61,19 +88,19 @@
       }
     },
     {
-      "title": "„Sakana AI“ pristato „HilbNets“ – vieningą geometrinio giluminio mokymosi sistemą",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
       "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
       "published_iso": "2026-12-05T15:18:20Z",
       "published_lt": "2026-12-05 15:18 UTC",
-      "summary": "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją. GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
+      "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-03-sakana-ai-pristato-hilbnets-vieninga-geometrinio-gilumin.svg",
+      "image_url": "generated-images/2026-12-07-04-sakana-ai-introduces-hilbnets-a-unified-geometric-deep-l.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją.",
-        "GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
+        "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function.",
+        "GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -90,14 +117,14 @@
       }
     },
     {
-      "title": "Kaip „GoDaddy“ padidina saugumą naudojant „OpenAI Daybreak“.",
+      "title": "How GoDaddy scales security with OpenAI Daybreak",
       "link": "https://www.youtube.com/shorts/v_8JKG3rwQc",
       "published_iso": "2026-12-04T22:31:42Z",
       "published_lt": "2026-12-04 22:31 UTC",
       "summary": "„Žmogiškai neįmanoma padidinti saugumo tokiu tempu, kokiu judame. „GoDaddy CISO“ Sarathas Geethakumaras pasakoja, kaip jo komanda naudoja dirbtinį intelektą, kad padėtų saugumui neatsilikti nuo produktų kūrimo, nuo gaminio projektavimo ir grėsmių modeliavimo iki kodo peržiūros ir automatinio įsiskverbimo testavimo.",
       "source": "OpenAI",
       "source_image_url": "https://i3.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-06-04-kaip-godaddy-padidina-sauguma-naudojant-openai-daybreak.svg",
+      "image_url": "generated-images/2026-12-07-05-how-godaddy-scales-security-with-openai-daybreak.svg",
       "kind": "video",
       "video_id": "v_8JKG3rwQc",
       "bullets_lt": [
@@ -116,20 +143,20 @@
       }
     },
     {
-      "title": "„Mistral AI“ išleido „Crashtral“, 1.5B avarijų modeliavimo pagrindo modelį",
+      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
       "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
       "published_iso": "2026-12-04T16:37:31Z",
       "published_lt": "2026-12-04 16:37 UTC",
-      "summary": "„Mistral AI“ išleido „Crashtral“ – 1,5 B parametrų fizikos pagrindo modelį, kuris numato visos transporto priemonės priekinės avarijos deformaciją, įtempį ir plastinę įtampą. Tiksliniam derinimui reikia 6,8–27 kartų mažiau modeliavimo nei treniruojant nuo nulio. Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
+      "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-05-mistral-ai-isleido-crashtral-1-5b-avariju-modeliavimo-pa.svg",
+      "image_url": "generated-images/2026-12-07-06-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-fo.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Mistral AI“ išleido „Crashtral“ – 1,5 B parametrų fizikos pagrindo modelį, kuris numato visos transporto priemonės priekinės avarijos deformaciją, įtempį ir plastinę įtampą.",
-        "Tiksliniam derinimui reikia 6,8–27 kartų mažiau modeliavimo nei treniruojant nuo nulio.",
-        "Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
+        "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain.",
+        "Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch.",
+        "Open weights arrive on Hugging Face in January.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -146,19 +173,19 @@
       }
     },
     {
-      "title": "„Alibaba“ išleidžia „Qwen4-35B-A3B“: atviro svorio MoE modelį su 1 mln.",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
       "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "published_iso": "2026-12-04T10:50:28Z",
       "published_lt": "2026-12-04 10:50 UTC",
-      "summary": "„Alibaba“ „Qwen“ komanda išleido „Qwen4-35B-A3B“, „Apache 2.0“ atvirojo svorio MoE modelį su 3B aktyviais parametrais, vietiniu 1M žetono kontekstu ir teksto, vaizdo ir vaizdo įvestimi. Jis lenkia Qwen3,8-27B pagal 8 diagramoje pateiktus etalonus.",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-06-alibaba-isleidzia-qwen4-35b-a3b-atviro-svorio-moe-modeli.svg",
+      "image_url": "generated-images/2026-12-07-07-alibaba-releases-qwen4-35b-a3b-open-weight-moe-model-wit.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Alibaba“ „Qwen“ komanda išleido „Qwen4-35B-A3B“, „Apache 2.0“ atvirojo svorio MoE modelį su 3B aktyviais parametrais, vietiniu 1M žetono kontekstu ir teksto, vaizdo ir vaizdo įvestimi.",
-        "Jis lenkia Qwen3,8-27B pagal 8 diagramoje pateiktus etalonus.",
+        "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input.",
+        "It beats Qwen3.8-27B on 8 charted benchmarks.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Prieinama kaip beta/preview."
@@ -167,7 +194,7 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Jis skaito tekstą, vaizdus ir vaizdo įrašus, o vietinis kontekstas yra 1 048 576 žetonai.",
+        "online_limitai": "It reads text, images and video, with a native context of 1,048,576 tokens.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Prieinama kaip beta/preview.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -175,20 +202,20 @@
       }
     },
     {
-      "title": "„Google AI“ išleido „MedGemma 2“: atviras medicininis AI modelis su įrankių iškvietimu",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
       "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
       "published_iso": "2026-12-04T08:17:08Z",
       "published_lt": "2026-12-04 08:17 UTC",
-      "summary": "„Google“ išleido „MedGemma 2“ – atviro svorio medicinos modelį, sukurtą „Gemma 4“. 26B MoE balas yra 86,3 „MedAgentBench“, o E4B versija veikia neprisijungus telefonuose, planšetiniuose kompiuteriuose ir nešiojamuosiuose kompiuteriuose. Įrašas „Google AI“ išleido „MedGemma 2: Open Medical AI Model with Tool Calling“ appeared first on MarkTechPost .",
+      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-07-google-ai-isleido-medgemma-2-atviras-medicininis-ai-mode.svg",
+      "image_url": "generated-images/2026-12-07-08-google-ai-releases-medgemma-2-open-medical-ai-model-with.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google“ išleido „MedGemma 2“ – atviro svorio medicinos modelį, sukurtą „Gemma 4“.",
-        "26B MoE balas yra 86,3 „MedAgentBench“, o E4B versija veikia neprisijungus telefonuose, planšetiniuose kompiuteriuose ir nešiojamuosiuose kompiuteriuose.",
-        "Įrašas „Google AI“ išleido „MedGemma 2: Open Medical AI Model with Tool Calling“ appeared first on MarkTechPost .",
+        "Google released MedGemma 2, an open-weight medical model built on Gemma 4.",
+        "The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.",
+        "The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -205,29 +232,28 @@
       }
     },
     {
-      "title": "Susipažinkite su MiniMax M4: 2,74 T atviro svorio MoE modelis, sukurtas atsižvelgiant į lustų apribojimus",
+      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
       "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
       "published_iso": "2026-12-04T05:28:03Z",
       "published_lt": "2026-12-04 05:28 UTC",
-      "summary": "„MiniMax“ išleido M4, 2,74 T parametro atvirojo svorio MoE modelį su 66B aktyviais parametrais ir 1M žetono kontekstu. Jis iškrauna KV talpyklą į SSD, kainuoja 0,80 USD / 3,10 USD už 1 mln. žetonų ir pirmauja atvirojo svorio lygiaverčiuose 27 iš 30 etalonų.",
+      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-08-susipazinkite-su-minimax-m4-2-74-t-atviro-svorio-moe-mod.svg",
+      "image_url": "generated-images/2026-12-07-09-meet-minimax-m4-a-2-74t-open-weight-moe-model-built-for-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„MiniMax“ išleido M4, 2,74 T parametro atvirojo svorio MoE modelį su 66B aktyviais parametrais ir 1M žetono kontekstu.",
-        "Jis iškrauna KV talpyklą į SSD, kainuoja 0,80 USD / 3,10 USD už 1 mln.",
-        "žetonų ir pirmauja atvirojo svorio lygiaverčiuose 27 iš 30 etalonų.",
+        "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context.",
+        "It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
         "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "$0.80, $3.10",
+        "kainos_detales": "$0.80/, $3.10 per, $0.80, $3.10",
         "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Ieškoti Pagrindinis puslapis Atvirojo kodo/svoriai AI agentai Balsas AI Robotika GPU lyderių informacinis biuletenis Vykdykite kampaniją Pagrindinis puslapis Redaktoriai Pasirinkite Agentišką AI Susipažinkite su MiniM...",
+        "online_limitai": "It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -235,18 +261,18 @@
       }
     },
     {
-      "title": "Pristatome instrukcijas pokalbio viduryje „Gemini“ API",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "published_iso": "2026-12-03T18:00:00Z",
       "published_lt": "2026-12-03 18:00 UTC",
-      "summary": "Atnaujinkite sistemos instrukcijas ir įrankius pokalbio viduryje, išsaugodami greitąją atmintį.",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-06-09-pristatome-instrukcijas-pokalbio-viduryje-gemini-api.svg",
+      "image_url": "generated-images/2026-12-07-10-introducing-mid-conversation-instructions-in-the-gemini-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Atnaujinkite sistemos instrukcijas ir įrankius pokalbio viduryje, išsaugodami greitąją atmintį.",
+        "Update system instructions and tools mid-conversation while preserving your prompt cache.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -261,19 +287,18 @@
       }
     },
     {
-      "title": "Paskutinės AI naujienos, kurias paskelbėme 2026 m. lapkričio mėn",
+      "title": "The latest AI news we announced in November 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "published_iso": "2026-12-03T17:00:00Z",
       "published_lt": "2026-12-03 17:00 UTC",
-      "summary": "Čia yra naujausi „Google“ AI atnaujinimai nuo 2026 m. lapkričio mėn",
+      "summary": "Here are Google’s latest AI updates from November 2026",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-06-10-paskutines-ai-naujienos-kurias-paskelbeme-2026-m-lapkric.svg",
+      "image_url": "generated-images/2026-12-07-11-the-latest-ai-news-we-announced-in-november-2026.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Čia yra naujausi „Google“ AI atnaujinimai nuo 2026 m.",
-        "lapkričio mėn."
+        "Here are Google’s latest AI updates from November 2026."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -287,19 +312,19 @@
       }
     },
     {
-      "title": "NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį",
+      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
       "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
       "published_iso": "2026-12-03T16:11:33Z",
       "published_lt": "2026-12-03 16:11 UTC",
-      "summary": "NVIDIA išleido CodonFM 5B ir 5B-CDWT, du atvirus 4,85B parametrų kodono lygio RNR modelius, skirtus mRNR projektavimui ir variantų įvertinimui. Įrašas NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį, pirmą kartą pasirodė MarkTechPost.",
+      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-06-11-nvidia-isleido-codonfm-5b-atviro-kodono-lygio-rnr-fondo-.svg",
+      "image_url": "generated-images/2026-12-07-12-nvidia-releases-codonfm-5b-an-open-codon-level-rna-found.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "NVIDIA išleido CodonFM 5B ir 5B-CDWT, du atvirus 4,85B parametrų kodono lygio RNR modelius, skirtus mRNR projektavimui ir variantų įvertinimui.",
-        "Įrašas NVIDIA išleido CodonFM 5B, atviro kodono lygio RNR fondo modelį, pirmą kartą pasirodė MarkTechPost.",
+        "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring.",
+        "The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -308,38 +333,11 @@
         "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Išankstinio spausdinimo dokumente aprašomas BERT tipo dvikryptis koduotuvas su CLS ir SEP prieigos raktais, o paskelbtame config.json patvirtiname 24 sluoksnius 4096 paslėpto pločio.",
+        "online_limitai": "The preprint paper describes a BERT-style bidirectional encoder with CLS and SEP tokens, and the published config.json confirms 24 layers at 4096 hidden width.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
         "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "3 Dvynių atostogų tendencijos – ir raginimai išbandyti",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "published_iso": "2026-12-03T14:00:00Z",
-      "published_lt": "2026-12-03 14:00 UTC",
-      "summary": "Sužinokite, kokios Dvynių tendencijos atskleidžia 2026 m. atostogų dovanų pirkimą, kelionių planus ir virtuvės apsikeitimą – taip pat raginimai išbandyti.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-06-12-3-dvyniu-atostogu-tendencijos-ir-raginimai-isbandyti.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Sužinokite, kokios Dvynių tendencijos atskleidžia 2026 m.",
-        "atostogų dovanų pirkimą, kelionių planus ir virtuvės apsikeitimą – taip pat raginimai išbandyti.",
-        "Kaina: Labiau panasu i mokama sprendima."
-      ],
-      "practical": {
-        "kaina": "Labiau panasu i mokama sprendima.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-        "try_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
       }
     }
   ]
