@@ -1,24 +1,50 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-09",
-  "generated_at_utc": "2026-12-09T21:56:12Z",
+  "digest_date": "2026-12-10",
+  "generated_at_utc": "2026-12-10T23:41:39Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "Kurkite sprendimų darbo eigas naudodami sprendimų API",
-      "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-      "published_iso": "2026-12-09T21:33:10Z",
-      "published_lt": "2026-12-09 21:33 UTC",
-      "summary": "OpenAI Isabel Wallace parodo, kaip naudoti sprendimų API, kad palaikymo bilietas būtų nukreiptas į atsiskaitymą, produktų palaikymą arba įjungimą. Sužinokite, kaip nustatyti pasitikėjimo slenkstį, kad komandos draugas galėtų peržiūrėti dviprasmiškus prašymus.",
+      "title": "Jūs ir taškas",
+      "link": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "published_iso": "2026-12-10T19:07:27Z",
+      "published_lt": "2026-12-10 19:07 UTC",
+      "summary": "Susipažinkite su savo tašku „ChatGPT“ – jis gali jums padėti beveik viskuo. Dabar pasiekiama „Plus“, „Pro“, „Business“ ir „Enterprise“ naudotojams sistemoje „ChatGPT“.",
       "source": "OpenAI",
-      "source_image_url": "https://i1.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-09-01-kurkite-sprendimu-darbo-eigas-naudodami-sprendimu-api.svg",
+      "source_image_url": "https://i2.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-10-01-jus-ir-taskas.svg",
       "kind": "video",
-      "video_id": "8Goad9DKtM0",
+      "video_id": "yMjaeaVdmm8",
       "bullets_lt": [
-        "OpenAI Isabel Wallace parodo, kaip naudoti sprendimų API, kad palaikymo bilietas būtų nukreiptas į atsiskaitymą, produktų palaikymą arba įjungimą.",
-        "Sužinokite, kaip nustatyti pasitikėjimo slenkstį, kad komandos draugas galėtų peržiūrėti dviprasmiškus prašymus.",
+        "Susipažinkite su savo tašku „ChatGPT“ – jis gali jums padėti beveik viskuo.",
+        "Dabar pasiekiama „Plus“, „Pro“, „Business“ ir „Enterprise“ naudotojams sistemoje „ChatGPT“.",
+        "Kaina: Labiau panasu i mokama sprendima."
+      ],
+      "practical": {
+        "kaina": "Labiau panasu i mokama sprendima.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=yMjaeaVdmm8",
+        "try_url": "https://www.youtube.com/watch?v=yMjaeaVdmm8"
+      }
+    },
+    {
+      "title": "Nauji SynthID detektoriaus atnaujinimai",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published_iso": "2026-12-10T17:00:00Z",
+      "published_lt": "2026-12-10 17:00 UTC",
+      "summary": "„Google“ atnaujina „SynthID Detector“, kad patikrintų C2PA turinio kredencialus, ir paleidžia „Verify AI“ API.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-10-02-nauji-synthid-detektoriaus-atnaujinimai.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Google“ atnaujina „SynthID Detector“, kad patikrintų C2PA turinio kredencialus, ir paleidžia „Verify AI“ API.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -28,8 +54,251 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=8Goad9DKtM0",
-        "try_url": "https://www.youtube.com/watch?v=8Goad9DKtM0"
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "try_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      }
+    },
+    {
+      "title": "Žaidimų aikštelė plečiasi į daugiau šalių ir kalbų visame pasaulyje.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published_iso": "2026-12-10T17:00:00Z",
+      "published_lt": "2026-12-10 17:00 UTC",
+      "summary": "„Google Playground“ plečiasi į daugiau nei 30 naujų šalių ir daugiau nei 40 kalbų. Kurkite ir bendrinkite naršyklės žaidimus neįrašydami kodo.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-10-03-zaidimu-aikstele-pleciasi-i-daugiau-saliu-ir-kalbu-visam.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Google Playground“ plečiasi į daugiau nei 30 naujų šalių ir daugiau nei 40 kalbų.",
+        "Kurkite ir bendrinkite naršyklės žaidimus neįrašydami kodo.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "try_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+      }
+    },
+    {
+      "title": "„Search Live“ prideda naujų vaizdinių atsakymų į jūsų balso pokalbius.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published_iso": "2026-12-10T17:00:00Z",
+      "published_lt": "2026-12-10 17:00 UTC",
+      "summary": "„Google Search Live“ dabar pateikia vaizdinius atsakymus, kad palaikytų balso pokalbius.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-10-04-search-live-prideda-nauju-vaizdiniu-atsakymu-i-jusu-bals.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Google Search Live“ dabar pateikia vaizdinius atsakymus, kad palaikytų balso pokalbius."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "try_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+      }
+    },
+    {
+      "title": "Mūsų darbas su Farm Bureau remiame JAV ūkininkus",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published_iso": "2026-12-10T16:00:00Z",
+      "published_lt": "2026-12-10 16:00 UTC",
+      "summary": "Bendradarbiaujame su Amerikos ūkio biuro federacija, siekdami paremti kaimo įmonių veiklą, pasiūlyti nemokamus mokymus ir tiesiogiai iš ūkininkų.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-10-05-musu-darbas-su-farm-bureau-remiame-jav-ukininkus.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Bendradarbiaujame su Amerikos ūkio biuro federacija, siekdami paremti kaimo įmonių veiklą, pasiūlyti nemokamus mokymus ir tiesiogiai iš ūkininkų.",
+        "Kaina: Yra nemokamas ir mokamas variantas."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
+      }
+    },
+    {
+      "title": "AI rašo kodą. Kas tai saugo? 2026 m. AI būklės išvados „AppSec“ ataskaitoje",
+      "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+      "published_iso": "2026-12-10T15:32:23Z",
+      "published_lt": "2026-12-10 15:32 UTC",
+      "summary": "„Mend.io“ „AppSec“ ataskaitoje apklausė 500 saugos specialistų dėl 2026 m. AI būklės. AI didina kodo išvestį, tačiau taip pat daugėja išvadų, priklausomybių ir atsilikimų, o „AppSec“ retai valdo AI saugą. Įrašas AI rašo kodą.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-10-06-ai-raso-koda-kas-tai-saugo-2026-m-ai-bukles-isvados-apps.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Mend.io“ „AppSec“ ataskaitoje apklausė 500 saugos specialistų dėl 2026 m.",
+        "AI būklės.",
+        "AI didina kodo išvestį, tačiau taip pat daugėja išvadų, priklausomybių ir atsilikimų, o „AppSec“ retai valdo AI saugą.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+        "try_url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"
+      }
+    },
+    {
+      "title": "„Meta“ perkelia „Velox“, savo C++ vykdymo variklį, į neutralų valdymą",
+      "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+      "published_iso": "2026-12-10T11:12:51Z",
+      "published_lt": "2026-12-10 11:12 UTC",
+      "summary": "„Meta“ prisidėjo prie „Linux Foundation“ savo atvirojo kodo C++ vykdymo variklio „Velox“. Planuojamas „Velox Foundation“, remiamas „Google“, IBM, „Microsoft“, NVIDIA ir Uber, valdys „Presto C++“ ir „Apache Gluten“ biblioteką.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-10-07-meta-perkelia-velox-savo-c-vykdymo-varikli-i-neutralu-va.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Meta“ prisidėjo prie „Linux Foundation“ savo atvirojo kodo C++ vykdymo variklio „Velox“.",
+        "Planuojamas „Velox Foundation“, remiamas „Google“, IBM, „Microsoft“, NVIDIA ir Uber, valdys „Presto C++“ ir „Apache Gluten“ biblioteką.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "NVIDIA AI ką tik sukūrė žaidimo fiziką beprotiškai greitai",
+      "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "published_iso": "2026-12-10T09:22:15Z",
+      "published_lt": "2026-12-10 09:22 UTC",
+      "summary": "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Straipsnį rasite čia: https://zhoujingyu.com/nedo/ Išbandykite: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/56333900/211 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart",
+      "source": "Two Minute Papers",
+      "source_image_url": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-10-08-nvidia-ai-ka-tik-sukure-zaidimo-fizika-beprotiskai-greit.svg",
+      "kind": "video",
+      "video_id": "BsfkD3cw1fU",
+      "bullets_lt": [
+        "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Straipsnį rasite čia: https://zhoujingyu.com/nedo/ Išbandykite: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/56333900/211 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=BsfkD3cw1fU",
+        "try_url": "https://www.youtube.com/watch?v=BsfkD3cw1fU"
+      }
+    },
+    {
+      "title": "MiniMax atvirojo kodo MFlashKV, SSD KV talpyklos variklis HBM greičiu",
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "published_iso": "2026-12-10T04:21:02Z",
+      "published_lt": "2026-12-10 04:21 UTC",
+      "summary": "„MiniMax“ turi atvirojo kodo MFlashKV, GPU valdomą NVMe variklį, kuris aptarnauja negausaus dėmesio KV talpyklą iš SSD. MiniMax-M4 agento pėdsakai atitiko visų HBM pralaidumą, tada padidino iki 53,8 000 prieigos raktų per sekundę. Įrašas „MiniMax Open-Sources MFlashKV“, SSD KV talpyklos variklis HBM greičiu, pirmą kartą pasirodė „MarkTechPost“.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-10-09-minimax-atvirojo-kodo-mflashkv-ssd-kv-talpyklos-variklis.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„MiniMax“ turi atvirojo kodo MFlashKV, GPU valdomą NVMe variklį, kuris aptarnauja negausaus dėmesio KV talpyklą iš SSD.",
+        "MiniMax-M4 agento pėdsakai atitiko visų HBM pralaidumą, tada padidino iki 53,8 000 prieigos raktų per sekundę.",
+        "Įrašas „MiniMax Open-Sources MFlashKV“, SSD KV talpyklos variklis HBM greičiu, pirmą kartą pasirodė „MarkTechPost“.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+        "try_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/"
+      }
+    },
+    {
+      "title": "„Cohere“ išleido „Transcribe 2.0“ ir 450 mln. nano kalbos atpažinimo modelį",
+      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+      "published_iso": "2026-12-09T23:43:06Z",
+      "published_lt": "2026-12-09 23:43 UTC",
+      "summary": "„Cohere Transcribe 2.0“ yra 2B atviro svorio kalbos atpažinimo modelis su žodžių laiko žymomis, 14 kalbų ir „Apache 2.0“ licencija. 450M Nano variantas skirtas vartotojų įrenginiams ir veikia 8 120 kartų realiuoju laiku 1 H100.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-10-10-cohere-isleido-transcribe-2-0-ir-450-mln-nano-kalbos-atp.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Cohere Transcribe 2.0“ yra 2B atviro svorio kalbos atpažinimo modelis su žodžių laiko žymomis, 14 kalbų ir „Apache 2.0“ licencija.",
+        "450M Nano variantas skirtas vartotojų įrenginiams ir veikia 8 120 kartų realiuoju laiku 1 H100."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+        "try_url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+      }
+    },
+    {
+      "title": "Išbandykite „Google AI Ultra“ planą tinkamose kodavimo priemonėse",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "published_iso": "2026-12-09T22:30:00Z",
+      "published_lt": "2026-12-09 22:30 UTC",
+      "summary": "Naudokite savo Google AI Ultra planą su Gemini 4 in Amp, fx iš Vercel, Hermes Agent, omp, OpenClaw, OpenCode ir Pi.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "image_url": "generated-images/2026-12-10-11-isbandykite-google-ai-ultra-plana-tinkamose-kodavimo-pri.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Naudokite savo Google AI Ultra planą su Gemini 4 in Amp, fx iš Vercel, Hermes Agent, omp, OpenClaw, OpenCode ir Pi.",
+        "Kaina: Labiau panasu i mokama sprendima.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Labiau panasu i mokama sprendima.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
       }
     },
     {
@@ -37,14 +306,14 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "published_iso": "2026-12-09T17:00:00Z",
       "published_lt": "2026-12-09 17:00 UTC",
-      "summary": "„Google“ kartu kuria Policy Compass – dirbtinio intelekto asistentą, padedantį politikos formuotojams išbandyti politikos projektus Pietų Afrikoje.",
+      "summary": "„Google“ kartu kuria Policy Compass – AI asistentą, padedantį politikos formuotojams išbandyti politikos projektus Pietų Afrikoje.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-09-02-kartu-kuriame-ai-tyrimu-asistenta-politikos-formuotojams.svg",
+      "image_url": "generated-images/2026-12-10-12-kartu-kuriame-ai-tyrimu-asistenta-politikos-formuotojams.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google“ kartu kuria Policy Compass – dirbtinio intelekto asistentą, padedantį politikos formuotojams išbandyti politikos projektus Pietų Afrikoje."
+        "„Google“ kartu kuria Policy Compass – AI asistentą, padedantį politikos formuotojams išbandyti politikos projektus Pietų Afrikoje."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -55,283 +324,6 @@
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
         "try_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-      }
-    },
-    {
-      "title": "„Meta AI“ išleido „Muse Ember 1.1“: 30% pigesnis mažas modelis, sukurtas agento papildomoms užduotims",
-      "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
-      "published_iso": "2026-12-09T12:11:22Z",
-      "published_lt": "2026-12-09 12:11 UTC",
-      "summary": "„Meta“ išleido „Muse Ember 1.1“, mažiausią „Muse“ šeimos modelį. Pagal dirbtinės analizės intelekto indeksą jis surinko 41 balą, kainuoja 0,07 USD už milijoną įvesties žetonų ir sumažina ilgai lauktą papildomą mokestį.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-09-03-meta-ai-isleido-muse-ember-1-1-30-pigesnis-mazas-modelis.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Meta“ išleido „Muse Ember 1.1“, mažiausią „Muse“ šeimos modelį.",
-        "Pagal dirbtinės analizės intelekto indeksą jis surinko 41 balą, kainuoja 0,07 USD už milijoną įvesties žetonų ir sumažina ilgai lauktą papildomą mokestį.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "$0.07, $0.07 per",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Sąrašo kaina sumažėja 30% iki 0,07 USD už milijoną įvesties žetonų.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "„Google“ išleido „Gemini 4“ tiesioginį ir tiesioginį vertimą su 0,39 s balso delsa",
-      "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-      "published_iso": "2026-12-09T11:34:21Z",
-      "published_lt": "2026-12-09 11:34 UTC",
-      "summary": "„Google DeepMind“ išleido „Gemini 4 Live“ – realaus laiko balso modelį su 0,39 s iki pirmojo garso įrašo, ir „Gemini 4 Live Translate“, skirtą daugiau nei 70 kalbų. Abu veikia „Gemini Live API“ nepakitusiomis kainomis. Įrašas „Google“ išleido „Gemini 4“ tiesioginį ir tiesioginį vertimą su 0,39 s balso delsa pirmiausia pasirodė „MarkTechPost“.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-09-04-google-isleido-gemini-4-tiesiogini-ir-tiesiogini-vertima.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Google DeepMind“ išleido „Gemini 4 Live“ – realaus laiko balso modelį su 0,39 s iki pirmojo garso įrašo, ir „Gemini 4 Live Translate“, skirtą daugiau nei 70 kalbų.",
-        "Abu veikia „Gemini Live API“ nepakitusiomis kainomis.",
-        "Įrašas „Google“ išleido „Gemini 4“ tiesioginį ir tiesioginį vertimą su 0,39 s balso delsa pirmiausia pasirodė „MarkTechPost“.",
-        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
-        "try_url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"
-      }
-    },
-    {
-      "title": "Kurkite ir redaguokite vaizdus Paieškoje naudodami „Nano Banana 3“ – geriausią kol kas vaizdo modelį.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "published_lt": "2026-12-08 17:00 UTC",
-      "summary": "Kurkite ir redaguokite vaizdus „Google“ paieškoje naudodami „Nano Banana 3“. Mėgaukitės tiksliu nuosekliu redagavimu ir skaidriais fonais.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-09-05-kurkite-ir-redaguokite-vaizdus-paieskoje-naudodami-nano-.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Kurkite ir redaguokite vaizdus „Google“ paieškoje naudodami „Nano Banana 3“.",
-        "Mėgaukitės tiksliu nuosekliu redagavimu ir skaidriais fonais."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-        "try_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
-      }
-    },
-    {
-      "title": "Prieš planuodami 2027 m., sužinokite, kas veikė 2026 m., naudodami „Google Analytics“ programą „Ask Advisor“.",
-      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published_iso": "2026-12-08T17:00:00Z",
-      "published_lt": "2026-12-08 17:00 UTC",
-      "summary": "Peržiūrėkite savo 2026 m. rezultatus naudodami „Google Analytics“ „Ask Advisor“. Pasinaudokite pokalbio Dvynių įžvalgomis, kad nustatytumėte našumą.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-09-06-pries-planuodami-2027-m-suzinokite-kas-veike-2026-m-naud.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Peržiūrėkite savo 2026 m.",
-        "rezultatus naudodami „Google Analytics“ „Ask Advisor“.",
-        "Pasinaudokite pokalbio Dvynių įžvalgomis, kad nustatytumėte našumą."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-        "try_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-      }
-    },
-    {
-      "title": "Ši nemokama AI ką tik privertė dirbtinio intelekto prenumeratas juokingai atrodyti",
-      "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "published_iso": "2026-12-08T14:23:44Z",
-      "published_lt": "2026-12-08 14:23 UTC",
-      "summary": "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 „Qwen 4 35B“ rasite čia: https://huggingface.co/Qwen/Qwen4-35B-A3B Šaltiniai: https://x.com/jurlycat/status/212374701533747 https://x.com/witcheer/status/2128798970592030934 https://x.com/analogalok/status/2128823743585902893 h",
-      "source": "Two Minute Papers",
-      "source_image_url": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-09-07-si-nemokama-ai-ka-tik-priverte-dirbtinio-intelekto-prenu.svg",
-      "kind": "video",
-      "video_id": "9cAkSBXcPUk",
-      "bullets_lt": [
-        "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 „Qwen 4 35B“ rasite čia: https://huggingface.co/Qwen/Qwen4-35B-A3B Šaltiniai: https://x.com/jurlycat/status/212374701533747 https://x.com/witcheer/status/2128798970592030934 https://x.com/analogalok/status/2128823743585902893 h.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=9cAkSBXcPUk",
-        "try_url": "https://www.youtube.com/watch?v=9cAkSBXcPUk"
-      }
-    },
-    {
-      "title": "Prisijunkite prie „Google“ ir „Kaggle“ naujojo AI Intensive vertinimo",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "published_iso": "2026-12-07T18:00:00Z",
-      "published_lt": "2026-12-07 18:00 UTC",
-      "summary": "„Google“ kartu su „Kaggle“ pradeda naują 5 dienų AI vertinimo intensyvų kursą, o registracija jau atidaryta.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-09-08-prisijunkite-prie-google-ir-kaggle-naujojo-ai-intensive-.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Google“ kartu su „Kaggle“ pradeda naują 5 dienų AI vertinimo intensyvų kursą, o registracija jau atidaryta.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261202-2024"
-      }
-    },
-    {
-      "title": "„Amazon“ išleido „Chronos-3“, 1,5 B laiko serijos modelį, valdomą pagal tekstą",
-      "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-      "published_iso": "2026-12-06T04:15:25Z",
-      "published_lt": "2026-12-06 04:15 UTC",
-      "summary": "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pagrindų modelių šeimą nuo 25M iki 1,5B parametrų. Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-09-09-amazon-isleido-chronos-3-1-5-b-laiko-serijos-modeli-vald.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Amazon“ išleido „Chronos-3“, „Apache 2.0“ laiko eilučių pagrindų modelių šeimą nuo 25M iki 1,5B parametrų.",
-        "Jis prognozuoja nulinį kadrą su 32K kontekstu ir gali būti nukreiptas naudojant paprastus tekstus apie šventes ar paleidimus.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Tada prognozuotojas kartu skaito teksto žetonus ir serijų žetonus.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Kriptografijos krizė, egzotiškos sferos, Minimax M4, Qwen4 35B, Gemini 4 Tiesiogiai: AI NAUJIENOS",
-      "link": "https://www.youtube.com/watch?v=QuMcMALeG8I",
-      "published_iso": "2026-12-06T03:32:10Z",
-      "published_lt": "2026-12-06 03:32 UTC",
-      "summary": "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt. Ačiū mūsų rėmėjui Higgsfield.",
-      "source": "AI Search",
-      "source_image_url": "https://i2.ytimg.com/vi/QuMcMALeG8I/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-09-10-kriptografijos-krize-egzotiskos-sferos-minimax-m4-qwen4-.svg",
-      "kind": "video",
-      "video_id": "QuMcMALeG8I",
-      "bullets_lt": [
-        "DIDELĖS DI NAUJIENOS: Minimax M4, RSA šifravimas nulaužtas, OpenAI matematikos proveržis, Qwen 4 35B, SeedAudio 1.5, Hy3D 3.6 ir kt.",
-        "Ačiū mūsų rėmėjui Higgsfield."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=QuMcMALeG8I",
-        "try_url": "https://www.youtube.com/watch?v=QuMcMALeG8I"
-      }
-    },
-    {
-      "title": "„Sakana AI“ pristato „HilbNets“ – vieningą geometrinio giluminio mokymosi sistemą",
-      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
-      "published_iso": "2026-12-05T15:18:20Z",
-      "published_lt": "2026-12-05 15:18 UTC",
-      "summary": "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją. GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-09-11-sakana-ai-pristato-hilbnets-vieninga-geometrinio-gilumin.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Sakana AI ir 4 universitetai pristatė HilbNets – geometrinę giluminio mokymosi sistemą, kurioje kiekvienas taškas gali atlikti visą funkciją.",
-        "GCN, pjūvių ir gabaritų tinklai tampa ypatingais atvejais, paremtais konvergencijos ir perkeliamumo įrodymais.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-      "published_iso": "2026-12-04T16:37:31Z",
-      "published_lt": "2026-12-04 16:37 UTC",
-      "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-09-12-mistral-ai-releases-crashtral-a-1-5b-crash-simulation-fo.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain.",
-        "Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch.",
-        "Atviri svarmenys Hugging Face atkeliauja sausio mėnesį.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     }
   ]
