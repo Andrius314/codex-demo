@@ -1,25 +1,54 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
   "digest_date": "2026-12-12",
-  "generated_at_utc": "2026-12-12T00:03:31Z",
+  "generated_at_utc": "2026-12-12T22:52:04Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "GPT-6.3 Astra at work",
+      "title": "„Tinking Machines“ išleido „Inkling 2 Mini Base“, 26.4B atviros bazės modelį",
+      "link": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "published_iso": "2026-12-12T00:56:45Z",
+      "published_lt": "2026-12-12 00:56 UTC",
+      "summary": "„Thinking Machines Lab“ išleido „Inkling 2 Mini Base“, iš anksto paruoštą kontrolinį tašką už „Inkling 2 Mini“. 26.4B su kilpomis MoE pristatomi pagal Apache 2.0 Hugging Face ir Tinker, kad būtų galima atlikti charakterio ir po treniruočių tyrimus.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-12-01-tinking-machines-isleido-inkling-2-mini-base-26-4b-atvir.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Thinking Machines Lab“ išleido „Inkling 2 Mini Base“, iš anksto paruoštą kontrolinį tašką už „Inkling 2 Mini“.",
+        "26.4B su kilpomis MoE pristatomi pagal Apache 2.0 Hugging Face ir Tinker, kad būtų galima atlikti charakterio ir po treniruočių tyrimus.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Jis paima neapdorotą tekstą be pokalbio šablono ir numato tikėtinus kitus žetonus.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "GPT-6.3 Astra darbe",
       "link": "https://www.youtube.com/watch?v=jgPRijtENYI",
       "published_iso": "2026-12-11T22:21:53Z",
       "published_lt": "2026-12-11 22:21 UTC",
-      "summary": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task.",
+      "summary": "Susipažinkite su GPT-6.3 Astra, mūsų kol kas galingiausiu modeliu. Nuo 3D modelių pavertimo techniniais brėžiniais iki interaktyvių prietaisų skydelių, kurie seka pasaulines siuntas, kūrimo, „Astra“ padeda komandoms imtis ambicingesnių darbų. „Terminal-Bench 4.1“ versijoje „Astra“ pranoksta konkuruojančius modelius, o už užduotį kainuoja iki 91 % mažiau.",
       "source": "OpenAI",
       "source_image_url": "https://i3.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-12-01-gpt-6-3-astra-at-work.svg",
+      "image_url": "generated-images/2026-12-12-02-gpt-6-3-astra-darbe.svg",
       "kind": "video",
       "video_id": "jgPRijtENYI",
       "bullets_lt": [
-        "Meet GPT-6.3 Astra, our most powerful model yet.",
-        "From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work.",
-        "On Terminal-Bench 4.1, Astra outperforms competing models while costing up to 91% less per task."
+        "Susipažinkite su GPT-6.3 Astra, mūsų kol kas galingiausiu modeliu.",
+        "Nuo 3D modelių pavertimo techniniais brėžiniais iki interaktyvių prietaisų skydelių, kurie seka pasaulines siuntas, kūrimo, „Astra“ padeda komandoms imtis ambicingesnių darbų.",
+        "„Terminal-Bench 4.1“ versijoje „Astra“ pranoksta konkuruojančius modelius, o už užduotį kainuoja iki 91 % mažiau."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -33,55 +62,28 @@
       }
     },
     {
-      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "title": "„Zyphra“ išleidžia „ZAYA1.5-8B-Diffusion: Savarankiškai spekuliuojantis MoE difuzijos LLM“ su 1,3 B aktyvių parametrų ir iki 2,1 karto greitesniu dekodavimu",
       "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
       "published_iso": "2026-12-11T12:02:45Z",
       "published_lt": "2026-12-11 12:02 UTC",
-      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.",
+      "summary": "Zyphra išleido ZAYA1.5-8B-Diffusion, Apache 2.0 MoE difuzijos kalbos modelį su 8.8B iš viso ir 1.3B aktyvių parametrų. Jis nubraižo ir patikrina žetonus vienu perėjimu, iššifruodamas iki 2,1 karto greičiau.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-12-02-zyphra-releases-zaya1-5-8b-diffusion-a-self-speculative-.svg",
+      "image_url": "generated-images/2026-12-12-03-zyphra-isleidzia-zaya1-5-8b-diffusion-savarankiskai-spek.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters.",
-        "It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
-        "try_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
-      }
-    },
-    {
-      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-      "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-      "published_iso": "2026-12-11T03:32:19Z",
-      "published_lt": "2026-12-11 03:32 UTC",
-      "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-12-03-sakana-ai-autosim-turns-physical-data-into-executable-si.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data.",
-        "It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Zyphra išleido ZAYA1.5-8B-Diffusion, Apache 2.0 MoE difuzijos kalbos modelį su 8.8B iš viso ir 1.3B aktyvių parametrų.",
+        "Jis nubraižo ir patikrina žetonus vienu perėjimu, iššifruodamas iki 2,1 karto greičiau.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
+        "online_limitai": "Vienas svarmenų rinkinys nubrėžia žetonus su užmaskuota sklaida ir patikrina juos autoregresyviai.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -89,27 +91,52 @@
       }
     },
     {
-      "title": "New FREE local \"Nanobanana\" is here. 4K + precise editing",
+      "title": "„Sakana AI AutoSim“ paverčia fizinius duomenis vykdomu modeliavimo kodu",
+      "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "published_iso": "2026-12-11T03:32:19Z",
+      "published_lt": "2026-12-11 03:32 UTC",
+      "summary": "„Sakana AI“ išleido „AutoSim“ – atvirojo kodo sistemą, kurioje kodavimo agentai iš duomenų rašo skaitomus fizikos simuliatorius. Ji paskelbė mažiausią paskutinio žingsnio klaidą 9 iš 20 duomenų rinkinių, aplenkdama ShinkaEvolve ir DISCO.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-12-04-sakana-ai-autosim-pavercia-fizinius-duomenis-vykdomu-mod.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Sakana AI“ išleido „AutoSim“ – atvirojo kodo sistemą, kurioje kodavimo agentai iš duomenų rašo skaitomus fizikos simuliatorius.",
+        "Ji paskelbė mažiausią paskutinio žingsnio klaidą 9 iš 20 duomenų rinkinių, aplenkdama ShinkaEvolve ir DISCO."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+        "try_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/"
+      }
+    },
+    {
+      "title": "Nauja NEMOKAMA vietinė „Nanobanana“ jau čia. 4K + tikslus redagavimas",
       "link": "https://www.youtube.com/watch?v=UceVAUQfJmU",
       "published_iso": "2026-12-11T03:11:00Z",
       "published_lt": "2026-12-11 03:11 UTC",
-      "summary": "Ideogram 4.6 dev review & tutorial. How to use Ideogram 4.6 in ComfyUI. Free offline image generator & editor.",
+      "summary": "Ideograma 4.6 dev apžvalga ir pamoka. Kaip naudoti Ideogram 4.6 ComfyUI. Nemokamas vaizdų generatorius ir redaktorius neprisijungus.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/UceVAUQfJmU/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-12-04-new-free-local-nanobanana-is-here-4k-precise-editing.svg",
+      "image_url": "generated-images/2026-12-12-05-nauja-nemokama-vietine-nanobanana-jau-cia-4k-tikslus-red.svg",
       "kind": "video",
       "video_id": "UceVAUQfJmU",
       "bullets_lt": [
-        "Ideogram 4.6 dev review & tutorial.",
-        "How to use Ideogram 4.6 in ComfyUI.",
-        "Free offline image generator & editor.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+        "Ideograma 4.6 dev apžvalga ir pamoka.",
+        "Kaip naudoti Ideogram 4.6 ComfyUI.",
+        "Nemokamas vaizdų generatorius ir redaktorius neprisijungus.",
+        "Kaina: Yra nemokamas ir mokamas variantas."
       ],
       "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
@@ -118,18 +145,18 @@
       }
     },
     {
-      "title": "New updates to SynthID Detector",
+      "title": "Nauji SynthID detektoriaus atnaujinimai",
       "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "published_iso": "2026-12-10T17:00:00Z",
       "published_lt": "2026-12-10 17:00 UTC",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+      "summary": "„Google“ atnaujina „SynthID Detector“, kad patikrintų C2PA turinio kredencialus, ir paleidžia „Verify AI“ API.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-12-05-new-updates-to-synthid-detector.svg",
+      "image_url": "generated-images/2026-12-12-06-nauji-synthid-detektoriaus-atnaujinimai.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+        "„Google“ atnaujina „SynthID Detector“, kad patikrintų C2PA turinio kredencialus, ir paleidžia „Verify AI“ API.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -144,19 +171,19 @@
       }
     },
     {
-      "title": "Playground is expanding to more countries and languages around the world.",
+      "title": "Žaidimų aikštelė plečiasi į daugiau šalių ir kalbų visame pasaulyje.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "published_iso": "2026-12-10T17:00:00Z",
       "published_lt": "2026-12-10 17:00 UTC",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.",
+      "summary": "„Google Playground“ plečiasi į daugiau nei 30 naujų šalių ir daugiau nei 40 kalbų. Kurkite ir bendrinkite naršyklės žaidimus neįrašydami kodo.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-12-06-playground-is-expanding-to-more-countries-and-languages-.svg",
+      "image_url": "generated-images/2026-12-12-07-zaidimu-aikstele-pleciasi-i-daugiau-saliu-ir-kalbu-visam.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Google Playground expands to 30+ new countries and 40+ languages.",
-        "Build and share browser games without writing code.",
+        "„Google Playground“ plečiasi į daugiau nei 30 naujų šalių ir daugiau nei 40 kalbų.",
+        "Kurkite ir bendrinkite naršyklės žaidimus neįrašydami kodo.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -171,18 +198,18 @@
       }
     },
     {
-      "title": "Search Live adds new visual responses for your voice conversations.",
+      "title": "„Search Live“ prideda naujų vaizdinių atsakymų į jūsų balso pokalbius.",
       "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "published_iso": "2026-12-10T17:00:00Z",
       "published_lt": "2026-12-10 17:00 UTC",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations.",
+      "summary": "„Google Search Live“ dabar pateikia vaizdinius atsakymus, kad palaikytų balso pokalbius.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-12-07-search-live-adds-new-visual-responses-for-your-voice-con.svg",
+      "image_url": "generated-images/2026-12-12-08-search-live-prideda-nauju-vaizdiniu-atsakymu-i-jusu-bals.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Google Search Live now delivers visual responses to support voice conversations."
+        "„Google Search Live“ dabar pateikia vaizdinius atsakymus, kad palaikytų balso pokalbius."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -196,21 +223,22 @@
       }
     },
     {
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "title": "Mūsų darbas su Farm Bureau, siekiant paremti JAV ūkininkus",
       "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "published_iso": "2026-12-10T16:00:00Z",
       "published_lt": "2026-12-10 16:00 UTC",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "summary": "Bendradarbiaujame su Amerikos ūkių biuro federacija, siekdami paremti kaimo įmones, siūlyti nemokamus mokymus ir tiesiogiai išgirsti iš ūkininkų.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-12-08-our-work-with-the-farm-bureau-to-support-u-s-farmers.svg",
+      "image_url": "generated-images/2026-12-12-09-musu-darbas-su-farm-bureau-siekiant-paremti-jav-ukininku.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+        "Bendradarbiaujame su Amerikos ūkių biuro federacija, siekdami paremti kaimo įmones, siūlyti nemokamus mokymus ir tiesiogiai išgirsti iš ūkininkų.",
+        "Kaina: Yra nemokamas ir mokamas variantas."
       ],
       "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
+        "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
@@ -221,27 +249,25 @@
       }
     },
     {
-      "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+      "title": "AI rašo kodą. Kas tai saugo? 2026 m. AI būklės išvados „AppSec“ ataskaitoje",
       "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
       "published_iso": "2026-12-10T15:32:23Z",
       "published_lt": "2026-12-10 15:32 UTC",
-      "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code.",
+      "summary": "„Mend.io“ „AppSec“ ataskaitoje apklausė 500 saugos specialistų dėl 2026 m. AI būklės. AI didina kodo išvestį, tačiau taip pat daugėja išvadų, priklausomybių ir atsilikimų, o „AppSec“ retai valdo AI saugą. Įrašas AI rašo kodą.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-12-09-ai-writes-the-code-who-s-securing-it-findings-from-the-2.svg",
+      "image_url": "generated-images/2026-12-12-10-ai-raso-koda-kas-tai-saugo-2026-m-ai-bukles-isvados-apps.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report.",
-        "AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.",
-        "The post AI Writes the Code.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+        "„Mend.io“ „AppSec“ ataskaitoje apklausė 500 saugos specialistų dėl 2026 m.",
+        "AI būklės.",
+        "AI didina kodo išvestį, tačiau taip pat daugėja išvadų, priklausomybių ir atsilikimų, o „AppSec“ retai valdo AI saugą."
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Neaptikta siame saltinyje.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
@@ -250,46 +276,45 @@
       }
     },
     {
-      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "title": "„Meta“ perkelia „Velox“, savo C++ vykdymo variklį, į neutralų valdymą",
       "link": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
       "published_iso": "2026-12-10T11:12:51Z",
       "published_lt": "2026-12-10 11:12 UTC",
-      "summary": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten.",
+      "summary": "„Meta“ prisidėjo prie „Linux Foundation“ savo atvirojo kodo C++ vykdymo variklio „Velox“. Planuojamas „Velox Foundation“, kurį remia „Google“, IBM, „Microsoft“, NVIDIA ir Uber, valdys „Presto C++“ ir „Apache Gluten“ biblioteką.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-12-10-meta-moves-velox-its-c-execution-engine-to-neutral-gover.svg",
+      "image_url": "generated-images/2026-12-12-11-meta-perkelia-velox-savo-c-vykdymo-varikli-i-neutralu-va.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation.",
-        "A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+        "„Meta“ prisidėjo prie „Linux Foundation“ savo atvirojo kodo C++ vykdymo variklio „Velox“.",
+        "Planuojamas „Velox Foundation“, kurį remia „Google“, IBM, „Microsoft“, NVIDIA ir Uber, valdys „Presto C++“ ir „Apache Gluten“ biblioteką.",
+        "Kaina: Labiau panasu i mokama sprendima."
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Labiau panasu i mokama sprendima.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+        "try_url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/"
       }
     },
     {
-      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "title": "NVIDIA AI ką tik sukūrė žaidimo fiziką beprotiškai greitai",
       "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
       "published_iso": "2026-12-10T09:22:15Z",
       "published_lt": "2026-12-10 09:22 UTC",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/2130085353239261390 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart",
+      "summary": "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Straipsnį rasite čia: https://zhoujingyu.com/nedo/ Išbandykite: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/56333900/211 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart",
       "source": "Two Minute Papers",
       "source_image_url": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-12-11-nvidia-s-ai-just-made-game-physics-insanely-fast.svg",
+      "image_url": "generated-images/2026-12-12-12-nvidia-ai-ka-tik-sukure-zaidimo-fizika-beprotiskai-greit.svg",
       "kind": "video",
       "video_id": "BsfkD3cw1fU",
       "bullets_lt": [
-        "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/2130085353239261390 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart.",
+        "❤️ Patikrinkite „Lambda“ čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers 📝 Straipsnį rasite čia: https://zhoujingyu.com/nedo/ Išbandykite: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/56333900/211 https://github.com/scottstts/NeDO-Web-Sim https://x.com/serozdart.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai."
       ],
       "practical": {
@@ -301,36 +326,6 @@
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=BsfkD3cw1fU",
         "try_url": "https://www.youtube.com/watch?v=BsfkD3cw1fU"
-      }
-    },
-    {
-      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-      "published_iso": "2026-12-10T04:21:02Z",
-      "published_lt": "2026-12-10 04:21 UTC",
-      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-12-12-minimax-open-sources-mflashkv-an-ssd-kv-cache-engine-at-.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs.",
-        "On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s.",
-        "The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     }
   ]
