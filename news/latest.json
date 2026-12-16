@@ -1,53 +1,25 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
   "digest_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T02:44:18Z",
+  "generated_at_utc": "2026-12-16T17:43:20Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "„Alibaba“ atvirojo kodo „OpenGuardrail“ – AI agentų įrodymų vartai",
-      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "published_iso": "2026-12-16T01:13:58Z",
-      "published_lt": "2026-12-16 01:13 UTC",
-      "summary": "„Alibaba OpenGuardrail“ yra atvirojo kodo paslauga, kuri agento pateiktus įrodymus paverčia sprendimais LEISTI arba ATLEISTI. Jis apsaugo MCP įrankių iškvietimus, failų ištrynimą ir gamybos išleidimą, tačiau jis išlieka alfa peržiūra be paskelbtų etalonų.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-01-alibaba-atvirojo-kodo-openguardrail-ai-agentu-irodymu-va.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Alibaba OpenGuardrail“ yra atvirojo kodo paslauga, kuri agento pateiktus įrodymus paverčia sprendimais LEISTI arba ATLEISTI.",
-        "Jis apsaugo MCP įrankių iškvietimus, failų ištrynimą ir gamybos išleidimą, tačiau jis išlieka alfa peržiūra be paskelbtų etalonų.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Prieinama kaip beta/preview."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Viešasis kodas yra kūrimo peržiūra.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Prieinama kaip beta/preview.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Uždarymo diena | Praleiskite dieną bet ką naudodami „ChatGPT“ (oficialus)",
-      "link": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
-      "published_iso": "2026-12-15T19:30:15Z",
-      "published_lt": "2026-12-15 19:30 UTC",
-      "summary": "Kai kampinė parduotuvė, kurioje jie dirba, pradedama parduoti, Trey ir jo bendradarbiai turi laukinę mintį: o jei jie patys ją nusipirks? Naudodami „ChatGPT“ galite imtis dalykų, kurių dar niekada nedarėte, ir naudodami tašką suskirstyti naujas sąvokas, tvarkyti dokumentus ir vadovauti tolesniems veiksmams.",
+      "title": "How Brex is testing OpenAI Daybreak for security reviews",
+      "link": "https://www.youtube.com/shorts/qGPcbMvx6ew",
+      "published_iso": "2026-12-16T16:38:28Z",
+      "published_lt": "2026-12-16 16:38 UTC",
+      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations. https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
       "source": "OpenAI",
-      "source_image_url": "https://i3.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-16-02-uzdarymo-diena-praleiskite-diena-bet-ka-naudodami-chatgp.svg",
+      "source_image_url": "https://i2.ytimg.com/vi/qGPcbMvx6ew/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-16-01-how-brex-is-testing-openai-daybreak-for-security-reviews.svg",
       "kind": "video",
-      "video_id": "v7i4x1S1PqQ",
+      "video_id": "qGPcbMvx6ew",
       "bullets_lt": [
-        "Kai kampinė parduotuvė, kurioje jie dirba, pradedama parduoti, Trey ir jo bendradarbiai turi laukinę mintį: o jei jie patys ją nusipirks?",
-        "Naudodami „ChatGPT“ galite imtis dalykų, kurių dar niekada nedarėte, ir naudodami tašką suskirstyti naujas sąvokas, tvarkyti dokumentus ir vadovauti tolesniems veiksmams."
+        "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review.",
+        "Brex’s engineers still decide what needs a fix, with more time for complex investigations.",
+        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -56,23 +28,187 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=v7i4x1S1PqQ",
-        "try_url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/qGPcbMvx6ew",
+        "try_url": "https://www.youtube.com/shorts/qGPcbMvx6ew"
       }
     },
     {
-      "title": "Naudingesnis kūrybinis agentas sistemoje „Google Flow“.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published_iso": "2026-12-15T18:00:00Z",
-      "published_lt": "2026-12-15 18:00 UTC",
-      "summary": "„Google Flow“ agentas pradeda eksperimentinę AI Ultra peržiūrą, padėdamas trumpus paversti baigtais kelių kadrų vaizdo įrašais vienoje darbo vietoje.",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_iso": "2026-12-16T16:00:00Z",
+      "published_lt": "2026-12-16 16:00 UTC",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-03-naudingesnis-kurybinis-agentas-sistemoje-google-flow.svg",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-16-02-advancing-frontier-cyber-defense-with-gemini-titanium.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google Flow“ agentas pradeda eksperimentinę AI Ultra peržiūrą, padėdamas trumpus paversti baigtais kelių kadrų vaizdo įrašais vienoje darbo vietoje.",
+        "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+      }
+    },
+    {
+      "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+      "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+      "published_iso": "2026-12-16T15:27:54Z",
+      "published_lt": "2026-12-16 15:27 UTC",
+      "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-16-03-google-releases-lyria-4-music-model-with-stem-edits-and-.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song.",
+        "It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
+        "The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
+        "Kaina: Labiau panasu i mokama sprendima.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Labiau panasu i mokama sprendima.",
+        "kainos_detales": "$0.10 per",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+        "try_url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/"
+      }
+    },
+    {
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "published_iso": "2026-12-16T11:04:07Z",
+      "published_lt": "2026-12-16 11:04 UTC",
+      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-16-04-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-f.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents.",
+        "It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.",
+        "The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+        "try_url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+      }
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "published_iso": "2026-12-16T10:26:22Z",
+      "published_lt": "2026-12-16 10:26 UTC",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/2132498350578581585 https://x.com/Super_Nius/status/2132460434422960298/",
+      "source": "Two Minute Papers",
+      "source_image_url": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-16-05-deepseek-s-new-ai-this-is-where-it-gets-insane.svg",
+      "kind": "video",
+      "video_id": "WsdgTvE8N4A",
+      "bullets_lt": [
+        "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/2132498350578581585 https://x.com/Super_Nius/status/2132460434422960298/.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=WsdgTvE8N4A",
+        "try_url": "https://www.youtube.com/watch?v=WsdgTvE8N4A"
+      }
+    },
+    {
+      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+      "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+      "published_iso": "2026-12-16T02:12:42Z",
+      "published_lt": "2026-12-16 02:12 UTC",
+      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-16-06-base-labs-releases-nibbling-inkling-2-small-with-35-fewe.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small.",
+        "It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens.",
+        "Weights are non-commercial.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+        "try_url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
+      }
+    },
+    {
+      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "published_iso": "2026-12-16T01:13:58Z",
+      "published_lt": "2026-12-16 01:13 UTC",
+      "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-16-07-alibaba-open-sources-openguardrail-an-evidence-gate-for-.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions.",
+        "It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Prieinamumas: Prieinama kaip beta/preview."
+      ],
+      "practical": {
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Prieinama kaip beta/preview.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+        "try_url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/"
+      }
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "published_iso": "2026-12-15T18:00:00Z",
+      "published_lt": "2026-12-15 18:00 UTC",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-16-08-a-more-helpful-creative-agent-in-google-flow.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
         "Kaina: Labiau panasu i mokama sprendima.",
         "Prieinamumas: Prieinama kaip beta/preview."
       ],
@@ -80,7 +216,7 @@
         "kaina": "Labiau panasu i mokama sprendima.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Kurkite 60 sekundžių kelių kadrų vaizdo įrašus naudodami naują „Google Flow“ agento peržiūrą.",
+        "online_limitai": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Prieinama kaip beta/preview.",
         "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
@@ -88,18 +224,18 @@
       }
     },
     {
-      "title": "Kaip „Gemini 4“ padeda mokslininkams paspartinti savo tyrimus",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "published_iso": "2026-12-15T17:30:00Z",
       "published_lt": "2026-12-15 17:30 UTC",
-      "summary": "Sužinokite, kaip „Gemini 4“ ir „Google Antigravity“ pagreitina kvantinės fizikos, baltymų biologijos ir mokslinio modeliavimo atradimus.",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-04-kaip-gemini-4-padeda-mokslininkams-paspartinti-savo-tyri.svg",
+      "image_url": "generated-images/2026-12-16-09-how-gemini-4-is-helping-scientists-accelerate-their-rese.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Sužinokite, kaip „Gemini 4“ ir „Google Antigravity“ pagreitina kvantinės fizikos, baltymų biologijos ir mokslinio modeliavimo atradimus."
+        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -113,18 +249,18 @@
       }
     },
     {
-      "title": "Kaip mokslininkai iš tikrųjų naudoja AI, rodo nauji duomenys",
+      "title": "How scientists really use AI, according to new data",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "published_iso": "2026-12-15T15:00:00Z",
       "published_lt": "2026-12-15 15:00 UTC",
-      "summary": "Nauji „Google“, „Google DeepMind“ ir „MIT FutureTech“ tyrimai rodo, kaip mokslininkai naudoja dirbtinį intelektą, norėdami sutaupyti laiko ir atsakyti į naujus klausimus.",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-05-kaip-mokslininkai-is-tikruju-naudoja-ai-rodo-nauji-duome.svg",
+      "image_url": "generated-images/2026-12-16-10-how-scientists-really-use-ai-according-to-new-data.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Nauji „Google“, „Google DeepMind“ ir „MIT FutureTech“ tyrimai rodo, kaip mokslininkai naudoja dirbtinį intelektą, norėdami sutaupyti laiko ir atsakyti į naujus klausimus."
+        "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -138,19 +274,19 @@
       }
     },
     {
-      "title": "3 dalykai, kuriuos išmokome iš 60 milijonų AI sąveikų",
+      "title": "3 things we learned from 60 million AI interactions",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "published_iso": "2026-12-15T14:00:00Z",
       "published_lt": "2026-12-15 14:00 UTC",
-      "summary": "DI dabar paliečia beveik 4 iš 5 profesijų, tačiau 9 iš 10 pokalbių vyksta ne darbo metu. Štai ką dar rodo mūsų naujausi ATLAS duomenys.",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-06-3-dalykai-kuriuos-ismokome-is-60-milijonu-ai-saveiku.svg",
+      "image_url": "generated-images/2026-12-16-11-3-things-we-learned-from-60-million-ai-interactions.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "DI dabar paliečia beveik 4 iš 5 profesijų, tačiau 9 iš 10 pokalbių vyksta ne darbo metu.",
-        "Štai ką dar rodo mūsų naujausi ATLAS duomenys."
+        "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
+        "Here’s what else our latest ATLAS data shows."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -164,104 +300,20 @@
       }
     },
     {
-      "title": "„OpenAI“ GPT 6.3 „Astra“ tampa vis sunkiau valdomas",
-      "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "published_iso": "2026-12-15T12:39:27Z",
-      "published_lt": "2026-12-15 12:39 UTC",
-      "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-s:stra.pdf https://x.com/Dimillian/status/2131676819099361417 https://x.com/korodesign/status",
-      "source": "Two Minute Papers",
-      "source_image_url": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-16-07-openai-gpt-6-3-astra-tampa-vis-sunkiau-valdomas.svg",
-      "kind": "video",
-      "video_id": "OvlxQGTuwow",
-      "bullets_lt": [
-        "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-s:stra.pdf https://x.com/Dimillian/status/2131676819099361417 https://x.com/korodesign/status.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=OvlxQGTuwow",
-        "try_url": "https://www.youtube.com/watch?v=OvlxQGTuwow"
-      }
-    },
-    {
-      "title": "„Genmo“ pristato „Mochi 2“: 45B pasaulinį robotų valdymo modelį",
+      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
       "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
       "published_iso": "2026-12-15T12:30:29Z",
       "published_lt": "2026-12-15 12:30 UTC",
-      "summary": "„Genmo“ pristatė „Mochi 2“ pasaulio modelį – 45B sistemą, kuri imituoja robotus ir valdo juos be nulio. Ji praneša apie 59,6 % „MolmoSpaces“ ir realiojo laiko konvejerinį valdymą 1 NVIDIA B200. Įrašas „Genmo“ pristato „Mochi 2: 45B World Model for Robot Control“ appeared first on MarkTechPost.",
+      "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-08-genmo-pristato-mochi-2-45b-pasaulini-robotu-valdymo-mode.svg",
+      "image_url": "generated-images/2026-12-16-12-genmo-introduces-mochi-2-a-45b-world-model-for-robot-con.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Genmo“ pristatė „Mochi 2“ pasaulio modelį – 45B sistemą, kuri imituoja robotus ir valdo juos be nulio.",
-        "Ji praneša apie 59,6 % „MolmoSpaces“ ir realiojo laiko konvejerinį valdymą 1 NVIDIA B200.",
-        "Įrašas „Genmo“ pristato „Mochi 2: 45B World Model for Robot Control“ appeared first on MarkTechPost.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "„OpenAI Skydive“ leidžia naudoti balso kompiuterį realiuoju laiku „Mac“ sistemoje „ChatGPT“.",
-      "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-      "published_iso": "2026-12-15T11:01:02Z",
-      "published_lt": "2026-12-15 11:01 UTC",
-      "summary": "„OpenAI Skydive“ yra naujas „MacOS“ skirtas „ChatGPT“ darbalaukio režimas, kuris modeliui perduoda tiesioginį ekrano vaizdo įrašą. Jis veikia pagal balsą arba tekstą ir užbaigia OSWorld 2.1 užduotis maždaug per 2 minutes, palyginti su 11. The Post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT sistemoje Mac appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-09-openai-skydive-leidzia-naudoti-balso-kompiuteri-realiuoj.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„OpenAI Skydive“ yra naujas „MacOS“ skirtas „ChatGPT“ darbalaukio režimas, kuris modeliui perduoda tiesioginį ekrano vaizdo įrašą.",
-        "Jis veikia pagal balsą arba tekstą ir užbaigia OSWorld 2.1 užduotis maždaug per 2 minutes, palyginti su 11.",
-        "The Post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT sistemoje Mac appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "GPT 6.3 Astra tiesiog pribloškė visus",
-      "link": "https://www.youtube.com/watch?v=26Tp2ACyhsw",
-      "published_iso": "2026-12-15T03:26:06Z",
-      "published_lt": "2026-12-15 03:26 UTC",
-      "summary": "„OpenAI GPT 6.3 Astra“ visa apžvalga. Ačiū mūsų rėmėjui Higgsfield.",
-      "source": "AI Search",
-      "source_image_url": "https://i3.ytimg.com/vi/26Tp2ACyhsw/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-16-10-gpt-6-3-astra-tiesiog-pribloske-visus.svg",
-      "kind": "video",
-      "video_id": "26Tp2ACyhsw",
-      "bullets_lt": [
-        "„OpenAI GPT 6.3 Astra“ visa apžvalga.",
-        "Ačiū mūsų rėmėjui Higgsfield."
+        "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot.",
+        "It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.",
+        "The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost ."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -270,66 +322,8 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=26Tp2ACyhsw",
-        "try_url": "https://www.youtube.com/watch?v=26Tp2ACyhsw"
-      }
-    },
-    {
-      "title": "Geriausios išvadų platformos, skirtos Kimi K3.1 Pro ir DeepSeek V4.1 Flash (2026 m. gruodžio mėn.)",
-      "link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-      "published_iso": "2026-12-15T00:10:03Z",
-      "published_lt": "2026-12-15 00:10 UTC",
-      "summary": "„Kimi K3.1 Pro“ ir „DeepSeek V4.1 Flash“ dabar veikia 30 ir daugiau išvadų pagrindiniuose kompiuteriuose. Lyginame kainą, pralaidumą, delsą ir agento užduočių klaidų dažnius, taip pat aparatūros poreikius ir licencijas, kad rastume geriausią tiekėją kiekvienam darbo krūviui.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-11-geriausios-isvadu-platformos-skirtos-kimi-k3-1-pro-ir-de.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Kimi K3.1 Pro“ ir „DeepSeek V4.1 Flash“ dabar veikia 30 ir daugiau išvadų pagrindiniuose kompiuteriuose.",
-        "Lyginame kainą, pralaidumą, delsą ir agento užduočių klaidų dažnius, taip pat aparatūros poreikius ir licencijas, kad rastume geriausią tiekėją kiekvienam darbo krūviui.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214 prideda kompiuterio naudojimą ir lygiagrečius įrankių iškvietimus",
-      "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-      "published_iso": "2026-12-14T18:23:33Z",
-      "published_lt": "2026-12-14 18:23 UTC",
-      "summary": "DeepSeek-V4.1-Flash-1214 yra MIT licencijuotas V4.1-Flash naujinimas, kuris papildo stalinio kompiuterio naudojimą ir lygiagrečius įrankių iškvietimus. Terminal-Bench 4.1 jis gauna 61,1 balo, palyginti su 39,2, nepakitusiomis API kainomis. Įrašas DeepSeek-V4.1-Flash-1214 prideda kompiuterio naudojimą ir lygiagrečius įrankio iškvietimus appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-12-deepseek-v4-1-flash-1214-prideda-kompiuterio-naudojima-i.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "DeepSeek-V4.1-Flash-1214 yra MIT licencijuotas V4.1-Flash naujinimas, kuris papildo stalinio kompiuterio naudojimą ir lygiagrečius įrankių iškvietimus.",
-        "Terminal-Bench 4.1 jis gauna 61,1 balo, palyginti su 39,2, nepakitusiomis API kainomis.",
-        "Įrašas DeepSeek-V4.1-Flash-1214 prideda kompiuterio naudojimą ir lygiagrečius įrankio iškvietimus appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+        "try_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/"
       }
     }
   ]
