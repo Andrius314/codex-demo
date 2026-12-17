@@ -1,25 +1,54 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-16",
-  "generated_at_utc": "2026-12-16T17:43:20Z",
+  "digest_date": "2026-12-17",
+  "generated_at_utc": "2026-12-17T13:55:34Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "How Brex is testing OpenAI Daybreak for security reviews",
-      "link": "https://www.youtube.com/shorts/qGPcbMvx6ew",
-      "published_iso": "2026-12-16T16:38:28Z",
-      "published_lt": "2026-12-16 16:38 UTC",
-      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations. https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
-      "source": "OpenAI",
-      "source_image_url": "https://i2.ytimg.com/vi/qGPcbMvx6ew/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-16-01-how-brex-is-testing-openai-daybreak-for-security-reviews.svg",
-      "kind": "video",
-      "video_id": "qGPcbMvx6ew",
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "published_iso": "2026-12-17T09:25:17Z",
+      "published_lt": "2026-12-17 09:25 UTC",
+      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-17-01-typesafe-ai-releases-jev-1-16-decision-model-with-24-mon.svg",
+      "kind": "article",
+      "video_id": "",
       "bullets_lt": [
-        "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review.",
-        "Brex’s engineers still decide what needs a fix, with more time for complex investigations.",
-        "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/."
+        "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
+        "It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.",
+        "The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+        "Prieinamumas: Prieinama kaip beta/preview."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.02",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Prieinama kaip beta/preview.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "link": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "published_iso": "2026-12-17T09:09:39Z",
+      "published_lt": "2026-12-17 09:09 UTC",
+      "summary": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further.",
+      "source": "OpenAI",
+      "source_image_url": "https://i4.ytimg.com/vi/orzfno7-BBo/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-17-02-how-perfectted-is-making-ai-everyone-s-advantage-with-ch.svg",
+      "kind": "video",
+      "video_id": "orzfno7-BBo",
+      "bullets_lt": [
+        "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns.",
+        "Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -28,8 +57,95 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/qGPcbMvx6ew",
-        "try_url": "https://www.youtube.com/shorts/qGPcbMvx6ew"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=orzfno7-BBo",
+        "try_url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+      }
+    },
+    {
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "published_iso": "2026-12-17T05:25:14Z",
+      "published_lt": "2026-12-17 05:25 UTC",
+      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-17-03-perplexity-ai-releases-guardian-1-decider-a-decision-mod.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass.",
+        "It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.02 per",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+      "published_iso": "2026-12-17T02:26:09Z",
+      "published_lt": "2026-12-17 02:26 UTC",
+      "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works-150x150.png",
+      "image_url": "generated-images/2026-12-17-04-best-ai-decision-models-in-2026-10-models-ranked-and-com.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "We rank the 10 best AI decision models of 2026 by independent Decision Index score.",
+        "The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.",
+        "The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "They write no text, so you pay only for input tokens.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+      "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+      "published_iso": "2026-12-17T01:08:19Z",
+      "published_lt": "2026-12-17 01:08 UTC",
+      "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-17-05-google-releases-gemini-decision-2-a-multimodal-model-sco.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text.",
+        "It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Prieinama kaip beta/preview."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.10 per",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Prieinama kaip beta/preview.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
@@ -40,7 +156,7 @@
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-02-advancing-frontier-cyber-defense-with-gemini-titanium.svg",
+      "image_url": "generated-images/2026-12-17-06-advancing-frontier-cyber-defense-with-gemini-titanium.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -65,25 +181,26 @@
       "summary": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-03-google-releases-lyria-4-music-model-with-stem-edits-and-.svg",
+      "image_url": "generated-images/2026-12-17-07-google-releases-lyria-4-music-model-with-stem-edits-and-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song.",
         "It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.",
         "The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost .",
-        "Kaina: Labiau panasu i mokama sprendima.",
-        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
-        "kaina": "Labiau panasu i mokama sprendima.",
-        "kainos_detales": "$0.10 per",
-        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-        "online_limitai": "Neaptikta siame saltinyje.",
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.10 per, $0.10",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Google releases Lyria 4, a music model with section and stem editing, 5-minute songs and $0.10 API requests.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
-        "try_url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/"
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
@@ -94,24 +211,26 @@
       "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-04-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-f.svg",
+      "image_url": "generated-images/2026-12-17-08-nvidia-releases-nemotron-3-5-decision-an-open-8b-model-f.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents.",
         "It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.",
         "The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost .",
+        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
+        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
-        "try_url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
@@ -122,7 +241,7 @@
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/2132498350578581585 https://x.com/Super_Nius/status/2132460434422960298/",
       "source": "Two Minute Papers",
       "source_image_url": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-16-05-deepseek-s-new-ai-this-is-where-it-gets-insane.svg",
+      "image_url": "generated-images/2026-12-17-09-deepseek-s-new-ai-this-is-where-it-gets-insane.svg",
       "kind": "video",
       "video_id": "WsdgTvE8N4A",
       "bullets_lt": [
@@ -148,24 +267,26 @@
       "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-06-base-labs-releases-nibbling-inkling-2-small-with-35-fewe.svg",
+      "image_url": "generated-images/2026-12-17-10-base-labs-releases-nibbling-inkling-2-small-with-35-fewe.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small.",
         "It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens.",
         "Weights are non-commercial.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
       ],
       "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
+        "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
         "online_limitai": "It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
-        "try_url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
@@ -176,24 +297,25 @@
       "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-07-alibaba-open-sources-openguardrail-an-evidence-gate-for-.svg",
+      "image_url": "generated-images/2026-12-17-11-alibaba-open-sources-openguardrail-an-evidence-gate-for-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions.",
         "It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Prieinama kaip beta/preview."
       ],
       "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+        "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
         "online_limitai": "It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Prieinama kaip beta/preview.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-        "try_url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }
     },
     {
@@ -204,7 +326,7 @@
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-08-a-more-helpful-creative-agent-in-google-flow.svg",
+      "image_url": "generated-images/2026-12-17-12-a-more-helpful-creative-agent-in-google-flow.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -221,109 +343,6 @@
         "prieinamumas": "Prieinama kaip beta/preview.",
         "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
         "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
-      }
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published_iso": "2026-12-15T17:30:00Z",
-      "published_lt": "2026-12-15 17:30 UTC",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-09-how-gemini-4-is-helping-scientists-accelerate-their-rese.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
-      }
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published_iso": "2026-12-15T15:00:00Z",
-      "published_lt": "2026-12-15 15:00 UTC",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-10-how-scientists-really-use-ai-according-to-new-data.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
-      }
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "published_iso": "2026-12-15T14:00:00Z",
-      "published_lt": "2026-12-15 14:00 UTC",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-16-11-3-things-we-learned-from-60-million-ai-interactions.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
-        "Here’s what else our latest ATLAS data shows."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
-      }
-    },
-    {
-      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-      "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-      "published_iso": "2026-12-15T12:30:29Z",
-      "published_lt": "2026-12-15 12:30 UTC",
-      "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-16-12-genmo-introduces-mochi-2-a-45b-world-model-for-robot-con.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot.",
-        "It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.",
-        "The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost ."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-        "try_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/"
       }
     }
   ]
