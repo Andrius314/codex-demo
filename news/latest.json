@@ -1,25 +1,134 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-18",
-  "generated_at_utc": "2026-12-18T13:32:23Z",
+  "digest_date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T12:53:35Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "published_iso": "2026-12-18T11:58:44Z",
-      "published_lt": "2026-12-18 11:58 UTC",
-      "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code?",
+      "title": "Liquid AI ParaTTT traukiniai 7,3 × greičiau nei TTT-MLP su stipresniu atšaukimu",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "published_iso": "2026-12-19T09:26:59Z",
+      "published_lt": "2026-12-19 09:26 UTC",
+      "summary": "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis. Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-18-01-leaving-kilo-code-5-ai-coding-agents-developers-are-swit.svg",
+      "image_url": "generated-images/2026-12-19-01-liquid-ai-parattt-traukiniai-7-3-greiciau-nei-ttt-mlp-su.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Kilo Code's v7 rewrite left some users rolling back to v5.",
-        "Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.",
-        "The post Leaving Kilo Code?",
+        "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis.",
+        "Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "„Meta“ išleidžia „Muse Realtime Voice“: „Speech-to-Speech“ modelį už 0,02 USD už minutę",
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "published_iso": "2026-12-19T01:33:27Z",
+      "published_lt": "2026-12-19 01:33 UTC",
+      "summary": "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API. Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-19-02-meta-isleidzia-muse-realtime-voice-speech-to-speech-mode.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API.",
+        "Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.02 per",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Kas naujo su GPT-6.3 Astra?",
+      "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "published_iso": "2026-12-18T23:37:19Z",
+      "published_lt": "2026-12-18 23:37 UTC",
+      "summary": "GPT-6.3 Astra dabar pasiekiama naudojant ChatGPT, Codex ir API. Ji atidžiau seka jūsų atsiliepimus per ilgus pokalbius, pasveria prieštaringus įrodymus ir interpretuoja garsą bei judesius vaizdo įraše. GPT‑6.3 Astra taip pat geriau kuria interaktyvias svetaines ir koduoja pažangias vizualizacijas.",
+      "source": "OpenAI",
+      "source_image_url": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-19-03-kas-naujo-su-gpt-6-3-astra.svg",
+      "kind": "video",
+      "video_id": "2Lx_Bgd7ILo",
+      "bullets_lt": [
+        "GPT-6.3 Astra dabar pasiekiama naudojant ChatGPT, Codex ir API.",
+        "Ji atidžiau seka jūsų atsiliepimus per ilgus pokalbius, pasveria prieštaringus įrodymus ir interpretuoja garsą bei judesius vaizdo įraše.",
+        "GPT‑6.3 Astra taip pat geriau kuria interaktyvias svetaines ir koduoja pažangias vizualizacijas.",
+        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+        "try_url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
+      }
+    },
+    {
+      "title": "„Google“ 2026 m. apžvalga: agentų eros tyrinėjimai",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published_iso": "2026-12-18T16:00:00Z",
+      "published_lt": "2026-12-18 16:00 UTC",
+      "summary": "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-19-04-google-2026-m-apzvalga-agentu-eros-tyrinejimai.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+      }
+    },
+    {
+      "title": "„Google DeepMind“ išleido „EmbbeddingGemma“ biomedicinos įterpimo modelį",
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "published_iso": "2026-12-18T14:43:28Z",
+      "published_lt": "2026-12-18 14:43 UTC",
+      "summary": "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-19-05-google-deepmind-isleido-embbeddinggemma-biomedicinos-ite.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -36,19 +145,50 @@
       }
     },
     {
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "published_iso": "2026-12-18T08:24:50Z",
-      "published_lt": "2026-12-18 08:24 UTC",
-      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
+      "title": "Palikti Kilo kodą? 5 AI kodavimo agentai Kūrėjai pereina prie",
+      "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+      "published_iso": "2026-12-18T11:58:44Z",
+      "published_lt": "2026-12-18 11:58 UTC",
+      "summary": "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos. Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais. Įrašas „Leaving Kilo Code“?",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-18-02-mistral-ai-releases-mistral-5-flash-and-nano-open-weight.svg",
+      "image_url": "generated-images/2026-12-19-06-palikti-kilo-koda-5-ai-kodavimo-agentai-kurejai-pereina-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.",
-        "The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
+        "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos.",
+        "Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais.",
+        "Įrašas „Leaving Kilo Code“?",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "„Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius",
+      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "published_iso": "2026-12-18T08:24:50Z",
+      "published_lt": "2026-12-18 08:24 UTC",
+      "summary": "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln. žetonų kontekstu, parengtas kartu su NVIDIA. Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-19-07-mistral-ai-isleido-mistral-5-flash-ir-nano-open-weight-m.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln.",
+        "žetonų kontekstu, parengtas kartu su NVIDIA.",
+        "Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Prieinama kaip beta/preview."
@@ -57,7 +197,7 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.",
+        "online_limitai": "Ieškoti Pagrindinis Atvirojo kodo / Weights DI agentai Balso AI Robotika GPU lyderių informacinis biuletenis Vykdykite kampaniją Pagrindinis puslapis Redaktoriai Pasirinkite Agentic AI Mistral AI leidimus Mistral 5 Fl...",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Prieinama kaip beta/preview.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -65,19 +205,19 @@
       }
     },
     {
-      "title": "Deepseek did it again!",
+      "title": "Deepseek tai padarė dar kartą!",
       "link": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
       "published_iso": "2026-12-18T03:28:32Z",
       "published_lt": "2026-12-18 03:28 UTC",
-      "summary": "Deepseek V4.1 1214 full review. Thanks to our sponsor CodeRabbit.",
+      "summary": "Deepseek V4.1 1214 visa apžvalga. Ačiū mūsų rėmėjui CodeRabbit.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/1XM6xhu2R2I/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-18-03-deepseek-did-it-again.svg",
+      "image_url": "generated-images/2026-12-19-08-deepseek-tai-padare-dar-karta.svg",
       "kind": "video",
       "video_id": "1XM6xhu2R2I",
       "bullets_lt": [
-        "Deepseek V4.1 1214 full review.",
-        "Thanks to our sponsor CodeRabbit."
+        "Deepseek V4.1 1214 visa apžvalga.",
+        "Ačiū mūsų rėmėjui CodeRabbit."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -91,46 +231,19 @@
       }
     },
     {
-      "title": "Access your dot on Apple Watch",
-      "link": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "published_iso": "2026-12-18T02:54:31Z",
-      "published_lt": "2026-12-18 02:54 UTC",
-      "summary": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist.",
-      "source": "OpenAI",
-      "source_image_url": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-18-04-access-your-dot-on-apple-watch.svg",
-      "kind": "video",
-      "video_id": "c0lNaI0BaUM",
-      "bullets_lt": [
-        "Your dot is now on Apple Watch.",
-        "On his way to a demo, Romain Huet asks his dot to find a door code in Slack.",
-        "By the time he reaches the door, the code is on his wrist."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=c0lNaI0BaUM",
-        "try_url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
-      }
-    },
-    {
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "title": "„CopilotKit“ išleido „OpenBot“: nemokamą „Grok Bot“ alternatyvą įmonėms",
       "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
       "published_iso": "2026-12-18T02:26:21Z",
       "published_lt": "2026-12-18 02:26 UTC",
-      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.",
+      "summary": "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį. Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
-      "image_url": "generated-images/2026-12-18-05-copilotkit-releases-openbot-a-free-grok-bot-alternative-.svg",
+      "image_url": "generated-images/2026-12-19-09-copilotkit-isleido-openbot-nemokama-grok-bot-alternatyva.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer.",
-        "Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.",
+        "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį.",
+        "Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -147,18 +260,18 @@
       }
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "title": "Pristatome EmbeddingGemma biomedicinoje",
       "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "published_iso": "2026-12-17T17:00:00Z",
       "published_lt": "2026-12-17 17:00 UTC",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "summary": "Sukurkite privačią, daugiarūšę paiešką ir klasifikavimą tarp teksto, vaizdų ir vienos ląstelės duomenų naudodami „EmbbeddingGemma“, skirtą biomedicinoje.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-18-06-introducing-embeddinggemma-for-biomedicine.svg",
+      "image_url": "generated-images/2026-12-19-10-pristatome-embeddinggemma-biomedicinoje.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine."
+        "Sukurkite privačią, daugiarūšę paiešką ir klasifikavimą tarp teksto, vaizdų ir vienos ląstelės duomenų naudodami „EmbbeddingGemma“, skirtą biomedicinoje."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -172,19 +285,19 @@
       }
     },
     {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "title": "Išbandykite naują „Google“ finansų programą, skirtą „iOS“, kad gautumėte realiojo laiko rinkos duomenis ir tiesiogines įžvalgas.",
       "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "published_iso": "2026-12-17T17:00:00Z",
       "published_lt": "2026-12-17 17:00 UTC",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
+      "summary": "Naujoji „Google“ finansų programa dabar yra „iOS“. Stebėkite portfelius naudodami duomenis realiuoju laiku ir gaukite tiesioginių AI įžvalgų.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "image_url": "generated-images/2026-12-18-07-try-the-new-google-finance-app-on-ios-for-real-time-mark.svg",
+      "image_url": "generated-images/2026-12-19-11-isbandykite-nauja-google-finansu-programa-skirta-ios-kad.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "The new Google Finance app is now on iOS.",
-        "Track portfolios with real-time data and get instant AI insights.",
+        "Naujoji „Google“ finansų programa dabar yra „iOS“.",
+        "Stebėkite portfelius naudodami duomenis realiuoju laiku ir gaukite tiesioginių AI įžvalgų.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
       "practical": {
@@ -199,20 +312,20 @@
       }
     },
     {
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "title": "„Perplexity“ išleidžia „Hydra 1 Flash“, 321B atviro svorio tyrimo modelį",
       "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
       "published_iso": "2026-12-17T14:14:33Z",
       "published_lt": "2026-12-17 14:14 UTC",
-      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task.",
+      "summary": "„Perplexity“ išleido „Perplexity Hydra 1 Flash“ – atviro svorio modelį, skirtą žiniatinklio tyrimams. Jis gali dirbti vienas arba kaip agentų komanda, kuri dalijasi tuo pačiu svoriu. Kūrėjams traukimas kainuoja: „Vals AI“ už teisinio tyrimo užduotį siekė 0,09 USD.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-18-08-perplexity-releases-hydra-1-flash-a-321b-open-weight-res.svg",
+      "image_url": "generated-images/2026-12-19-12-perplexity-isleidzia-hydra-1-flash-321b-atviro-svorio-ty.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research.",
-        "It can work alone or as a team of agents sharing the same weights.",
-        "For developers, the draw is cost: Vals AI measured $0.09 per legal research task.",
+        "„Perplexity“ išleido „Perplexity Hydra 1 Flash“ – atviro svorio modelį, skirtą žiniatinklio tyrimams.",
+        "Jis gali dirbti vienas arba kaip agentų komanda, kuri dalijasi tuo pačiu svoriu.",
+        "Kūrėjams traukimas kainuoja: „Vals AI“ už teisinio tyrimo užduotį siekė 0,09 USD.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -221,123 +334,9 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "$0.09 per",
         "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "It covered about 212B trained tokens and up to 12,000 live-web sandboxes.",
+        "online_limitai": "Jis apėmė apie 212 mlrd. išmokytų žetonų ir iki 12 000 tiesioginio tinklo smėlio dėžių.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "What artists taught us about creative tools in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "published_iso": "2026-12-17T14:00:00Z",
-      "published_lt": "2026-12-17 14:00 UTC",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-18-09-what-artists-taught-us-about-creative-tools-in-2026.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Filmmakers, musicians, designers, and curators showed us what they need from creative tools.",
-        "Here are 4 takeaways from 2026."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
-      }
-    },
-    {
-      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-      "published_iso": "2026-12-17T09:25:17Z",
-      "published_lt": "2026-12-17 09:25 UTC",
-      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-18-10-typesafe-ai-releases-jev-1-16-decision-model-with-24-mon.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028.",
-        "It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.",
-        "The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Prieinama kaip beta/preview."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "$0.02",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Prieinama kaip beta/preview.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
-      "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
-      "published_iso": "2026-12-17T05:25:14Z",
-      "published_lt": "2026-12-17 05:25 UTC",
-      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-18-11-perplexity-ai-releases-guardian-1-decider-a-decision-mod.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass.",
-        "It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "$0.02 per",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-      "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
-      "published_iso": "2026-12-17T02:26:09Z",
-      "published_lt": "2026-12-17 02:26 UTC",
-      "summary": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/How-an-AI-decision-model-works-150x150.png",
-      "image_url": "generated-images/2026-12-18-12-best-ai-decision-models-in-2026-10-models-ranked-and-com.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "We rank the 10 best AI decision models of 2026 by independent Decision Index score.",
-        "The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.",
-        "The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "They write no text, so you pay only for input tokens.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
         "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
       }

@@ -1,7 +1,350 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "updated_at_utc": "2026-12-18T13:32:23Z",
+  "updated_at_utc": "2026-12-19T12:53:35Z",
   "digests": [
+    {
+      "digest_date": "2026-12-19",
+      "generated_at_utc": "2026-12-19T12:53:35Z",
+      "item_count": 12,
+      "items": [
+        {
+          "title": "Liquid AI ParaTTT traukiniai 7,3 × greičiau nei TTT-MLP su stipresniu atšaukimu",
+          "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+          "published_iso": "2026-12-19T09:26:59Z",
+          "published_lt": "2026-12-19 09:26 UTC",
+          "summary": "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis. Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-01-liquid-ai-parattt-traukiniai-7-3-greiciau-nei-ttt-mlp-su.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis.",
+            "Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Meta“ išleidžia „Muse Realtime Voice“: „Speech-to-Speech“ modelį už 0,02 USD už minutę",
+          "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+          "published_iso": "2026-12-19T01:33:27Z",
+          "published_lt": "2026-12-19 01:33 UTC",
+          "summary": "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API. Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-02-meta-isleidzia-muse-realtime-voice-speech-to-speech-mode.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API.",
+            "Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.02 per",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kas naujo su GPT-6.3 Astra?",
+          "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+          "published_iso": "2026-12-18T23:37:19Z",
+          "published_lt": "2026-12-18 23:37 UTC",
+          "summary": "GPT-6.3 Astra dabar pasiekiama naudojant ChatGPT, Codex ir API. Ji atidžiau seka jūsų atsiliepimus per ilgus pokalbius, pasveria prieštaringus įrodymus ir interpretuoja garsą bei judesius vaizdo įraše. GPT‑6.3 Astra taip pat geriau kuria interaktyvias svetaines ir koduoja pažangias vizualizacijas.",
+          "source": "OpenAI",
+          "source_image_url": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-19-03-kas-naujo-su-gpt-6-3-astra.svg",
+          "kind": "video",
+          "video_id": "2Lx_Bgd7ILo",
+          "bullets_lt": [
+            "GPT-6.3 Astra dabar pasiekiama naudojant ChatGPT, Codex ir API.",
+            "Ji atidžiau seka jūsų atsiliepimus per ilgus pokalbius, pasveria prieštaringus įrodymus ir interpretuoja garsą bei judesius vaizdo įraše.",
+            "GPT‑6.3 Astra taip pat geriau kuria interaktyvias svetaines ir koduoja pažangias vizualizacijas.",
+            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+            "try_url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
+          }
+        },
+        {
+          "title": "„Google“ 2026 m. apžvalga: agentų eros tyrinėjimai",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "published_iso": "2026-12-18T16:00:00Z",
+          "published_lt": "2026-12-18 16:00 UTC",
+          "summary": "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-19-04-google-2026-m-apzvalga-agentu-eros-tyrinejimai.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+          }
+        },
+        {
+          "title": "„Google DeepMind“ išleido „EmbbeddingGemma“ biomedicinos įterpimo modelį",
+          "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+          "published_iso": "2026-12-18T14:43:28Z",
+          "published_lt": "2026-12-18 14:43 UTC",
+          "summary": "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-05-google-deepmind-isleido-embbeddinggemma-biomedicinos-ite.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Palikti Kilo kodą? 5 AI kodavimo agentai Kūrėjai pereina prie",
+          "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+          "published_iso": "2026-12-18T11:58:44Z",
+          "published_lt": "2026-12-18 11:58 UTC",
+          "summary": "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos. Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais. Įrašas „Leaving Kilo Code“?",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-06-palikti-kilo-koda-5-ai-kodavimo-agentai-kurejai-pereina-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos.",
+            "Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais.",
+            "Įrašas „Leaving Kilo Code“?",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius",
+          "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+          "published_iso": "2026-12-18T08:24:50Z",
+          "published_lt": "2026-12-18 08:24 UTC",
+          "summary": "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln. žetonų kontekstu, parengtas kartu su NVIDIA. Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-07-mistral-ai-isleido-mistral-5-flash-ir-nano-open-weight-m.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln.",
+            "žetonų kontekstu, parengtas kartu su NVIDIA.",
+            "Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Prieinama kaip beta/preview."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Ieškoti Pagrindinis Atvirojo kodo / Weights DI agentai Balso AI Robotika GPU lyderių informacinis biuletenis Vykdykite kampaniją Pagrindinis puslapis Redaktoriai Pasirinkite Agentic AI Mistral AI leidimus Mistral 5 Fl...",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Prieinama kaip beta/preview.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Deepseek tai padarė dar kartą!",
+          "link": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
+          "published_iso": "2026-12-18T03:28:32Z",
+          "published_lt": "2026-12-18 03:28 UTC",
+          "summary": "Deepseek V4.1 1214 visa apžvalga. Ačiū mūsų rėmėjui CodeRabbit.",
+          "source": "AI Search",
+          "source_image_url": "https://i2.ytimg.com/vi/1XM6xhu2R2I/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-19-08-deepseek-tai-padare-dar-karta.svg",
+          "kind": "video",
+          "video_id": "1XM6xhu2R2I",
+          "bullets_lt": [
+            "Deepseek V4.1 1214 visa apžvalga.",
+            "Ačiū mūsų rėmėjui CodeRabbit."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=1XM6xhu2R2I",
+            "try_url": "https://www.youtube.com/watch?v=1XM6xhu2R2I"
+          }
+        },
+        {
+          "title": "„CopilotKit“ išleido „OpenBot“: nemokamą „Grok Bot“ alternatyvą įmonėms",
+          "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+          "published_iso": "2026-12-18T02:26:21Z",
+          "published_lt": "2026-12-18 02:26 UTC",
+          "summary": "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį. Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
+          "image_url": "generated-images/2026-12-19-09-copilotkit-isleido-openbot-nemokama-grok-bot-alternatyva.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį.",
+            "Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+            "try_url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
+          }
+        },
+        {
+          "title": "Pristatome EmbeddingGemma biomedicinoje",
+          "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "published_iso": "2026-12-17T17:00:00Z",
+          "published_lt": "2026-12-17 17:00 UTC",
+          "summary": "Sukurkite privačią, daugiarūšę paiešką ir klasifikavimą tarp teksto, vaizdų ir vienos ląstelės duomenų naudodami „EmbbeddingGemma“, skirtą biomedicinoje.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-19-10-pristatome-embeddinggemma-biomedicinoje.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Sukurkite privačią, daugiarūšę paiešką ir klasifikavimą tarp teksto, vaizdų ir vienos ląstelės duomenų naudodami „EmbbeddingGemma“, skirtą biomedicinoje."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+          }
+        },
+        {
+          "title": "Išbandykite naują „Google“ finansų programą, skirtą „iOS“, kad gautumėte realiojo laiko rinkos duomenis ir tiesiogines įžvalgas.",
+          "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "published_iso": "2026-12-17T17:00:00Z",
+          "published_lt": "2026-12-17 17:00 UTC",
+          "summary": "Naujoji „Google“ finansų programa dabar yra „iOS“. Stebėkite portfelius naudodami duomenis realiuoju laiku ir gaukite tiesioginių AI įžvalgų.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+          "image_url": "generated-images/2026-12-19-11-isbandykite-nauja-google-finansu-programa-skirta-ios-kad.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Naujoji „Google“ finansų programa dabar yra „iOS“.",
+            "Stebėkite portfelius naudodami duomenis realiuoju laiku ir gaukite tiesioginių AI įžvalgų.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+            "try_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+          }
+        },
+        {
+          "title": "„Perplexity“ išleidžia „Hydra 1 Flash“, 321B atviro svorio tyrimo modelį",
+          "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+          "published_iso": "2026-12-17T14:14:33Z",
+          "published_lt": "2026-12-17 14:14 UTC",
+          "summary": "„Perplexity“ išleido „Perplexity Hydra 1 Flash“ – atviro svorio modelį, skirtą žiniatinklio tyrimams. Jis gali dirbti vienas arba kaip agentų komanda, kuri dalijasi tuo pačiu svoriu. Kūrėjams traukimas kainuoja: „Vals AI“ už teisinio tyrimo užduotį siekė 0,09 USD.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-19-12-perplexity-isleidzia-hydra-1-flash-321b-atviro-svorio-ty.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Perplexity“ išleido „Perplexity Hydra 1 Flash“ – atviro svorio modelį, skirtą žiniatinklio tyrimams.",
+            "Jis gali dirbti vienas arba kaip agentų komanda, kuri dalijasi tuo pačiu svoriu.",
+            "Kūrėjams traukimas kainuoja: „Vals AI“ už teisinio tyrimo užduotį siekė 0,09 USD.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.09 per",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Jis apėmė apie 212 mlrd. išmokytų žetonų ir iki 12 000 tiesioginio tinklo smėlio dėžių.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        }
+      ]
+    },
     {
       "digest_date": "2026-12-18",
       "generated_at_utc": "2026-12-18T13:32:23Z",
@@ -39777,328 +40120,6 @@
             "prieinamumas": "Neaptikta siame saltinyje.",
             "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718",
             "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718"
-          }
-        }
-      ]
-    },
-    {
-      "digest_date": "2026-08-18",
-      "generated_at_utc": "2026-08-18T07:31:24Z",
-      "item_count": 12,
-      "items": [
-        {
-          "title": "Greičiausias vietinis AI vaizdo generatorius",
-          "link": "https://www.youtube.com/watch?v=ig3PUfSow5Y",
-          "published_iso": "2026-08-18T03:30:45Z",
-          "published_lt": "2026-08-18 03:30 UTC",
-          "summary": "LTX 2.5 diegimo pamoka. Nemokamas atvirojo kodo AI vaizdo generatorius.",
-          "source": "AI Search",
-          "source_image_url": "https://i2.ytimg.com/vi/ig3PUfSow5Y/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-18-01-greiciausias-vietinis-ai-vaizdo-generatorius.svg",
-          "kind": "video",
-          "video_id": "ig3PUfSow5Y",
-          "bullets_lt": [
-            "LTX 2.5 diegimo pamoka.",
-            "Nemokamas atvirojo kodo AI vaizdo generatorius.",
-            "Kaina: Yra nemokamas ir mokamas variantas."
-          ],
-          "practical": {
-            "kaina": "Yra nemokamas ir mokamas variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=ig3PUfSow5Y",
-            "try_url": "https://www.youtube.com/watch?v=ig3PUfSow5Y"
-          }
-        },
-        {
-          "title": "„Nous Research“ pristato „Hermes Agent“ roboto režimą, paversdamas agento profilius į pavadintų robotų sąrašą",
-          "link": "https://www.marktechpost.com/2026/08/17/nous-research-hermes-bot-mode/",
-          "published_iso": "2026-08-18T02:05:28Z",
-          "published_lt": "2026-08-18 02:05 UTC",
-          "summary": "„Nous Research“ pristatė „Bot Mode“, skirtą „Hermes Agent“, MIT licencijuotą atvirojo kodo agentą. Boto režimas pakeičia vieno agento seansų sąrašą pavadintų robotų sąrašu. Kiekvienas robotas yra tikras „Hermes“ profilis, turintis savo pokalbį, atmintį, įgūdžius ir prisegtą modelį.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-02-nous-research-pristato-hermes-agent-roboto-rezima-pavers.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Nous Research“ pristatė „Bot Mode“, skirtą „Hermes Agent“, MIT licencijuotą atvirojo kodo agentą.",
-            "Boto režimas pakeičia vieno agento seansų sąrašą pavadintų robotų sąrašu.",
-            "Kiekvienas robotas yra tikras „Hermes“ profilis, turintis savo pokalbį, atmintį, įgūdžius ir prisegtą modelį."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/17/nous-research-hermes-bot-mode/",
-            "try_url": "https://www.marktechpost.com/2026/08/17/nous-research-hermes-bot-mode/"
-          }
-        },
-        {
-          "title": "„ByteDance Seed“ ir „Tsinghua AIR“ pristato CUDA agentą: didelio masto agentų RL sistemą, skirtą CUDA branduolio generavimui",
-          "link": "https://www.marktechpost.com/2026/08/17/bytedance-seed-and-tsinghua-air-introduces-cuda-agent-a-large-scale-agentic-rl-system-for-cuda-kernel-generation/",
-          "published_iso": "2026-08-18T01:10:28Z",
-          "published_lt": "2026-08-18 01:10 UTC",
-          "summary": "„ByteDance Seed“ ir „Tsinghua AIR“ išleido „CUDA Agent“ – agentų sustiprinimo mokymosi sistemą, kuri moko didelį kalbos modelį rašyti GPU branduolius, kurie pranoksta kompiliatorių. Atotrūkis, į kurį jis nukreiptas, yra siauras, bet užsispyręs: pažangūs modeliai jau gamina teisingą CUDA, jie tik gamina lėtą CUDA.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-03-bytedance-seed-ir-tsinghua-air-pristato-cuda-agenta-dide.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„ByteDance Seed“ ir „Tsinghua AIR“ išleido „CUDA Agent“ – agentų sustiprinimo mokymosi sistemą, kuri moko didelį kalbos modelį rašyti GPU branduolius, kurie pranoksta kompiliatorių.",
-            "Atotrūkis, į kurį jis nukreiptas, yra siauras, bet užsispyręs: pažangūs modeliai jau gamina teisingą CUDA, jie tik gamina lėtą CUDA.",
-            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Aptikta: CUDA",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/17/bytedance-seed-and-tsinghua-air-introduces-cuda-agent-a-large-scale-agentic-rl-system-for-cuda-kernel-generation/",
-            "try_url": "https://www.marktechpost.com/2026/08/17/bytedance-seed-and-tsinghua-air-introduces-cuda-agent-a-large-scale-agentic-rl-system-for-cuda-kernel-generation/"
-          }
-        },
-        {
-          "title": "„MiniMax“ išleido „MiniMax-Music3“: „Open-Weights“ muzikos modelį, generuojantį visas penkių minučių dainas iš dainų žodžių ir struktūrinio antraštės",
-          "link": "https://www.marktechpost.com/2026/08/17/minimax-releases-minimax-music3/",
-          "published_iso": "2026-08-17T18:36:40Z",
-          "published_lt": "2026-08-17 18:36 UTC",
-          "summary": "„MiniMax“ išleido „MiniMax-Music3“ – atvirojo teksto į muziką modelį. Atsižvelgiant į dainų tekstus su skilčių žymomis ir struktūrine antrašte, vienu įrašu sukuriama iki penkių minučių trukmės daina kaip 32 kHz, 16 bitų stereo WAV.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-04-minimax-isleido-minimax-music3-open-weights-muzikos-mode.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„MiniMax“ išleido „MiniMax-Music3“ – atvirojo teksto į muziką modelį.",
-            "Atsižvelgiant į dainų tekstus su skilčių žymomis ir struktūrine antrašte, vienu įrašu sukuriama iki penkių minučių trukmės daina kaip 32 kHz, 16 bitų stereo WAV."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/17/minimax-releases-minimax-music3/",
-            "try_url": "https://www.marktechpost.com/2026/08/17/minimax-releases-minimax-music3/"
-          }
-        },
-        {
-          "title": "Galite tiesiog tęsti darbą",
-          "link": "https://www.youtube.com/watch?v=wIf9yMGalPU",
-          "published_iso": "2026-08-17T18:25:48Z",
-          "published_lt": "2026-08-17 18:25 UTC",
-          "summary": "„ChatGPT Work“ palaiko projektus. Stebėkite tai, kas svarbu, atraskite tai, į ką reikia atkreipti dėmesį, ir tęskite ten, kur jūsų komanda baigia.",
-          "source": "OpenAI",
-          "source_image_url": "https://i4.ytimg.com/vi/wIf9yMGalPU/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-18-05-galite-tiesiog-testi-darba.svg",
-          "kind": "video",
-          "video_id": "wIf9yMGalPU",
-          "bullets_lt": [
-            "„ChatGPT Work“ palaiko projektus.",
-            "Stebėkite tai, kas svarbu, atraskite tai, į ką reikia atkreipti dėmesį, ir tęskite ten, kur jūsų komanda baigia."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=wIf9yMGalPU",
-            "try_url": "https://www.youtube.com/watch?v=wIf9yMGalPU"
-          }
-        },
-        {
-          "title": "Visapusiško dokumentų žvalgybos vamzdyno su docTR kūrimas, skirtas OCR, išdėstymo analizei, KIE, lyginamajai analizei ir ieškomiems PDF failams",
-          "link": "https://www.marktechpost.com/2026/08/17/end-to-end-document-intelligence-pipeline-with-doctr-for-ocr/",
-          "published_iso": "2026-08-17T17:52:50Z",
-          "published_lt": "2026-08-17 17:52 UTC",
-          "summary": "Sukurkite visą dokumentų žvalgybos vamzdyną su docTR, integruojančiu OCR, išdėstymo analizę ir KIE, skirtą gamybai orientuotam ištraukimui ir paieškai skirtam PDF kūrimui.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-06-visapusisko-dokumentu-zvalgybos-vamzdyno-su-doctr-kurima.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Sukurkite visą dokumentų žvalgybos vamzdyną su docTR, integruojančiu OCR, išdėstymo analizę ir KIE, skirtą gamybai orientuotam ištraukimui ir paieškai skirtam PDF kūrimui."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/17/end-to-end-document-intelligence-pipeline-with-doctr-for-ocr/",
-            "try_url": "https://www.marktechpost.com/2026/08/17/end-to-end-document-intelligence-pipeline-with-doctr-for-ocr/"
-          }
-        },
-        {
-          "title": "„DeepSeek AI“ išleido „DeepSeek Harness“ kūrėjų peržiūroje: MIT licencijuotas agentų rinkinys, kuriame viskas yra papildinys",
-          "link": "https://www.marktechpost.com/2026/08/17/deepseek-ai-releases-deepseek-harness-in-developer-preview/",
-          "published_iso": "2026-08-17T09:06:32Z",
-          "published_lt": "2026-08-17 09:06 UTC",
-          "summary": "DeepSeek Harness v0.1 yra MIT licencijuotas agentas, kurio kiekviena galimybė yra „Cordis“ papildinys. Keturi vykdymo režimai, tik pridedami seansų žurnalai ir teikėjo agnostinio modelio maršruto parinkimas.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-07-deepseek-ai-isleido-deepseek-harness-kureju-perziuroje-m.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "DeepSeek Harness v0.1 yra MIT licencijuotas agentas, kurio kiekviena galimybė yra „Cordis“ papildinys.",
-            "Keturi vykdymo režimai, tik pridedami seansų žurnalai ir teikėjo agnostinio modelio maršruto parinkimas.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/17/deepseek-ai-releases-deepseek-harness-in-developer-preview/",
-            "try_url": "https://www.marktechpost.com/2026/08/17/deepseek-ai-releases-deepseek-harness-in-developer-preview/"
-          }
-        },
-        {
-          "title": "Prisijunkite prie žaidimo naudodami Gemini ir Pixel",
-          "link": "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships/",
-          "published_iso": "2026-08-17T08:00:00Z",
-          "published_lt": "2026-08-17 08:00 UTC",
-          "summary": "„Google Gemini“ ir „Pixel“ bendradarbiauja su penkiais pasauliniais futbolo klubais, kad pagerintų gerbėjų rungtynių dieną naudodami AI ir išmaniųjų telefonų technologijas.",
-          "source": "AI",
-          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/football_multi-club_hero_nphU3P.max-600x600.format-webp.webp",
-          "image_url": "generated-images/2026-08-18-08-prisijunkite-prie-zaidimo-naudodami-gemini-ir-pixel.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Google Gemini“ ir „Pixel“ bendradarbiauja su penkiais pasauliniais futbolo klubais, kad pagerintų gerbėjų rungtynių dieną naudodami AI ir išmaniųjų telefonų technologijas.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718",
-            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260729-1718"
-          }
-        },
-        {
-          "title": "Tikslaus įrankio iškvietimo LLM: išsamus vadovas naudojant XYZ-Aquila-SFT ir Qwen3",
-          "link": "https://www.marktechpost.com/2026/08/15/fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aquila-sft-and-qwen3/",
-          "published_iso": "2026-08-15T11:28:29Z",
-          "published_lt": "2026-08-15 11:28 UTC",
-          "summary": "Įdiekite įrankio iškvietimo kalbos modelių išsamų koregavimo dujotiekį. Ši pamoka apima analizavimo trajektorijas, struktūrinį įrankių iškvietimų ištraukimą, su Qwen suderinamą ChatML atvaizdavimą ir efektyvų LoRA pritaikymą naudojant PyTorch.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-09-tikslaus-irankio-iskvietimo-llm-issamus-vadovas-naudojan.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Įdiekite įrankio iškvietimo kalbos modelių išsamų koregavimo dujotiekį.",
-            "Ši pamoka apima analizavimo trajektorijas, struktūrinį įrankių iškvietimų ištraukimą, su Qwen suderinamą ChatML atvaizdavimą ir efektyvų LoRA pritaikymą naudojant PyTorch.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/15/fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aquila-sft-and-qwen3/",
-            "try_url": "https://www.marktechpost.com/2026/08/15/fine-tuning-tool-calling-llms-a-complete-guide-using-xyz-aquila-sft-and-qwen3/"
-          }
-        },
-        {
-          "title": "„Samsung“ sveikatos AI modeliai analizuoja nešiojamų biosignalų duomenis",
-          "link": "https://www.artificialintelligence-news.com/news/samsung-health-ai-models-analyse-wearable-biosignal-data/",
-          "published_iso": "2026-08-14T13:30:10Z",
-          "published_lt": "2026-08-14 13:30 UTC",
-          "summary": "„Samsung Research America“ skaitmeninės sveikatos komanda pristatė du dirbtinio intelekto modelius, skirtus mokytis iš nešiojamų biosignalų. Darbe daugiausia dėmesio skiriama išmaniųjų laikrodžių užfiksuotiems duomenims, įskaitant širdies veiklą, miegą ir fizinį aktyvumą.",
-          "source": "AI News",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-10-samsung-sveikatos-ai-modeliai-analizuoja-nesiojamu-biosi.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Samsung Research America“ skaitmeninės sveikatos komanda pristatė du dirbtinio intelekto modelius, skirtus mokytis iš nešiojamų biosignalų.",
-            "Darbe daugiausia dėmesio skiriama išmaniųjų laikrodžių užfiksuotiems duomenims, įskaitant širdies veiklą, miegą ir fizinį aktyvumą."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.artificialintelligence-news.com/news/samsung-health-ai-models-analyse-wearable-biosignal-data/",
-            "try_url": "https://www.artificialintelligence-news.com/news/samsung-health-ai-models-analyse-wearable-biosignal-data/"
-          }
-        },
-        {
-          "title": "„Google AI“ sveikatos treneris naudos „Abbott“ gliukozės duomenis",
-          "link": "https://www.artificialintelligence-news.com/news/google-ai-health-coach-abbott-glucose-data/",
-          "published_iso": "2026-08-14T10:00:00Z",
-          "published_lt": "2026-08-14 10:00 UTC",
-          "summary": "„Abbott“ ir „Google“ susieja nuolatinius gliukozės stebėjimo duomenis su „Google“ dirbtiniu intelektu paremtais sveikatos mokymo įrankiais, suteikdami „Gemini“ teikiamai paslaugai prieigą prie kito asmeninės sveikatos informacijos šaltinio.",
-          "source": "AI News",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-18-11-google-ai-sveikatos-treneris-naudos-abbott-gliukozes-duo.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Abbott“ ir „Google“ susieja nuolatinius gliukozės stebėjimo duomenis su „Google“ dirbtiniu intelektu paremtais sveikatos mokymo įrankiais, suteikdami „Gemini“ teikiamai paslaugai prieigą prie kito asmeninės sveikatos informacijos šaltinio."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.artificialintelligence-news.com/news/google-ai-health-coach-abbott-glucose-data/",
-            "try_url": "https://www.artificialintelligence-news.com/news/google-ai-health-coach-abbott-glucose-data/"
-          }
-        },
-        {
-          "title": "Claude AI nepavyko 650 kartų... Tada įveikė žmogaus rekordą",
-          "link": "https://www.youtube.com/watch?v=QnGNF8k_uoc",
-          "published_iso": "2026-08-14T08:42:07Z",
-          "published_lt": "2026-08-14 08:42 UTC",
-          "summary": "❤️ Peržiūrėkite Weights & Biases ir prisiregistruokite gauti nemokamą demonstracinę versiją čia: https://wandb.me/papers 📝 Straipsnį rasite čia: https://www.anthropic.com/research/riemann-zeta Šaltinis: https://www.scientificamerican.com/article/no-ai-didnt-just-solve-the-bhorniest norėčiau padėkoti mūsų dosniam Patreon su",
-          "source": "Two Minute Papers",
-          "source_image_url": "https://i2.ytimg.com/vi/QnGNF8k_uoc/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-18-12-claude-ai-nepavyko-650-kartu-tada-iveike-zmogaus-rekorda.svg",
-          "kind": "video",
-          "video_id": "QnGNF8k_uoc",
-          "bullets_lt": [
-            "❤️ Peržiūrėkite Weights & Biases ir prisiregistruokite gauti nemokamą demonstracinę versiją čia: https://wandb.me/papers 📝 Straipsnį rasite čia: https://www.anthropic.com/research/riemann-zeta Šaltinis: https://www.scientificamerican.com/article/no-ai-didnt-just-solve-the-bhorniest norėčiau padėkoti mūsų dosniam Patreon su.",
-            "Kaina: Yra nemokamas ir mokamas variantas."
-          ],
-          "practical": {
-            "kaina": "Yra nemokamas ir mokamas variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=QnGNF8k_uoc",
-            "try_url": "https://www.youtube.com/watch?v=QnGNF8k_uoc"
           }
         }
       ]
