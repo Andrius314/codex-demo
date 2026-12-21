@@ -1,24 +1,107 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-20",
-  "generated_at_utc": "2026-12-20T12:59:08Z",
+  "digest_date": "2026-12-21",
+  "generated_at_utc": "2026-12-21T16:29:48Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "„Google Research“ pristato modelių specialistą, skirtą „Agentic LLM“ koregavimui",
-      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "published_iso": "2026-12-20T06:17:58Z",
-      "published_lt": "2026-12-20 06:17 UTC",
-      "summary": "„Google Research“ modelių specialistas yra eksperimentinė agentų sistema, skirta LLM koregavimui. Jis nukreipia tarp SFT ir greito optimizavimo, tikrina kiekvieną metriką ir pagerina išlaikomą našumą atliekant 76 % modeliuojamų paleidimų.",
+      "title": "The future of game development",
+      "link": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "published_iso": "2026-12-21T14:12:43Z",
+      "published_lt": "2026-12-21 14:12 UTC",
+      "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production.",
+      "source": "OpenAI",
+      "source_image_url": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-21-01-the-future-of-game-development.svg",
+      "kind": "video",
+      "video_id": "Fe1KhJWR-UI",
+      "bullets_lt": [
+        "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager.",
+        "We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+        "try_url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI"
+      }
+    },
+    {
+      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "published_iso": "2026-12-21T04:24:45Z",
+      "published_lt": "2026-12-21 04:24 UTC",
+      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-01-google-research-pristato-modeliu-specialista-skirta-agen.svg",
+      "image_url": "generated-images/2026-12-21-02-prime-intellect-releases-intellect-4-a-284b-open-weight-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google Research“ modelių specialistas yra eksperimentinė agentų sistema, skirta LLM koregavimui.",
-        "Jis nukreipia tarp SFT ir greito optimizavimo, tikrina kiekvieną metriką ir pagerina išlaikomą našumą atliekant 76 % modeliuojamų paleidimų.",
+        "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model.",
+        "It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.",
+        "The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+        "try_url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+      }
+    },
+    {
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "published_iso": "2026-12-20T15:20:41Z",
+      "published_lt": "2026-12-20 15:20 UTC",
+      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-21-03-best-ai-agent-frameworks-in-2026-langgraph-openai-agents.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs.",
+        "OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Prieinama kaip beta/preview."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Comparison table: the 10 best AI agent frameworks in 2026 # Framework Best for Languages License Latest release GitHub stars Durable state / HITL MCP A2A 1 LangGraph Stateful, long-running agents Python, TypeScript MI...",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Prieinama kaip beta/preview.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "published_iso": "2026-12-20T06:17:58Z",
+      "published_lt": "2026-12-20 06:17 UTC",
+      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-21-04-google-research-unveils-model-specializer-for-agentic-ll.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.",
+        "It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
@@ -34,19 +117,19 @@
       }
     },
     {
-      "title": "Šuoliai su parašiutu, „waifus“ realiuoju laiku, „Gemini Helium“, „Kling 4.5“, „Seedance 2.6“, „Lyria 4“, nauja matematika: AI NAUJIENOS",
+      "title": "Skydive, realtime waifus, Gemini Helium, Kling 4.5, Seedance 2.6, Lyria 4, new math: AI NEWS",
       "link": "https://www.youtube.com/watch?v=_mWaFIeaLiU",
       "published_iso": "2026-12-20T03:28:55Z",
       "published_lt": "2026-12-20 03:28 UTC",
-      "summary": "DIDELĖS DI NAUJIENOS: OpenAI Skydive, Gemini Titanium, Kling 4.5, Muse Video, išplėstinė Riemann hipotezė, Humanoit, MOSS Live. Ačiū mūsų rėmėjui ChatLLM by Abacus AI.",
+      "summary": "HUGE AI NEWS: OpenAI Skydive, Gemini Titanium, Kling 4.5, Muse Video, extended Riemann hypothesis, Humanoit, MOSS Live. Thanks to our sponsor ChatLLM by Abacus AI.",
       "source": "AI Search",
       "source_image_url": "https://i4.ytimg.com/vi/_mWaFIeaLiU/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-20-02-suoliai-su-parasiutu-waifus-realiuoju-laiku-gemini-heliu.svg",
+      "image_url": "generated-images/2026-12-21-05-skydive-realtime-waifus-gemini-helium-kling-4-5-seedance.svg",
       "kind": "video",
       "video_id": "_mWaFIeaLiU",
       "bullets_lt": [
-        "DIDELĖS DI NAUJIENOS: OpenAI Skydive, Gemini Titanium, Kling 4.5, Muse Video, išplėstinė Riemann hipotezė, Humanoit, MOSS Live.",
-        "Ačiū mūsų rėmėjui ChatLLM by Abacus AI."
+        "HUGE AI NEWS: OpenAI Skydive, Gemini Titanium, Kling 4.5, Muse Video, extended Riemann hypothesis, Humanoit, MOSS Live.",
+        "Thanks to our sponsor ChatLLM by Abacus AI."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -60,104 +143,75 @@
       }
     },
     {
-      "title": "Ekspertų mišinys paaiškino: kodėl 1.1T modelis naudoja tik 55B parametrus",
+      "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
       "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
       "published_iso": "2026-12-19T19:11:05Z",
       "published_lt": "2026-12-19 19:11 UTC",
-      "summary": "Išsamus ekspertų mišinio vadovas (EM). Sužinokite, kaip maršrutizatoriai, bendri ekspertai ir apkrovos balansavimas leidžia „Amazon Ergo“ paleisti 55 B savo 1,1 T parametrų vienam prieigos raktui ir kodėl atmintis vis dar plečiasi naudojant visą modelį. Įrašas Ekspertų mišinys: kodėl 1.1T modelis naudoja tik 55B parametrus appeared first on MarkTechPost.",
+      "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6-150x150.png",
-      "image_url": "generated-images/2026-12-20-03-ekspertu-misinys-paaiskino-kodel-1-1t-modelis-naudoja-ti.svg",
+      "image_url": "generated-images/2026-12-21-06-mixture-of-experts-explained-why-a-1-1t-model-only-uses-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Išsamus ekspertų mišinio vadovas (EM).",
-        "Sužinokite, kaip maršrutizatoriai, bendri ekspertai ir apkrovos balansavimas leidžia „Amazon Ergo“ paleisti 55 B savo 1,1 T parametrų vienam prieigos raktui ir kodėl atmintis vis dar plečiasi naudojant visą modelį.",
-        "Įrašas Ekspertų mišinys: kodėl 1.1T modelis naudoja tik 55B parametrus appeared first on MarkTechPost.",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Dėmesio blokas sumaišo informaciją tarp žetonų.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "„Inworld AI“ išleidžia realaus laiko STT-1.5: 58 ms iš kalbos į tekstą už 0,10 USD per valandą",
-      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "published_iso": "2026-12-19T18:34:00Z",
-      "published_lt": "2026-12-19 18:34 UTC",
-      "summary": "„Inworld AI“ išleido „Realtime STT-1.5“ – balso agentams skirtą transliacijos kalbos į tekstą modelį. Tai sumažina pokalbio anglų kalbos klaidas 34%, prideda SAVA posūkio aptikimą ir kainuoja 0,10 USD už garso valandą pagal kiekvieną planą.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-04-inworld-ai-isleidzia-realaus-laiko-stt-1-5-58-ms-is-kalb.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Inworld AI“ išleido „Realtime STT-1.5“ – balso agentams skirtą transliacijos kalbos į tekstą modelį.",
-        "Tai sumažina pokalbio anglų kalbos klaidas 34%, prideda SAVA posūkio aptikimą ir kainuoja 0,10 USD už garso valandą pagal kiekvieną planą.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "$0.10, $0.10 per",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "GPT-6.3 Astra kūrėjams",
-      "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-      "published_iso": "2026-12-19T17:04:35Z",
-      "published_lt": "2026-12-19 17:04 UTC",
-      "summary": "Romainas Huetas, OpenAI kūrėjų patirties vadovas, paaiškina, kas naujo GPT-6.3 Astra ir kaip jį naudoti Codex ir OpenAI API. Pamatykite „Astra“ pažangias kodavimo galimybes ir sužinokite, kaip naujasis „Codex“ nuolatinis režimas padeda įgyvendinti ambicingus projektus, pvz., 3D modeliavimą.",
-      "source": "OpenAI",
-      "source_image_url": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-20-05-gpt-6-3-astra-kurejams.svg",
-      "kind": "video",
-      "video_id": "rULRmRt6UT0",
-      "bullets_lt": [
-        "Romainas Huetas, OpenAI kūrėjų patirties vadovas, paaiškina, kas naujo GPT-6.3 Astra ir kaip jį naudoti Codex ir OpenAI API.",
-        "Pamatykite „Astra“ pažangias kodavimo galimybes ir sužinokite, kaip naujasis „Codex“ nuolatinis režimas padeda įgyvendinti ambicingus projektus, pvz., 3D modeliavimą.",
-        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+        "A complete guide to mixture of experts (MoE).",
+        "Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.",
+        "The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost ."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=rULRmRt6UT0",
-        "try_url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+        "try_url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/"
       }
     },
     {
-      "title": "Liquid AI ParaTTT traukiniai 7,3 × greičiau nei TTT-MLP su stipresniu atšaukimu",
-      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-      "published_iso": "2026-12-19T09:26:59Z",
-      "published_lt": "2026-12-19 09:26 UTC",
-      "summary": "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis. Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "published_iso": "2026-12-19T18:34:00Z",
+      "published_lt": "2026-12-19 18:34 UTC",
+      "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-06-liquid-ai-parattt-traukiniai-7-3-greiciau-nei-ttt-mlp-su.svg",
+      "image_url": "generated-images/2026-12-21-07-inworld-ai-releases-realtime-stt-1-5-58-ms-speech-to-tex.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Liquid AI“ išleido „ParaTTT“ – metodą, kuris testavimo laiko treniruočių sluoksnius lygiagretina su giliomis MLP atmintimis.",
-        "Jo 340M modelis treniruojamas 7,3 karto greičiau nei TTT-MLP ir pranoksta Gated DeltaNet bei Mamba-2 pagal SWDE ir FDA dokumentų ištraukimą.",
+        "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents.",
+        "It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "$0.10 per, $0.10",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "published_iso": "2026-12-19T09:26:59Z",
+      "published_lt": "2026-12-19 09:26 UTC",
+      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-21-08-liquid-ai-s-parattt-trains-7-3-faster-than-ttt-mlp-with-.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories.",
+        "Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -174,19 +228,19 @@
       }
     },
     {
-      "title": "„Meta“ išleidžia „Muse Realtime Voice“: „Speech-to-Speech“ modelį už 0,02 USD už minutę",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
       "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
       "published_iso": "2026-12-19T01:33:27Z",
       "published_lt": "2026-12-19 01:33 UTC",
-      "summary": "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API. Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+      "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-07-meta-isleidzia-muse-realtime-voice-speech-to-speech-mode.svg",
+      "image_url": "generated-images/2026-12-21-09-meta-releases-muse-realtime-voice-speech-to-speech-model.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Meta“ išleido „Muse Realtime Voice“ – kalbėjimo į kalbą modelį „Meta Model“ API.",
-        "Jis kalba, kol fone dirba „Muse“ modelis arba jūsų paties agentas, kainuoja 0,02 USD už minutę, o AA indekse yra 87 balai.",
+        "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API.",
+        "It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -203,18 +257,18 @@
       }
     },
     {
-      "title": "„Google“ 2026 m. apžvalga: agentų eros tyrinėjimai",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "published_iso": "2026-12-18T16:00:00Z",
       "published_lt": "2026-12-18 16:00 UTC",
-      "summary": "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą.",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-20-08-google-2026-m-apzvalga-agentu-eros-tyrinejimai.svg",
+      "image_url": "generated-images/2026-12-21-10-google-s-2026-year-in-review-research-breakthroughs-for-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Pažvelkite į „Google“ pažangos metus, kurie pakeitė žmonių darbą, kūrimą ir problemų sprendimą."
+        "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -223,23 +277,23 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-        "try_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
       }
     },
     {
-      "title": "„Google DeepMind“ išleido „EmbbeddingGemma“ biomedicinos įterpimo modelį",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
       "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "published_iso": "2026-12-18T14:43:28Z",
       "published_lt": "2026-12-18 14:43 UTC",
-      "summary": "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
+      "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-09-google-deepmind-isleido-embbeddinggemma-biomedicinos-ite.svg",
+      "image_url": "generated-images/2026-12-21-11-google-deepmind-releases-embeddinggemma-for-biomedicine-.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Google DeepMind“ išleido „EmbeddingGemma for Biomedicine“ – atvirą 740 M parametrų įterpimo modelį (440 M aktyvų), kuris medicininius vaizdus, ​​klinikinį tekstą ir vienos ląstelės duomenis susieja vienoje erdvėje, aplenkdamas MedSigLIP 26 iš 27 užduočių.",
+        "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -256,20 +310,20 @@
       }
     },
     {
-      "title": "Palikti Kilo kodą? 5 AI kodavimo agentai Kūrėjai pereina prie",
+      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
       "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
       "published_iso": "2026-12-18T11:58:44Z",
       "published_lt": "2026-12-18 11:58 UTC",
-      "summary": "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos. Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais. Įrašas „Leaving Kilo Code“?",
+      "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code?",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-10-palikti-kilo-koda-5-ai-kodavimo-agentai-kurejai-pereina-.svg",
+      "image_url": "generated-images/2026-12-21-12-leaving-kilo-code-5-ai-coding-agents-developers-are-swit.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Kilo kodo 7 versijos perrašymas kai kurie vartotojai grįžo prie 5 versijos.",
-        "Čia yra 5 palaikomos alternatyvos su patikrintomis licencijomis, kainomis ir kompromisais.",
-        "Įrašas „Leaving Kilo Code“?",
+        "Kilo Code's v7 rewrite left some users rolling back to v5.",
+        "Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.",
+        "The post Leaving Kilo Code?",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -283,65 +337,6 @@
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
         "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "„Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius",
-      "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "published_iso": "2026-12-18T08:24:50Z",
-      "published_lt": "2026-12-18 08:24 UTC",
-      "summary": "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln. žetonų kontekstu, parengtas kartu su NVIDIA. Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-20-11-mistral-ai-isleido-mistral-5-flash-ir-nano-open-weight-m.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Mistral AI“ išleido „Mistral 5 Flash“ (iš viso 422 mlrd., aktyvių 24 mlrd.) ir „Mistral 5 Nano“ (iš viso 95 mlrd., aktyvių 6,7 mlrd.), atviro svorio MoE peržiūras su 1 mln.",
-        "žetonų kontekstu, parengtas kartu su NVIDIA.",
-        "Įrašas „Mistral AI“ išleido „Mistral 5 Flash“ ir „Nano Open-Weight MoE“ modelius appeared first on MarkTechPost.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
-        "Prieinamumas: Prieinama kaip beta/preview."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Ieškoti Pagrindinis Atvirojo kodo / Weights DI agentai Balso AI Robotika GPU lyderių informacinis biuletenis Vykdykite kampaniją Pagrindinis puslapis Redaktoriai Pasirinkite Agentic AI Mistral AI leidimus Mistral 5 Fl...",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Prieinama kaip beta/preview.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "„CopilotKit“ išleido „OpenBot“: nemokamą „Grok Bot“ alternatyvą įmonėms",
-      "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "published_iso": "2026-12-18T02:26:21Z",
-      "published_lt": "2026-12-18 02:26 UTC",
-      "summary": "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį. Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
-      "source": "MarkTechPost",
-      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-7-scaled.png",
-      "image_url": "generated-images/2026-12-20-12-copilotkit-isleido-openbot-nemokama-grok-bot-alternatyva.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„CopilotKit“ išleido „OpenBot“ – atvirojo kodo agento darbo sritį, kurioje kiekvienas robotas gauna savo smėlio dėžės kompiuterį.",
-        "Komandos gali savarankiškai jį priglobti „Kubernetes“, atsinešti savo „LangChain“, ADK ar „Mastra“ agentus ir pažymėti.",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
-      ],
-      "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-        "try_url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
       }
     }
   ]
