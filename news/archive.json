@@ -1,7 +1,340 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "updated_at_utc": "2026-12-24T14:34:06Z",
+  "updated_at_utc": "2026-12-25T14:27:32Z",
   "digests": [
+    {
+      "digest_date": "2026-12-25",
+      "generated_at_utc": "2026-12-25T14:27:32Z",
+      "item_count": 12,
+      "items": [
+        {
+          "title": "The insane progress of AI",
+          "link": "https://www.youtube.com/watch?v=gnu19oapAd4",
+          "published_iso": "2026-12-25T03:25:52Z",
+          "published_lt": "2026-12-25 03:25 UTC",
+          "summary": "The improvement of AI in 2026. Math and science breakthroughs, benchmarks destroyed, cyber hacks, & more. Thanks to our sponsor Higgsfield.",
+          "source": "AI Search",
+          "source_image_url": "https://i4.ytimg.com/vi/gnu19oapAd4/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-25-01-the-insane-progress-of-ai.svg",
+          "kind": "video",
+          "video_id": "gnu19oapAd4",
+          "bullets_lt": [
+            "The improvement of AI in 2026.",
+            "Math and science breakthroughs, benchmarks destroyed, cyber hacks, & more.",
+            "Thanks to our sponsor Higgsfield."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=gnu19oapAd4",
+            "try_url": "https://www.youtube.com/watch?v=gnu19oapAd4"
+          }
+        },
+        {
+          "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+          "link": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+          "published_iso": "2026-12-24T19:59:42Z",
+          "published_lt": "2026-12-24 19:59 UTC",
+          "summary": "Santrauka nepateikta saltinyje.",
+          "source": "Two Minute Papers",
+          "source_image_url": "https://i1.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-25-02-deepseek-s-new-ai-this-is-where-it-gets-insane.svg",
+          "kind": "video",
+          "video_id": "0m_ksWy_J9c",
+          "bullets_lt": [
+            "Santrauka nepateikta saltinyje."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/0m_ksWy_J9c",
+            "try_url": "https://www.youtube.com/shorts/0m_ksWy_J9c"
+          }
+        },
+        {
+          "title": "Get the most out of GPT-6.3 Astra",
+          "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+          "published_iso": "2026-12-24T17:00:02Z",
+          "published_lt": "2026-12-24 17:00 UTC",
+          "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.",
+          "source": "OpenAI",
+          "source_image_url": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-25-03-get-the-most-out-of-gpt-6-3-astra.svg",
+          "kind": "video",
+          "video_id": "0R96QvzoPfI",
+          "bullets_lt": [
+            "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive.",
+            "It’s available in ChatGPT, Codex, and the API.",
+            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=0R96QvzoPfI",
+            "try_url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
+          }
+        },
+        {
+          "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+          "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+          "published_iso": "2026-12-24T13:59:18Z",
+          "published_lt": "2026-12-24 13:59 UTC",
+          "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-04-microsoft-releases-agensh-1-5-16-coding-agents-beat-1-at.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent.",
+            "At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$1,47, $2,59",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Gitea holds the code, Mattermost carries messages , and a shared context stores findings.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://agens-harness.github.io/project/v1-5/",
+            "try_url": "https://agens-harness.github.io/project/v1-5/"
+          }
+        },
+        {
+          "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+          "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+          "published_iso": "2026-12-24T06:45:15Z",
+          "published_lt": "2026-12-24 06:45 UTC",
+          "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-05-google-releases-gemini-helium-1m-context-at-1-50-7-50.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents.",
+            "It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose.",
+            "The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$1.50/, $7.50, $7.50 per",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Google DeepMind's Gemini Helium scores 55 on Artificial Analysis v5.1, with 1M context and $1.50/$7.50 per million tokens.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+          "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+          "published_iso": "2026-12-24T06:13:54Z",
+          "published_lt": "2026-12-24 06:13 UTC",
+          "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-06-openai-releases-gpt-6-2-cyber-82-7-on-exploitbench-plus.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes.",
+            "It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$40/, $200 per",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+          "link": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+          "published_iso": "2026-12-22T20:26:15Z",
+          "published_lt": "2026-12-22 20:26 UTC",
+          "summary": "https://arxiv.org/abs/2611.37952 Santrauka: Retas dėmesys paprastai paveldi pozicines koduotas, skirtas intensyviam dėmesiui, nepaisant to, kad keičiasi kiekvienos užklausos kontekstas.",
+          "source": "Yannic Kilcher",
+          "source_image_url": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-25-07-native-position-reindexing-for-sparse-attention-paper-re.svg",
+          "kind": "video",
+          "video_id": "VkgAyJrsYdA",
+          "bullets_lt": [
+            "https://arxiv.org/abs/2611.37952 Santrauka: Retas dėmesys paprastai paveldi pozicines koduotas, skirtas intensyviam dėmesiui, nepaisant to, kad keičiasi kiekvienos užklausos kontekstas."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=VkgAyJrsYdA",
+            "try_url": "https://www.youtube.com/watch?v=VkgAyJrsYdA"
+          }
+        },
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published_iso": "2026-12-21T16:00:00Z",
+          "published_lt": "2026-12-21 16:00 UTC",
+          "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-25-08-70-of-our-most-helpful-tips-and-prompts-of-2026.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+          }
+        },
+        {
+          "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+          "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+          "published_iso": "2026-12-21T04:24:45Z",
+          "published_lt": "2026-12-21 04:24 UTC",
+          "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-09-prime-intellect-releases-intellect-4-a-284b-open-weight-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model.",
+            "It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.",
+            "The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+            "try_url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+          }
+        },
+        {
+          "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+          "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+          "published_iso": "2026-12-20T15:20:41Z",
+          "published_lt": "2026-12-20 15:20 UTC",
+          "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-10-best-ai-agent-frameworks-in-2026-langgraph-openai-agents.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs.",
+            "OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+            "try_url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"
+          }
+        },
+        {
+          "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+          "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+          "published_iso": "2026-12-20T06:17:58Z",
+          "published_lt": "2026-12-20 06:17 UTC",
+          "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-25-11-google-research-unveils-model-specializer-for-agentic-ll.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning.",
+            "It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+            "try_url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+          }
+        },
+        {
+          "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+          "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+          "published_iso": "2026-12-19T19:11:05Z",
+          "published_lt": "2026-12-19 19:11 UTC",
+          "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6-150x150.png",
+          "image_url": "generated-images/2026-12-25-12-mixture-of-experts-explained-why-a-1-1t-model-only-uses-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "A complete guide to mixture of experts (MoE).",
+            "Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.",
+            "The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost .",
+            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "The attention block mixes information across tokens.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        }
+      ]
+    },
     {
       "digest_date": "2026-12-24",
       "generated_at_utc": "2026-12-24T14:34:06Z",
@@ -39881,328 +40214,6 @@
             "prieinamumas": "Neaptikta siame saltinyje.",
             "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260820-1820",
             "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260820-1820"
-          }
-        }
-      ]
-    },
-    {
-      "digest_date": "2026-08-24",
-      "generated_at_utc": "2026-08-24T07:51:45Z",
-      "item_count": 12,
-      "items": [
-        {
-          "title": "Best GPU Neoclouds 2026: CoreWeave, Nebius, Lambda, Crusoe, and Groq Ranked by Published Pricing and Contracted Power",
-          "link": "https://www.marktechpost.com/2026/08/23/best-gpu-neoclouds-2026/",
-          "published_iso": "2026-08-24T05:26:43Z",
-          "published_lt": "2026-08-24 05:26 UTC",
-          "summary": "The five largest GPU neoclouds now run on very different models. CoreWeave and Nebius report to the SEC; Lambda and Crusoe are private and heading toward IPOs; Groq rebuilt itself as an inference cloud after licensing its LPU technology to NVIDIA.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-01-best-gpu-neoclouds-2026-coreweave-nebius-lambda-crusoe-a.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "The five largest GPU neoclouds now run on very different models.",
-            "CoreWeave and Nebius report to the SEC; Lambda and Crusoe are private and heading toward IPOs; Groq rebuilt itself as an inference cloud after licensing its LPU technology to NVIDIA.",
-            "Veikimo budas: Veikia tiek online, tiek lokaliai."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/best-gpu-neoclouds-2026/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/best-gpu-neoclouds-2026/"
-          }
-        },
-        {
-          "title": "Scientific Data Analysis with LabPlot in Python: Signal Processing, Spectral Peak Fitting, Visualization, and Batch Automation",
-          "link": "https://www.marktechpost.com/2026/08/23/scientific-data-analysis-with-labplot-in-python-signal-processing-spectral-peak-fitting-visualization-and-batch-automation/",
-          "published_iso": "2026-08-24T03:32:30Z",
-          "published_lt": "2026-08-24 03:32 UTC",
-          "summary": "In this tutorial, we explore a LabPlot-inspired scientific data analysis workflow in Python while preserving the structure and terminology of LabPlot’s aspect tree, analysis kernels, plotting system, and project model.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-02-scientific-data-analysis-with-labplot-in-python-signal-p.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "In this tutorial, we explore a LabPlot-inspired scientific data analysis workflow in Python while preserving the structure and terminology of LabPlot’s aspect tree, analysis kernels, plotting system, and project model."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/scientific-data-analysis-with-labplot-in-python-signal-processing-spectral-peak-fitting-visualization-and-batch-automation/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/scientific-data-analysis-with-labplot-in-python-signal-processing-spectral-peak-fitting-visualization-and-batch-automation/"
-          }
-        },
-        {
-          "title": "What Codex Unlocks for NTT Data",
-          "link": "https://www.youtube.com/watch?v=VDI4MiD6eh4",
-          "published_iso": "2026-08-24T01:27:29Z",
-          "published_lt": "2026-08-24 01:27 UTC",
-          "summary": "After introducing Codex, adoption grew to more than 10,000 active users and became one of the largest internal community in just a few months.",
-          "source": "OpenAI",
-          "source_image_url": "https://i3.ytimg.com/vi/VDI4MiD6eh4/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-24-03-what-codex-unlocks-for-ntt-data.svg",
-          "kind": "video",
-          "video_id": "VDI4MiD6eh4",
-          "bullets_lt": [
-            "After introducing Codex, adoption grew to more than 10,000 active users and became one of the largest internal community in just a few months."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=VDI4MiD6eh4",
-            "try_url": "https://www.youtube.com/watch?v=VDI4MiD6eh4"
-          }
-        },
-        {
-          "title": "Harvey Introduces Harvey Tenet: A Kimi K3 Base Post-Trained with Fireworks for Long-Horizon Legal Agent Work",
-          "link": "https://www.marktechpost.com/2026/08/23/harvey-tenet-post-trained-kimi-k3-legal-agent-model/",
-          "published_iso": "2026-08-23T17:51:56Z",
-          "published_lt": "2026-08-23 17:51 UTC",
-          "summary": "Harvey's first post-trained model nearly doubles LAB task completion, but only one benchmark number survives independent verification today The post Harvey Introduces Harvey Tenet: A Kimi K3 Base Post-Trained with Fireworks for Long-Horizon Legal Agent Work appeared first on MarkTechPost .",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-04-harvey-introduces-harvey-tenet-a-kimi-k3-base-post-train.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Harvey's first post-trained model nearly doubles LAB task completion, but only one benchmark number survives independent verification today The post Harvey Introduces Harvey Tenet: A Kimi K3 Base Post-Trained with Fireworks for Long-Horizon Legal Agent Work appeared first on MarkTechPost ."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/harvey-tenet-post-trained-kimi-k3-legal-agent-model/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/harvey-tenet-post-trained-kimi-k3-legal-agent-model/"
-          }
-        },
-        {
-          "title": "Meet FreeToken: An Edge-Native MoE Serving Engine that Runs 753B GLM-5.2 on a Single Workstation GPU",
-          "link": "https://www.marktechpost.com/2026/08/23/meet-freetoken-an-edge-native-moe-serving-engine-that-runs-753b-glm-5-2-on-a-single-workstation-gpu/",
-          "published_iso": "2026-08-23T10:44:59Z",
-          "published_lt": "2026-08-23 10:44 UTC",
-          "summary": "FreeToken splits MoE cache misses between PCIe fills and CPU execution using measured bandwidths, unlocking frontier models locally The post Meet FreeToken: An Edge-Native MoE Serving Engine that Runs 753B GLM-5.2 on a Single Workstation GPU appeared first on MarkTechPost .",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-05-meet-freetoken-an-edge-native-moe-serving-engine-that-ru.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "FreeToken splits MoE cache misses between PCIe fills and CPU execution using measured bandwidths, unlocking frontier models locally The post Meet FreeToken: An Edge-Native MoE Serving Engine that Runs 753B GLM-5.2 on a Single Workstation GPU appeared first on MarkTechPost .",
-            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-          ],
-          "practical": {
-            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/meet-freetoken-an-edge-native-moe-serving-engine-that-runs-753b-glm-5-2-on-a-single-workstation-gpu/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/meet-freetoken-an-edge-native-moe-serving-engine-that-runs-753b-glm-5-2-on-a-single-workstation-gpu/"
-          }
-        },
-        {
-          "title": "Building an End-to-End Document Intelligence Pipeline with deepDoctection",
-          "link": "https://www.marktechpost.com/2026/08/23/building-an-end-to-end-document-intelligence-pipeline-with-deepdoctection/",
-          "published_iso": "2026-08-23T07:51:22Z",
-          "published_lt": "2026-08-23 07:51 UTC",
-          "summary": "Build an end-to-end document intelligence pipeline with deepDoctection. This tutorial covers configuring layout analysis, DocTR OCR, and table extraction, while demonstrating how to implement custom services for entity recognition and generate structured JSONL data for your RAG workflows.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-06-building-an-end-to-end-document-intelligence-pipeline-wi.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Build an end-to-end document intelligence pipeline with deepDoctection.",
-            "This tutorial covers configuring layout analysis, DocTR OCR, and table extraction, while demonstrating how to implement custom services for entity recognition and generate structured JSONL data for your RAG workflows."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/building-an-end-to-end-document-intelligence-pipeline-with-deepdoctection/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/building-an-end-to-end-document-intelligence-pipeline-with-deepdoctection/"
-          }
-        },
-        {
-          "title": "Vercel Introduces ‘Is Agentic’, a Free Agent-Readiness Scoring Tool That Audits Public Websites Using Ora’s 100+ Checks",
-          "link": "https://www.marktechpost.com/2026/08/23/vercel-introduces-is-agentic-a-free-agent-readiness-scoring-tool-that-audits-public-websites-using-oras-100-checks/",
-          "published_iso": "2026-08-23T07:37:14Z",
-          "published_lt": "2026-08-23 07:37 UTC",
-          "summary": "Vercel and Ora launched Is Agentic, a free audit scoring website readiness for AI agents across 118 checks. The post Vercel Introduces ‘Is Agentic’, a Free Agent-Readiness Scoring Tool That Audits Public Websites Using Ora’s 100+ Checks appeared first on MarkTechPost .",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-07-vercel-introduces-is-agentic-a-free-agent-readiness-scor.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Vercel and Ora launched Is Agentic, a free audit scoring website readiness for AI agents across 118 checks.",
-            "The post Vercel Introduces ‘Is Agentic’, a Free Agent-Readiness Scoring Tool That Audits Public Websites Using Ora’s 100+ Checks appeared first on MarkTechPost .",
-            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API).",
-            "Prieinamumas: Panasu, kad jau galima bandyti."
-          ],
-          "practical": {
-            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Panasu, kad jau galima bandyti.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/23/vercel-introduces-is-agentic-a-free-agent-readiness-scoring-tool-that-audits-public-websites-using-oras-100-checks/",
-            "try_url": "https://www.marktechpost.com/2026/08/23/vercel-introduces-is-agentic-a-free-agent-readiness-scoring-tool-that-audits-public-websites-using-oras-100-checks/"
-          }
-        },
-        {
-          "title": "New AI waifus, new Deepseek, realtime worlds, Happy Shrimp, tiny TTS: AI NEWS",
-          "link": "https://www.youtube.com/watch?v=rQ4yX5qNYdY",
-          "published_iso": "2026-08-23T03:33:46Z",
-          "published_lt": "2026-08-23 03:33 UTC",
-          "summary": "HUGE AI NEWS: Deepseek Vision, Ornith 1.5, Happy Shrimp, SenseNova U1.5 #ai #ainews #aitools #singularity #agi Thanks to our sponsor Hubspot.",
-          "source": "AI Search",
-          "source_image_url": "https://i3.ytimg.com/vi/rQ4yX5qNYdY/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-24-08-new-ai-waifus-new-deepseek-realtime-worlds-happy-shrimp-.svg",
-          "kind": "video",
-          "video_id": "rQ4yX5qNYdY",
-          "bullets_lt": [
-            "HUGE AI NEWS: Deepseek Vision, Ornith 1.5, Happy Shrimp, SenseNova U1.5 #ai #ainews #aitools #singularity #agi Thanks to our sponsor Hubspot."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=rQ4yX5qNYdY",
-            "try_url": "https://www.youtube.com/watch?v=rQ4yX5qNYdY"
-          }
-        },
-        {
-          "title": "The Developer’s Guide to NeMo Guardrails for Enterprise AI Safety",
-          "link": "https://www.marktechpost.com/2026/08/22/the-developers-guide-to-nemo-guardrails-for-enterprise-ai-safety/",
-          "published_iso": "2026-08-22T23:49:38Z",
-          "published_lt": "2026-08-22 23:49 UTC",
-          "summary": "In this tutorial, we explore how to design production-grade safety for LLM-based applications using the NeMo Guardrails framework. We move beyond simple prompt filtering to implement a layered architecture, featuring deterministic PII redaction, retrieval filtering, output masking, and policy-based tool gating.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-09-the-developer-s-guide-to-nemo-guardrails-for-enterprise-.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "In this tutorial, we explore how to design production-grade safety for LLM-based applications using the NeMo Guardrails framework.",
-            "We move beyond simple prompt filtering to implement a layered architecture, featuring deterministic PII redaction, retrieval filtering, output masking, and policy-based tool gating."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/22/the-developers-guide-to-nemo-guardrails-for-enterprise-ai-safety/",
-            "try_url": "https://www.marktechpost.com/2026/08/22/the-developers-guide-to-nemo-guardrails-for-enterprise-ai-safety/"
-          }
-        },
-        {
-          "title": "Decoding AI’s Open-Source Course Maps Three Ways to Run an Agent Loop and the Provider Economics Behind Each",
-          "link": "https://www.marktechpost.com/2026/08/22/decoding-ais-open-source-course-maps-three-ways-to-run-an-agent-loop-and-the-provider-economics-behind-each/",
-          "published_iso": "2026-08-22T13:43:13Z",
-          "published_lt": "2026-08-22 13:43 UTC",
-          "summary": "Most teams treat ‘which model’ as the important decision. The harness engineering literature keeps pointing somewhere else. In LangChain’s Terminal-Bench experiment, changing only the harness—same model throughout—moved a coding agent from roughly 30th place into the top 5.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-10-decoding-ai-s-open-source-course-maps-three-ways-to-run-.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Most teams treat ‘which model’ as the important decision.",
-            "The harness engineering literature keeps pointing somewhere else.",
-            "In LangChain’s Terminal-Bench experiment, changing only the harness—same model throughout—moved a coding agent from roughly 30th place into the top 5."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/22/decoding-ais-open-source-course-maps-three-ways-to-run-an-agent-loop-and-the-provider-economics-behind-each/",
-            "try_url": "https://www.marktechpost.com/2026/08/22/decoding-ais-open-source-course-maps-three-ways-to-run-an-agent-loop-and-the-provider-economics-behind-each/"
-          }
-        },
-        {
-          "title": "Building Agentic Document Intelligence Pipelines: Creating Scientific Figures with AutoFigure",
-          "link": "https://www.marktechpost.com/2026/08/21/building-agentic-document-intelligence-pipelines-creating-scientific-figures-with-autofigure/",
-          "published_iso": "2026-08-21T22:00:25Z",
-          "published_lt": "2026-08-21 22:00 UTC",
-          "summary": "This tutorial explores AutoFigure, a practical toolkit for generating professional scientific figures directly from text descriptions and research papers.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-11-building-agentic-document-intelligence-pipelines-creatin.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "This tutorial explores AutoFigure, a practical toolkit for generating professional scientific figures directly from text descriptions and research papers."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/21/building-agentic-document-intelligence-pipelines-creating-scientific-figures-with-autofigure/",
-            "try_url": "https://www.marktechpost.com/2026/08/21/building-agentic-document-intelligence-pipelines-creating-scientific-figures-with-autofigure/"
-          }
-        },
-        {
-          "title": "Anthropic Brings Claude Mythos 5 to Claude Security: Enterprise Teams Get Frontier Vulnerability Scanning Without Direct Model Access",
-          "link": "https://www.marktechpost.com/2026/08/21/anthropic-brings-claude-mythos-5-to-claude-security/",
-          "published_iso": "2026-08-21T21:15:53Z",
-          "published_lt": "2026-08-21 21:15 UTC",
-          "summary": "Anthropic has moved its most cyber-capable model into a product security teams can switch on themselves. Claude Security scans now run on Claude Mythos 5, in public beta for Claude Enterprise customers with no separate model add-on.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-24-12-anthropic-brings-claude-mythos-5-to-claude-security-ente.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Anthropic has moved its most cyber-capable model into a product security teams can switch on themselves.",
-            "Claude Security scans now run on Claude Mythos 5, in public beta for Claude Enterprise customers with no separate model add-on.",
-            "Kaina: Labiau panasu i mokama sprendima.",
-            "Prieinamumas: Prieinama kaip beta/preview."
-          ],
-          "practical": {
-            "kaina": "Labiau panasu i mokama sprendima.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Prieinama kaip beta/preview.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/21/anthropic-brings-claude-mythos-5-to-claude-security/",
-            "try_url": "https://www.marktechpost.com/2026/08/21/anthropic-brings-claude-mythos-5-to-claude-security/"
           }
         }
       ]
