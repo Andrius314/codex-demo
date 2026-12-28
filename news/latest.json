@@ -1,25 +1,164 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-27",
-  "generated_at_utc": "2026-12-27T14:08:33Z",
+  "digest_date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T17:25:52Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
     {
-      "title": "Susipažinkite su Superintelligence 1: 72,9M samprotavimo modelis",
-      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
-      "published_iso": "2026-12-27T10:47:20Z",
-      "published_lt": "2026-12-27 10:47 UTC",
-      "summary": "„CyberTofue“ išleido „Superintelligence 1“ – 72,9 mln. parametrų samprotavimo modelį, iš anksto paruoštą 20B žetonų. 1.1.0 versija rodo 18,95 % GSM8K ir 79,40 % SciQ. Mes patikriname skaičius, mokymo kodą ir kaip jis lyginamas su mažo modelio bendraamžiais.",
+      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+      "published_iso": "2026-12-28T16:51:35Z",
+      "published_lt": "2026-12-28 16:51 UTC",
+      "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
       "source": "MarkTechPost",
-      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/b4hmgsu-sdm.jpg",
-      "image_url": "generated-images/2026-12-27-01-susipazinkite-su-superintelligence-1-72-9m-samprotavimo-.svg",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
+      "image_url": "generated-images/2026-12-28-01-what-is-mcp-how-it-works-what-it-costs-and-where-it-fail.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„CyberTofue“ išleido „Superintelligence 1“ – 72,9 mln.",
-        "parametrų samprotavimo modelį, iš anksto paruoštą 20B žetonų.",
-        "1.1.0 versija rodo 18,95 % GSM8K ir 79,40 % SciQ.",
+        "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data.",
+        "You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.",
+        "How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "See how it works, what changed in July 2026, what it costs in tokens and how to stay safe.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published_iso": "2026-12-28T16:00:00Z",
+      "published_lt": "2026-12-28 16:00 UTC",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "source": "AI",
+      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "image_url": "generated-images/2026-12-28-02-6-ways-to-stick-to-your-2027-resolutions-with-search.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+        "Kaina: Labiau panasu i mokama sprendima."
+      ],
+      "practical": {
+        "kaina": "Labiau panasu i mokama sprendima.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+      }
+    },
+    {
+      "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+      "published_iso": "2026-12-28T09:55:58Z",
+      "published_lt": "2026-12-28 09:55 UTC",
+      "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model?",
+      "source": "MarkTechPost",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
+      "image_url": "generated-images/2026-12-28-03-what-is-a-decision-model-how-it-works-best-models-and-li.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "A decision model is an AI model that picks from answers you define and returns a probability for each one.",
+        "This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.",
+        "The post What Is a Decision Model?",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+        "Prieinamumas: Panasu, kad jau galima bandyti."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "See how it works, top models, costs and limits.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Panasu, kad jau galima bandyti.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Traditional X-Mas Stream",
+      "link": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "published_iso": "2026-12-28T07:37:41Z",
+      "published_lt": "2026-12-28 07:37 UTC",
+      "summary": "Letsgooo",
+      "source": "Yannic Kilcher",
+      "source_image_url": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
+      "image_url": "generated-images/2026-12-28-04-traditional-x-mas-stream.svg",
+      "kind": "video",
+      "video_id": "lLYHbagSFko",
+      "bullets_lt": [
+        "Letsgooo."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=lLYHbagSFko",
+        "try_url": "https://www.youtube.com/watch?v=lLYHbagSFko"
+      }
+    },
+    {
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "published_iso": "2026-12-27T21:30:22Z",
+      "published_lt": "2026-12-27 21:30 UTC",
+      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
+      "image_url": "generated-images/2026-12-28-05-from-full-duplex-models-to-voice-computer-use-top-12-voi.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection.",
+        "Each section covers how it works, the best tools and where it breaks.",
+        "The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "Top 12 voice AI technologies of 2026 compared: full-duplex models, voice computer use, prices, benchmarks and real limits.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+      }
+    },
+    {
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "published_iso": "2026-12-27T10:47:20Z",
+      "published_lt": "2026-12-27 10:47 UTC",
+      "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers.",
+      "source": "MarkTechPost",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/b4hmgsu-sdm.jpg",
+      "image_url": "generated-images/2026-12-28-06-meet-superintelligence-1-a-72-9m-reasoning-model.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens.",
+        "Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ.",
+        "We check the numbers, the training code and how it compares with small-model peers.",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui.",
         "Prieinamumas: Panasu, kad jau galima bandyti."
@@ -28,7 +167,7 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Jis buvo iš anksto apmokytas naudoti 20B žetonus ir turi Apache-2.0 licenciją .",
+        "online_limitai": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Panasu, kad jau galima bandyti.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -36,20 +175,20 @@
       }
     },
     {
-      "title": "Geriausi AI kodo peržiūros įrankiai 2026 m.: „Cubic“, „Copilot“, „CodeRabbit“, „Qodo“ ir kt.",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
       "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
       "published_iso": "2026-12-27T06:28:19Z",
       "published_lt": "2026-12-27 06:28 UTC",
-      "summary": "Mes įvertinome 9 geriausius AI kodo peržiūros įrankius atlikdami tuos pačius 2 nepriklausomus testus. Pirmoje vietoje yra „Cubic“, po to „GitHub Copilot“ ir „CodeRabbit“, kurių kainos, stiprybės ir apribojimai. Įrašas „Geriausi AI kodo peržiūros įrankiai 2026 m.: Cubic“, „Copilot“, „CodeRabbit“, „Qodo“ ir kt. pirmą kartą pasirodė „MarkTechPost“.",
+      "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-27-02-geriausi-ai-kodo-perziuros-irankiai-2026-m-cubic-copilot.svg",
+      "image_url": "generated-images/2026-12-28-07-best-ai-code-review-tools-in-2026-cubic-copilot-coderabb.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "Mes įvertinome 9 geriausius AI kodo peržiūros įrankius atlikdami tuos pačius 2 nepriklausomus testus.",
-        "Pirmoje vietoje yra „Cubic“, po to „GitHub Copilot“ ir „CodeRabbit“, kurių kainos, stiprybės ir apribojimai.",
-        "Įrašas „Geriausi AI kodo peržiūros įrankiai 2026 m.: Cubic“, „Copilot“, „CodeRabbit“, „Qodo“ ir kt.",
+        "We ranked the 9 best AI code review tools on the same 2 independent tests.",
+        "Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
+        "The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
@@ -57,7 +196,7 @@
         "kaina": "Yra nemokamas ir mokamas variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
         "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "Žemiau rasite visą reitingą, tada kiekvieno įrankio stipriąsias puses, kainą ir ribas.",
+        "online_limitai": "Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -65,20 +204,20 @@
       }
     },
     {
-      "title": "Susipažinkite su „Orion“: nauja superžmogaus optimizavimo programine įranga",
+      "title": "Meet Orion: A New Superhuman Optimization Software",
       "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
       "published_iso": "2026-12-27T05:43:54Z",
       "published_lt": "2026-12-27 05:43 UTC",
-      "summary": "„Orion“ yra SLAI ir „AutoKernel“ matematinio optimizavimo sprendimas, kuris nesiremia LLM. Jos pačios pateiktos diagramos rodo pranašumą prieš 2 neįvardytus komercinius sprendimus, plačiausius ankstyvosiose tiesinėse problemose. Įrašas Susipažinkite su Orionu: nauja superžmogaus optimizavimo programinė įranga appeared first on MarkTechPost.",
+      "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-27-03-susipazinkite-su-orion-nauja-superzmogaus-optimizavimo-p.svg",
+      "image_url": "generated-images/2026-12-28-08-meet-orion-a-new-superhuman-optimization-software.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "„Orion“ yra SLAI ir „AutoKernel“ matematinio optimizavimo sprendimas, kuris nesiremia LLM.",
-        "Jos pačios pateiktos diagramos rodo pranašumą prieš 2 neįvardytus komercinius sprendimus, plačiausius ankstyvosiose tiesinėse problemose.",
-        "Įrašas Susipažinkite su Orionu: nauja superžmogaus optimizavimo programinė įranga appeared first on MarkTechPost.",
+        "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs.",
+        "Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.",
+        "The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
         "Kaina: Yra nemokamas ir mokamas variantas.",
         "Veikimo budas: Veikia tiek online, tiek lokaliai."
       ],
@@ -94,19 +233,19 @@
       }
     },
     {
-      "title": "GPT Ada, Opus 5.6, vėžio sukčiavimas, AI vestuvės, antropiniai ginčai, Kimi K3.2, Ling 3.3: AI NAUJIENOS",
+      "title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
       "link": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
       "published_iso": "2026-12-27T03:30:21Z",
       "published_lt": "2026-12-27 03:30 UTC",
-      "summary": "DIDELĖS DI NAUJIENOS: GPT Ada & Voyager, Opus 5.6, AI mokslo auditas, antropiniai patentai, Muse tinklas ir kt. Ačiū mūsų rėmėjui Lumai.",
+      "summary": "HUGE AI NEWS: GPT Ada & Voyager, Opus 5.6, AI science audits, Anthropic patents, Muse network, & more. Thanks to our sponsor Luma.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/-XTJ6clj_GM/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-27-04-gpt-ada-opus-5-6-vezio-sukciavimas-ai-vestuves-antropini.svg",
+      "image_url": "generated-images/2026-12-28-09-gpt-ada-opus-5-6-cancer-fraud-ai-weddings-anthropic-cont.svg",
       "kind": "video",
       "video_id": "-XTJ6clj_GM",
       "bullets_lt": [
-        "DIDELĖS DI NAUJIENOS: GPT Ada & Voyager, Opus 5.6, AI mokslo auditas, antropiniai patentai, Muse tinklas ir kt.",
-        "Ačiū mūsų rėmėjui Lumai."
+        "HUGE AI NEWS: GPT Ada & Voyager, Opus 5.6, AI science audits, Anthropic patents, Muse network, & more.",
+        "Thanks to our sponsor Luma."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -120,28 +259,28 @@
       }
     },
     {
-      "title": "Nuo sprendimų modelių iki pasaulio modelių: 20 geriausių 2026 m. AI technologijų",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
       "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
       "published_iso": "2026-12-26T11:16:24Z",
       "published_lt": "2026-12-26 11:16 UTC",
-      "summary": "20 DI technologijų, apibrėžiančių 2026 m., vadovas – nuo ​​sprendimų modelių iki RL aplinkų. Kiekviename skyriuje aprašoma, kaip jis veikia, geriausi modeliai ir įrankiai bei kur jis sugenda. Įrašas Nuo sprendimų modelių iki pasaulio modelių: 20 populiariausių 2026 m. AI technologijų pirmą kartą pasirodė MarkTechPost.",
+      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
-      "image_url": "generated-images/2026-12-27-05-nuo-sprendimu-modeliu-iki-pasaulio-modeliu-20-geriausiu-.svg",
+      "image_url": "generated-images/2026-12-28-10-from-decision-models-to-world-models-top-20-ai-technolog.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
-        "20 DI technologijų, apibrėžiančių 2026 m., vadovas – nuo ​​sprendimų modelių iki RL aplinkų.",
-        "Kiekviename skyriuje aprašoma, kaip jis veikia, geriausi modeliai ir įrankiai bei kur jis sugenda.",
-        "Įrašas Nuo sprendimų modelių iki pasaulio modelių: 20 populiariausių 2026 m.",
+        "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments.",
+        "Each section covers how it works, the best models and tools, and where it breaks.",
+        "The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
         "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
       ],
       "practical": {
         "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "20 DI technologijų, kurios apibrėžė 2026 m., paaiškintos diagramomis, geriausiais modeliais, įrankiais, patikrintais etalonais ir sąžiningomis šiandienos ribomis.",
+        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "online_limitai": "20 AI technologies that defined 2026, explained with diagrams, best models, tools, verified benchmarks and honest limits today.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
@@ -149,14 +288,14 @@
       }
     },
     {
-      "title": "Štai ką AI turėtų daryti",
+      "title": "This is what AI should be doing",
       "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
       "published_iso": "2026-12-26T09:19:22Z",
       "published_lt": "2026-12-26 09:19 UTC",
       "summary": "Santrauka nepateikta saltinyje.",
       "source": "Two Minute Papers",
       "source_image_url": "https://i2.ytimg.com/vi/i7cGwjQCk64/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-27-06-stai-ka-ai-turetu-daryti.svg",
+      "image_url": "generated-images/2026-12-28-11-this-is-what-ai-should-be-doing.svg",
       "kind": "video",
       "video_id": "i7cGwjQCk64",
       "bullets_lt": [
@@ -174,19 +313,19 @@
       }
     },
     {
-      "title": "Išnaudokite visas GPT-6.3 Astra galimybes",
+      "title": "Get the most out of GPT-6.3 Astra",
       "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "published_iso": "2026-12-24T17:00:02Z",
       "published_lt": "2026-12-24 17:00 UTC",
-      "summary": "GPT‑6.3 Astra gali padėti jums įgyvendinti sudėtingas idėjas, suprasti failų informaciją ir paversti tai, ką aprašote, interaktyviu. Jis pasiekiamas naudojant „ChatGPT“, „Codex“ ir API.",
+      "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.",
       "source": "OpenAI",
       "source_image_url": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-27-07-isnaudokite-visas-gpt-6-3-astra-galimybes.svg",
+      "image_url": "generated-images/2026-12-28-12-get-the-most-out-of-gpt-6-3-astra.svg",
       "kind": "video",
       "video_id": "0R96QvzoPfI",
       "bullets_lt": [
-        "GPT‑6.3 Astra gali padėti jums įgyvendinti sudėtingas idėjas, suprasti failų informaciją ir paversti tai, ką aprašote, interaktyviu.",
-        "Jis pasiekiamas naudojant „ChatGPT“, „Codex“ ir API.",
+        "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive.",
+        "It’s available in ChatGPT, Codex, and the API.",
         "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
       ],
       "practical": {
@@ -198,135 +337,6 @@
         "prieinamumas": "Neaptikta siame saltinyje.",
         "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=0R96QvzoPfI",
         "try_url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
-      }
-    },
-    {
-      "title": "„Microsoft“ išleido „Agensh 1.5“: 16 kodavimo agentų įveikia 1 pigiau",
-      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-      "published_iso": "2026-12-24T13:59:18Z",
-      "published_lt": "2026-12-24 13:59 UTC",
-      "summary": "„Microsoft Research“ išleido „Agensh 1.5“ – atvirojo kodo kelių agentų rinkinį be pagrindinio agento. Per tas pačias 96 agentų darbo valandas 16 Claude agentų už mažiau pinigų pasiekė 75,7 % atlikdami 5 sudėtingas ProgramBench užduotis, viršijant vieną agentą.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-27-08-microsoft-isleido-agensh-1-5-16-kodavimo-agentu-iveikia-.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Microsoft Research“ išleido „Agensh 1.5“ – atvirojo kodo kelių agentų rinkinį be pagrindinio agento.",
-        "Per tas pačias 96 agentų darbo valandas 16 Claude agentų už mažiau pinigų pasiekė 75,7 % atlikdami 5 sudėtingas ProgramBench užduotis, viršijant vieną agentą."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-        "try_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"
-      }
-    },
-    {
-      "title": "„Google“ išleidžia „Gemini Helium“: 1 mln. konteksto už 1,50 USD / 7,50 USD",
-      "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-      "published_iso": "2026-12-24T06:45:15Z",
-      "published_lt": "2026-12-24 06:45 UTC",
-      "summary": "„Google DeepMind“ išleido „Gemini Helium“, greitą 1 mln. konteksto modelį, skirtą kodavimui ir subagentams. Pagal dirbtinės analizės indeksą jis surinko 55 balus ir išlaiko vandenilio 1,50 USD/7,50 USD kainodarą, tačiau aukštas mąstymas yra daugžodis. Įrašas „Google“ išleido „Gemini Helium: 1M Context“ už 1,50 USD / 7,50 USD pirmą kartą pasirodė „MarkTechPost“.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-27-09-google-isleidzia-gemini-helium-1-mln-konteksto-uz-1-50-u.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "„Google DeepMind“ išleido „Gemini Helium“, greitą 1 mln.",
-        "konteksto modelį, skirtą kodavimui ir subagentams.",
-        "Pagal dirbtinės analizės indeksą jis surinko 55 balus ir išlaiko vandenilio 1,50 USD/7,50 USD kainodarą, tačiau aukštas mąstymas yra daugžodis."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
-        "try_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
-      }
-    },
-    {
-      "title": "OpenAI išleido GPT-6.2 Cyber: 82,7% „ExploitBench Plus“",
-      "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-      "published_iso": "2026-12-24T06:13:54Z",
-      "published_lt": "2026-12-24 06:13 UTC",
-      "summary": "OpenAI išleido GPT-6.2 Cyber ​​– saugos modelį, kuris randa išnaudojimus, pataiso dvejetainius failus ir išbando savo pataisas. „ExploitBench Plus“ pelno 82,7 proc., kainuoja 40 USD/200 USD už milijoną žetonų ir yra skirtas tik tam tikriems „Daybreak Red“ klientams.",
-      "source": "MarkTechPost",
-      "source_image_url": "",
-      "image_url": "generated-images/2026-12-27-10-openai-isleido-gpt-6-2-cyber-82-7-exploitbench-plus.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "OpenAI išleido GPT-6.2 Cyber ​​– saugos modelį, kuris randa išnaudojimus, pataiso dvejetainius failus ir išbando savo pataisas.",
-        "„ExploitBench Plus“ pelno 82,7 proc., kainuoja 40 USD/200 USD už milijoną žetonų ir yra skirtas tik tam tikriems „Daybreak Red“ klientams."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
-        "try_url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
-      }
-    },
-    {
-      "title": "Savosios pozicijos perindeksavimas, kad būtų sumažintas dėmesys [Recenzija iš popieriaus]",
-      "link": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
-      "published_iso": "2026-12-22T20:26:15Z",
-      "published_lt": "2026-12-22 20:26 UTC",
-      "summary": "https://arxiv.org/abs/2611.37952 Santrauka: Retas dėmesys paprastai paveldi pozicines koduotas, skirtas intensyviam dėmesiui, nepaisant to, kad keičiasi kiekvienos užklausos kontekstas.",
-      "source": "Yannic Kilcher",
-      "source_image_url": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-27-11-savosios-pozicijos-perindeksavimas-kad-butu-sumazintas-d.svg",
-      "kind": "video",
-      "video_id": "VkgAyJrsYdA",
-      "bullets_lt": [
-        "https://arxiv.org/abs/2611.37952 Santrauka: Retas dėmesys paprastai paveldi pozicines koduotas, skirtas intensyviam dėmesiui, nepaisant to, kad keičiasi kiekvienos užklausos kontekstas."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=VkgAyJrsYdA",
-        "try_url": "https://www.youtube.com/watch?v=VkgAyJrsYdA"
-      }
-    },
-    {
-      "title": "70 naudingiausių mūsų 2026 m. patarimų ir raginimų",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "published_iso": "2026-12-21T16:00:00Z",
-      "published_lt": "2026-12-21 16:00 UTC",
-      "summary": "Pateikiame 70 naudingiausių „Google“ AI patarimų ir raginimų nuo 2026 m., skirtus „Gemini“, „Gemini Notebook“, „AI režimu paieškoje“, „Google“ nuotraukoms ir kt.",
-      "source": "AI",
-      "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-27-12-70-naudingiausiu-musu-2026-m-patarimu-ir-raginimu.svg",
-      "kind": "article",
-      "video_id": "",
-      "bullets_lt": [
-        "Pateikiame 70 naudingiausių „Google“ AI patarimų ir raginimų nuo 2026 m., skirtus „Gemini“, „Gemini Notebook“, „AI režimu paieškoje“, „Google“ nuotraukoms ir kt."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Neaptikta siame saltinyje.",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
-        "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
       }
     }
   ]
