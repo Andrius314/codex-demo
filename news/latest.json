@@ -1,10 +1,65 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "digest_date": "2026-12-28",
-  "generated_at_utc": "2026-12-28T17:25:52Z",
+  "digest_date": "2026-12-29",
+  "generated_at_utc": "2026-12-29T15:33:19Z",
   "translate_to_lt": true,
   "image_mode": "generated",
   "items": [
+    {
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+      "published_iso": "2026-12-29T03:48:13Z",
+      "published_lt": "2026-12-29 03:48 UTC",
+      "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.",
+      "source": "MarkTechPost",
+      "source_image_url": "",
+      "image_url": "generated-images/2026-12-29-01-google-deepmind-adds-cryptanalysis-safeguards-to-gemini-.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography.",
+        "Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published."
+      ],
+      "practical": {
+        "kaina": "Neaptikta siame saltinyje.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+        "try_url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"
+      }
+    },
+    {
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "published_iso": "2026-12-28T21:47:17Z",
+      "published_lt": "2026-12-28 21:47 UTC",
+      "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.",
+      "source": "MarkTechPost",
+      "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png",
+      "image_url": "generated-images/2026-12-29-02-what-is-a-token-factory-how-it-works-costs-and-limits.svg",
+      "kind": "article",
+      "video_id": "",
+      "bullets_lt": [
+        "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume.",
+        "The name covers data centers, hosted APIs and software for GPU operators.",
+        "This guide explains how one works, what tokens cost to make and buy, and how to test a provider.",
+        "Kaina: Yra nemokamas ir mokamas variantas.",
+        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+      ],
+      "practical": {
+        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kainos_detales": "Neaptikta siame saltinyje.",
+        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "online_limitai": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume.",
+        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+        "try_url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/"
+      }
+    },
     {
       "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
       "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
@@ -13,7 +68,7 @@
       "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
-      "image_url": "generated-images/2026-12-28-01-what-is-mcp-how-it-works-what-it-costs-and-where-it-fail.svg",
+      "image_url": "generated-images/2026-12-29-03-what-is-mcp-how-it-works-what-it-costs-and-where-it-fail.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -42,7 +97,7 @@
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "source": "AI",
       "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
-      "image_url": "generated-images/2026-12-28-02-6-ways-to-stick-to-your-2027-resolutions-with-search.svg",
+      "image_url": "generated-images/2026-12-29-04-6-ways-to-stick-to-your-2027-resolutions-with-search.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -68,26 +123,23 @@
       "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model?",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
-      "image_url": "generated-images/2026-12-28-03-what-is-a-decision-model-how-it-works-best-models-and-li.svg",
+      "image_url": "generated-images/2026-12-29-05-what-is-a-decision-model-how-it-works-best-models-and-li.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "A decision model is an AI model that picks from answers you define and returns a probability for each one.",
         "This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.",
-        "The post What Is a Decision Model?",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai.",
-        "Prieinamumas: Panasu, kad jau galima bandyti."
+        "The post What Is a Decision Model?"
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Neaptikta siame saltinyje.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-        "online_limitai": "See how it works, top models, costs and limits.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
+        "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Panasu, kad jau galima bandyti.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+        "prieinamumas": "Neaptikta siame saltinyje.",
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+        "try_url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/"
       }
     },
     {
@@ -98,7 +150,7 @@
       "summary": "Letsgooo",
       "source": "Yannic Kilcher",
       "source_image_url": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-28-04-traditional-x-mas-stream.svg",
+      "image_url": "generated-images/2026-12-29-06-traditional-x-mas-stream.svg",
       "kind": "video",
       "video_id": "lLYHbagSFko",
       "bullets_lt": [
@@ -123,7 +175,7 @@
       "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
-      "image_url": "generated-images/2026-12-28-05-from-full-duplex-models-to-voice-computer-use-top-12-voi.svg",
+      "image_url": "generated-images/2026-12-29-07-from-full-duplex-models-to-voice-computer-use-top-12-voi.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -152,7 +204,7 @@
       "summary": "CyberTofue has released Superintelligence 1, a 72.9M-parameter reasoning model pretrained on 20B tokens. Version 1.1.0 reports 18.95% on GSM8K and 79.40% on SciQ. We check the numbers, the training code and how it compares with small-model peers.",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/b4hmgsu-sdm.jpg",
-      "image_url": "generated-images/2026-12-28-06-meet-superintelligence-1-a-72-9m-reasoning-model.svg",
+      "image_url": "generated-images/2026-12-29-08-meet-superintelligence-1-a-72-9m-reasoning-model.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
@@ -182,25 +234,23 @@
       "summary": "We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-28-07-best-ai-code-review-tools-in-2026-cubic-copilot-coderabb.svg",
+      "image_url": "generated-images/2026-12-29-09-best-ai-code-review-tools-in-2026-cubic-copilot-coderabb.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "We ranked the 9 best AI code review tools on the same 2 independent tests.",
         "Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
-        "The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+        "The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost ."
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Neaptikta siame saltinyje.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+        "try_url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
       }
     },
     {
@@ -211,25 +261,23 @@
       "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "",
-      "image_url": "generated-images/2026-12-28-08-meet-orion-a-new-superhuman-optimization-software.svg",
+      "image_url": "generated-images/2026-12-29-10-meet-orion-a-new-superhuman-optimization-software.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs.",
         "Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems.",
-        "The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost .",
-        "Kaina: Yra nemokamas ir mokamas variantas.",
-        "Veikimo budas: Veikia tiek online, tiek lokaliai."
+        "The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost ."
       ],
       "practical": {
-        "kaina": "Yra nemokamas ir mokamas variantas.",
+        "kaina": "Neaptikta siame saltinyje.",
         "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+        "veikimo_budas": "Neaptikta siame saltinyje.",
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+        "try_url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/"
       }
     },
     {
@@ -240,7 +288,7 @@
       "summary": "HUGE AI NEWS: GPT Ada & Voyager, Opus 5.6, AI science audits, Anthropic patents, Muse network, & more. Thanks to our sponsor Luma.",
       "source": "AI Search",
       "source_image_url": "https://i2.ytimg.com/vi/-XTJ6clj_GM/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-28-09-gpt-ada-opus-5-6-cancer-fraud-ai-weddings-anthropic-cont.svg",
+      "image_url": "generated-images/2026-12-29-11-gpt-ada-opus-5-6-cancer-fraud-ai-weddings-anthropic-cont.svg",
       "kind": "video",
       "video_id": "-XTJ6clj_GM",
       "bullets_lt": [
@@ -266,40 +314,13 @@
       "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
       "source": "MarkTechPost",
       "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
-      "image_url": "generated-images/2026-12-28-10-from-decision-models-to-world-models-top-20-ai-technolog.svg",
+      "image_url": "generated-images/2026-12-29-12-from-decision-models-to-world-models-top-20-ai-technolog.svg",
       "kind": "article",
       "video_id": "",
       "bullets_lt": [
         "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments.",
         "Each section covers how it works, the best models and tools, and where it breaks.",
-        "The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost .",
-        "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-        "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-      ],
-      "practical": {
-        "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-        "online_limitai": "20 AI technologies that defined 2026, explained with diagrams, best models, tools, verified benchmarks and honest limits today.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
-        "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
-      }
-    },
-    {
-      "title": "This is what AI should be doing",
-      "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
-      "published_iso": "2026-12-26T09:19:22Z",
-      "published_lt": "2026-12-26 09:19 UTC",
-      "summary": "Santrauka nepateikta saltinyje.",
-      "source": "Two Minute Papers",
-      "source_image_url": "https://i2.ytimg.com/vi/i7cGwjQCk64/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-28-11-this-is-what-ai-should-be-doing.svg",
-      "kind": "video",
-      "video_id": "i7cGwjQCk64",
-      "bullets_lt": [
-        "Santrauka nepateikta saltinyje."
+        "The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost ."
       ],
       "practical": {
         "kaina": "Neaptikta siame saltinyje.",
@@ -308,35 +329,8 @@
         "online_limitai": "Neaptikta siame saltinyje.",
         "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
         "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/shorts/i7cGwjQCk64",
-        "try_url": "https://www.youtube.com/shorts/i7cGwjQCk64"
-      }
-    },
-    {
-      "title": "Get the most out of GPT-6.3 Astra",
-      "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
-      "published_iso": "2026-12-24T17:00:02Z",
-      "published_lt": "2026-12-24 17:00 UTC",
-      "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API.",
-      "source": "OpenAI",
-      "source_image_url": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
-      "image_url": "generated-images/2026-12-28-12-get-the-most-out-of-gpt-6-3-astra.svg",
-      "kind": "video",
-      "video_id": "0R96QvzoPfI",
-      "bullets_lt": [
-        "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive.",
-        "It’s available in ChatGPT, Codex, and the API.",
-        "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-      ],
-      "practical": {
-        "kaina": "Neaptikta siame saltinyje.",
-        "kainos_detales": "Neaptikta siame saltinyje.",
-        "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-        "online_limitai": "Neaptikta siame saltinyje.",
-        "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-        "prieinamumas": "Neaptikta siame saltinyje.",
-        "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=0R96QvzoPfI",
-        "try_url": "https://www.youtube.com/watch?v=0R96QvzoPfI"
+        "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+        "try_url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"
       }
     }
   ]
