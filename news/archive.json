@@ -1,7 +1,352 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "updated_at_utc": "2026-12-30T14:49:56Z",
+  "updated_at_utc": "2026-12-31T15:00:00Z",
   "digests": [
+    {
+      "digest_date": "2026-12-31",
+      "generated_at_utc": "2026-12-31T15:00:00Z",
+      "item_count": 12,
+      "items": [
+        {
+          "title": "AI 2027 m.: ko tikėtis ir kaip mes čia atsidūrėme nuo 2020 m",
+          "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+          "published_iso": "2026-12-31T10:33:17Z",
+          "published_lt": "2026-12-31 10:33 UTC",
+          "summary": "Tikimasi, kad 2027 m. dirbtinio intelekto agentai dirbs ilgiau, kainuos mažiau už tokią pačią kokybę ir turės daugiau tikrinti. Šiame vadove parodyta, kaip dirbtinis intelektas vystėsi nuo 2020 m. iki 2026 m. Jame aprašoma, ką padarė OpenAI, Google, Anthropic, Kimi, DeepSeek ir kiti ir kuriomis 2027 m. prognozėmis pasitikėti.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline-150x150.png",
+          "image_url": "generated-images/2026-12-31-01-ai-2027-m-ko-tiketis-ir-kaip-mes-cia-atsidureme-nuo-2020.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Tikimasi, kad 2027 m.",
+            "dirbtinio intelekto agentai dirbs ilgiau, kainuos mažiau už tokią pačią kokybę ir turės daugiau tikrinti.",
+            "Šiame vadove parodyta, kaip dirbtinis intelektas vystėsi nuo 2020 m.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Klaidos, saugumas ir energijos tiekimas nustatys ribas.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+            "try_url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/"
+          }
+        },
+        {
+          "title": "Kas antropinis įslydo į jūsų kompiuterį",
+          "link": "https://www.youtube.com/watch?v=wcggb08BiX4",
+          "published_iso": "2026-12-31T10:15:08Z",
+          "published_lt": "2026-12-31 10:15 UTC",
+          "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers Šaltiniai: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/Li",
+          "source": "Two Minute Papers",
+          "source_image_url": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-31-02-kas-antropinis-islydo-i-jusu-kompiuteri.svg",
+          "kind": "video",
+          "video_id": "wcggb08BiX4",
+          "bullets_lt": [
+            "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers Šaltiniai: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/Li.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=wcggb08BiX4",
+            "try_url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+          }
+        },
+        {
+          "title": "„Alibaba Qwen“ išleido „Qwen-Audio-4 Live“, ASR ir TTS balso modelius",
+          "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "published_iso": "2026-12-31T08:32:43Z",
+          "published_lt": "2026-12-31 08:32 UTC",
+          "summary": "„Alibaba Qwen“ išleido „Qwen-Audio-4“, 3 priglobtų kalbos modelių seriją. Tiesiogiai veikia dvipusis pokalbis už 0,039 USD už aktyvią minutę, ASR apima 153 kalbas, o TTS – 138 kalbas su atskiru balso ir stiliaus valdymu.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/dldqwevclcc.jpg",
+          "image_url": "generated-images/2026-12-31-03-alibaba-qwen-isleido-qwen-audio-4-live-asr-ir-tts-balso-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Alibaba Qwen“ išleido „Qwen-Audio-4“, 3 priglobtų kalbos modelių seriją.",
+            "Tiesiogiai veikia dvipusis pokalbis už 0,039 USD už aktyvią minutę, ASR apima 153 kalbas, o TTS – 138 kalbas su atskiru balso ir stiliaus valdymu.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.03, $0.00",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Pirmojo plano modelis atsako į paprastus prašymus.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Peržiūrėkite „iOS“ programas „Codex Cloud“.",
+          "link": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+          "published_iso": "2026-12-30T22:48:47Z",
+          "published_lt": "2026-12-30 22:48 UTC",
+          "summary": "Dabar galite prototipuoti ir peržiūrėti iPhone programas iš savo iPhone. Staliniame kompiuteryje arba mobiliajame telefone apibūdinkite savo iOS programos idėją „Codex Cloud“, sąveikaukite su tiesiogine peržiūra kartu su pokalbiu ir kartokite eidami. Peržiūros palaiko „iPhone“ ir „iPad“ programų kūrimą.",
+          "source": "OpenAI",
+          "source_image_url": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+          "image_url": "generated-images/2026-12-31-04-perziurekite-ios-programas-codex-cloud.svg",
+          "kind": "video",
+          "video_id": "jL8TOX4IxLQ",
+          "bullets_lt": [
+            "Dabar galite prototipuoti ir peržiūrėti iPhone programas iš savo iPhone.",
+            "Staliniame kompiuteryje arba mobiliajame telefone apibūdinkite savo iOS programos idėją „Codex Cloud“, sąveikaukite su tiesiogine peržiūra kartu su pokalbiu ir kartokite eidami.",
+            "Peržiūros palaiko „iPhone“ ir „iPad“ programų kūrimą.",
+            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+            "try_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+          }
+        },
+        {
+          "title": "Palyginti 15 geriausių agentų diržų: tas pats modelis, kitoks sąskaita",
+          "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+          "published_iso": "2026-12-30T22:40:23Z",
+          "published_lt": "2026-12-30 22:40 UTC",
+          "summary": "Įvertinome 15 agentų rinkinių pagal kainą už vieną išspręstą užduotį, leidimus, modelio pasirinkimą, licenciją ir užklausos dydį. Naudojant tą patį modelį, vienas diržas gali kainuoti 4 kartus daugiau nei kitas. Įrašas 15 geriausių agentų diržų, palyginti: tas pats modelis, kitoks sąskaita, pirmą kartą pasirodė MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
+          "image_url": "generated-images/2026-12-31-05-palyginti-15-geriausiu-agentu-dirzu-tas-pats-modelis-kit.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Įvertinome 15 agentų rinkinių pagal kainą už vieną išspręstą užduotį, leidimus, modelio pasirinkimą, licenciją ir užklausos dydį.",
+            "Naudojant tą patį modelį, vienas diržas gali kainuoti 4 kartus daugiau nei kitas.",
+            "Įrašas 15 geriausių agentų diržų, palyginti: tas pats modelis, kitoks sąskaita, pirmą kartą pasirodė MarkTechPost.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.94, $937, $1,55, $1,63",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas",
+          "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+          "published_iso": "2026-12-30T18:15:29Z",
+          "published_lt": "2026-12-30 18:15 UTC",
+          "summary": "SpannerCG yra atvirojo kodo diagrama iš Google Cloud, kurią AI kodavimo agentai užklausa per MCP, o ne ieško failų. „Google“ teigia iki 50 % mažiau žetonų, tačiau išoriniai testai yra įvairūs. Įrašas „Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas, pirmą kartą pasirodė „MarkTechPost“.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-31-06-google-cloud-open-sources-spannercg-kodavimo-agentu-kodu.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "SpannerCG yra atvirojo kodo diagrama iš Google Cloud, kurią AI kodavimo agentai užklausa per MCP, o ne ieško failų.",
+            "„Google“ teigia iki 50 % mažiau žetonų, tačiau išoriniai testai yra įvairūs.",
+            "Įrašas „Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas, pirmą kartą pasirodė „MarkTechPost“.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "„Google Cloud“ atvirojo kodo SpannerCG – AI kodavimo agentų kodų grafikas, reikalaujantis iki 50 % mažiau prieigos raktų.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kas yra agento diržas? Kaip tai veikia, kiek kainuoja ir kur nepavyksta",
+          "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+          "published_iso": "2026-12-30T10:56:04Z",
+          "published_lt": "2026-12-30 10:56 UTC",
+          "summary": "Agento diržas yra AI modelio programinė įranga, leidžianti jam veikti. Jis paleidžia kilpą, suteikia modeliui įrankius, patikrina kiekvieną veiksmą ir nusprendžia, kada sustoti. Šiame vadove paaiškinama, kaip veikia, kiek tai kainuoja ir kur nepavyksta.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning-150x150.png",
+          "image_url": "generated-images/2026-12-31-07-kas-yra-agento-dirzas-kaip-tai-veikia-kiek-kainuoja-ir-k.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Agento diržas yra AI modelio programinė įranga, leidžianti jam veikti.",
+            "Jis paleidžia kilpą, suteikia modeliui įrankius, patikrina kiekvieną veiksmą ir nusprendžia, kada sustoti.",
+            "Šiame vadove paaiškinama, kaip veikia, kiek tai kainuoja ir kur nepavyksta.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Pažiūrėkite, kaip veikia, kiek kainuoja žetonai ir kur nepavyksta.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Alibaba Qwen“ išleido „Qwen-Image-3.5“, skirtą 100 ir daugiau apvalių vaizdų redagavimui",
+          "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "published_iso": "2026-12-30T10:43:15Z",
+          "published_lt": "2026-12-30 10:43 UTC",
+          "summary": "„Alibaba“ „Qwen“ komanda išleido „Qwen-Image-3.5“, priglobtą vaizdų generavimo ir redagavimo modelį. Jis surinko 1 481 balą „Arena“ vieno vaizdo redagavimo lentoje, priima 10 etaloninių vaizdų ir ima 0,012 USD už 1K išvestį. Nėra jokių svorių.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/qyxyzvhlvhy.jpg",
+          "image_url": "generated-images/2026-12-31-08-alibaba-qwen-isleido-qwen-image-3-5-skirta-100-ir-daugia.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Alibaba“ „Qwen“ komanda išleido „Qwen-Image-3.5“, priglobtą vaizdų generavimo ir redagavimo modelį.",
+            "Jis surinko 1 481 balą „Arena“ vieno vaizdo redagavimo lentoje, priima 10 etaloninių vaizdų ir ima 0,012 USD už 1K išvestį.",
+            "Nėra jokių svorių.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.01",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Telegram“ išleido „TinyASR“, 34 MB kalbos atpažinimo modelį",
+          "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+          "published_iso": "2026-12-29T22:26:25Z",
+          "published_lt": "2026-12-29 22:26 UTC",
+          "summary": "„Telegram“ perkėlė „TinyASR“, savo įrenginyje esančią kalbos atpažinimo biblioteką, iš GPL-3.0 į „Apache 2.0“. Ji apima 75 kalbas 30–38 MiB pakuotėse, tačiau „Apple Speech“ vis tiek pirmauja anglų kalba. Įrašas Telegrama išleidžia TinyASR, 34 MB kalbos atpažinimo modelį, pirmą kartą pasirodė MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-31-09-telegram-isleido-tinyasr-34-mb-kalbos-atpazinimo-modeli.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Telegram“ perkėlė „TinyASR“, savo įrenginyje esančią kalbos atpažinimo biblioteką, iš GPL-3.0 į „Apache 2.0“.",
+            "Ji apima 75 kalbas 30–38 MiB pakuotėse, tačiau „Apple Speech“ vis tiek pirmauja anglų kalba.",
+            "Įrašas Telegrama išleidžia TinyASR, 34 MB kalbos atpažinimo modelį, pirmą kartą pasirodė MarkTechPost.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "60 didžiausių mūsų pranešimų 2026 m",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "published_iso": "2026-12-29T15:00:00Z",
+          "published_lt": "2026-12-29 15:00 UTC",
+          "summary": "2026 m. pristatoma 60 geriausių „Google AI“, įskaitant „Gemini 4“, „Gemini Omni“, „Pixel 11“ ir daugiau.",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-31-10-60-didziausiu-musu-pranesimu-2026-m.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "2026 m.",
+            "pristatoma 60 geriausių „Google AI“, įskaitant „Gemini 4“, „Gemini Omni“, „Pixel 11“ ir daugiau."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+          }
+        },
+        {
+          "title": "Paskutinės AI naujienos, kurias paskelbėme 2026 m. gruodžio mėn",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "published_iso": "2026-12-29T15:00:00Z",
+          "published_lt": "2026-12-29 15:00 UTC",
+          "summary": "Štai naujausi „Google“ AI atnaujinimai nuo 2026 m. gruodžio mėn",
+          "source": "AI",
+          "source_image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+          "image_url": "generated-images/2026-12-31-11-paskutines-ai-naujienos-kurias-paskelbeme-2026-m-gruodzi.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Štai naujausi „Google“ AI atnaujinimai nuo 2026 m.",
+            "gruodžio mėn."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Neaptikta siame saltinyje.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839",
+            "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20261214-1839"
+          }
+        },
+        {
+          "title": "„Google DeepMind“ prideda „Gemini Carbon“ ir „Neon“ kriptovaliutos apsaugos priemones",
+          "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+          "published_iso": "2026-12-29T03:48:13Z",
+          "published_lt": "2026-12-29 03:48 UTC",
+          "summary": "„Google DeepMind“ diegia „Gemini“ kriptoanalizės apsaugos priemones „Carbon“ ir „Neon“, kad sustabdytų pagalbą sulaužant plačiai naudojamą kriptografiją. Leidžiama pokvantinė migracija, saugumo apžvalgos ir vadovėlių studijos, tačiau atsisakymo rodiklis neskelbiamas.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2026-12-31-12-google-deepmind-prideda-gemini-carbon-ir-neon-kriptovali.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Google DeepMind“ diegia „Gemini“ kriptoanalizės apsaugos priemones „Carbon“ ir „Neon“, kad sustabdytų pagalbą sulaužant plačiai naudojamą kriptografiją.",
+            "Leidžiama pokvantinė migracija, saugumo apžvalgos ir vadovėlių studijos, tačiau atsisakymo rodiklis neskelbiamas.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Kūrėjams praktinis klausimas yra tas, kurios kriptografijos užklausos vis dar veikia.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        }
+      ]
+    },
     {
       "digest_date": "2026-12-30",
       "generated_at_utc": "2026-12-30T14:49:56Z",
@@ -39985,328 +40330,6 @@
             "prieinamumas": "Neaptikta siame saltinyje.",
             "kur_isbandyti": "Galima tikrinti cia: https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260820-1820",
             "try_url": "https://blog.google/static/blogv2/images/apple-touch-icon.png?version=pr20260820-1820"
-          }
-        }
-      ]
-    },
-    {
-      "digest_date": "2026-08-30",
-      "generated_at_utc": "2026-08-30T12:29:13Z",
-      "item_count": 12,
-      "items": [
-        {
-          "title": "Anthropic Opens a Research Preview of the Model Hardware Standard (MHS): A Shared Specification for AI Agents to Safely Operate Physical Devices",
-          "link": "https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/",
-          "published_iso": "2026-08-30T06:12:21Z",
-          "published_lt": "2026-08-30 06:12 UTC",
-          "summary": "Anthropic has opened a research preview of the Model Hardware Standard (MHS), a shared driver specification that lets AI agents discover and safely operate physical devices.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-01-anthropic-opens-a-research-preview-of-the-model-hardware.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Anthropic has opened a research preview of the Model Hardware Standard (MHS), a shared driver specification that lets AI agents discover and safely operate physical devices.",
-            "Prieinamumas: Prieinama kaip beta/preview."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Anthropic has opened a research preview of the Model Hardware Standard (MHS), a shared driver specification that lets AI agents discover and safely operate physical devices.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Prieinama kaip beta/preview.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/"
-          }
-        },
-        {
-          "title": "Ox Alpha reveal, realtime Minimax, Qwen Next, Hy4, robot olympics: AI NEWS",
-          "link": "https://www.youtube.com/watch?v=4wjHNgMLeyY",
-          "published_iso": "2026-08-30T03:30:59Z",
-          "published_lt": "2026-08-30 03:30 UTC",
-          "summary": "HUGE AI NEWS: GLM 5.3 Flash, Qwen 3.8 Flash Next, Minimax FastH3, Hy4 #ai #ainews #aitools #aivideo #agi Thanks to our sponsor Luma.",
-          "source": "AI Search",
-          "source_image_url": "https://i1.ytimg.com/vi/4wjHNgMLeyY/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-30-02-ox-alpha-reveal-realtime-minimax-qwen-next-hy4-robot-oly.svg",
-          "kind": "video",
-          "video_id": "4wjHNgMLeyY",
-          "bullets_lt": [
-            "HUGE AI NEWS: GLM 5.3 Flash, Qwen 3.8 Flash Next, Minimax FastH3, Hy4 #ai #ainews #aitools #aivideo #agi Thanks to our sponsor Luma."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=4wjHNgMLeyY",
-            "try_url": "https://www.youtube.com/watch?v=4wjHNgMLeyY"
-          }
-        },
-        {
-          "title": "Meet ‘Code-as-World’: An Agentic Loop That Rewrites Real Videos Into Executable MuJoCo Physics Programs",
-          "link": "https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/",
-          "published_iso": "2026-08-30T01:35:02Z",
-          "published_lt": "2026-08-30 01:35 UTC",
-          "summary": "Code-as-World recovers editable MuJoCo scene code from real video, then uses those verified worlds to train physical reasoning. The post Meet ‘Code-as-World’: An Agentic Loop That Rewrites Real Videos Into Executable MuJoCo Physics Programs appeared first on MarkTechPost .",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-03-meet-code-as-world-an-agentic-loop-that-rewrites-real-vi.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Code-as-World recovers editable MuJoCo scene code from real video, then uses those verified worlds to train physical reasoning.",
-            "The post Meet ‘Code-as-World’: An Agentic Loop That Rewrites Real Videos Into Executable MuJoCo Physics Programs appeared first on MarkTechPost ."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/"
-          }
-        },
-        {
-          "title": "Building Custom Batched Ensemble Weather Forecasting with NVIDIA Earth2Studio",
-          "link": "https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/",
-          "published_iso": "2026-08-29T18:57:26Z",
-          "published_lt": "2026-08-29 18:57 UTC",
-          "summary": "In this tutorial, we build an ensemble weather forecasting workflow with NVIDIA Earth2Studio. We install the required Earth2Studio components while preserving Colab’s existing CUDA-enabled PyTorch environment, load the FCN prognostic model, and retrieve atmospheric initial conditions from GFS.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-04-building-custom-batched-ensemble-weather-forecasting-wit.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "In this tutorial, we build an ensemble weather forecasting workflow with NVIDIA Earth2Studio.",
-            "We install the required Earth2Studio components while preserving Colab’s existing CUDA-enabled PyTorch environment, load the FCN prognostic model, and retrieve atmospheric initial conditions from GFS."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Aptikta: CUDA",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/"
-          }
-        },
-        {
-          "title": "Google AI Releases Gemini Omni 1.1 Flash: 40-Second Scene Extension, First/Last Frame Control, and 4K Upscaling",
-          "link": "https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/",
-          "published_iso": "2026-08-29T14:30:44Z",
-          "published_lt": "2026-08-29 14:30 UTC",
-          "summary": "We look at Gemini Omni 1.1 Flash, Google's production update to its native multimodal video generation and editing model.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-05-google-ai-releases-gemini-omni-1-1-flash-40-second-scene.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "We look at Gemini Omni 1.1 Flash, Google's production update to its native multimodal video generation and editing model."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/"
-          }
-        },
-        {
-          "title": "Hugging Face Unveils Microduck: A $399 Open-Source 25 cm Biped You Train with Reinforcement Learning",
-          "link": "https://www.marktechpost.com/2026/08/28/pollen-robotics-hugging-face-microduck-399-open-source-rl-biped-robot/",
-          "published_iso": "2026-08-29T05:25:16Z",
-          "published_lt": "2026-08-29 05:25 UTC",
-          "summary": "Pollen Robotics, the Bordeaux robotics team at Hugging Face, opened pre-orders for Microduck — a 25 cm bipedal robot where every movement is a neural policy trained in MuJoCo and exported to ONNX.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-06-hugging-face-unveils-microduck-a-399-open-source-25-cm-b.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Pollen Robotics, the Bordeaux robotics team at Hugging Face, opened pre-orders for Microduck — a 25 cm bipedal robot where every movement is a neural policy trained in MuJoCo and exported to ONNX."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/28/pollen-robotics-hugging-face-microduck-399-open-source-rl-biped-robot/",
-            "try_url": "https://www.marktechpost.com/2026/08/28/pollen-robotics-hugging-face-microduck-399-open-source-rl-biped-robot/"
-          }
-        },
-        {
-          "title": "Magic Manga Girl (:30)",
-          "link": "https://www.youtube.com/watch?v=S6TIVzqTmu8",
-          "published_iso": "2026-08-29T05:22:53Z",
-          "published_lt": "2026-08-29 05:22 UTC",
-          "summary": "Turn any idea into a finished design with layouts and text using ChatGPT Images.",
-          "source": "OpenAI",
-          "source_image_url": "https://i4.ytimg.com/vi/S6TIVzqTmu8/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-30-07-magic-manga-girl-30.svg",
-          "kind": "video",
-          "video_id": "S6TIVzqTmu8",
-          "bullets_lt": [
-            "Turn any idea into a finished design with layouts and text using ChatGPT Images."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=S6TIVzqTmu8",
-            "try_url": "https://www.youtube.com/watch?v=S6TIVzqTmu8"
-          }
-        },
-        {
-          "title": "GLM-5.3-Flash vs Qwen3.8-Flash-Next: Two Chinese AI Labs Independently Converge on the Same Model Architecture",
-          "link": "https://www.marktechpost.com/2026/08/28/glm-5-3-flash-vs-qwen3-8-flash-next-two-chinese-ai-labs-independently-converge-on-the-same-model-architecture/",
-          "published_iso": "2026-08-28T19:12:21Z",
-          "published_lt": "2026-08-28 19:12 UTC",
-          "summary": "Z.ai and Qwen independently shipped near-identical architectures: 3:1 linear hybrids, compressed indexers, gated residuals, and Muon training. The post GLM-5.3-Flash vs Qwen3.8-Flash-Next: Two Chinese AI Labs Independently Converge on the Same Model Architecture appeared first on MarkTechPost .",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-08-glm-5-3-flash-vs-qwen3-8-flash-next-two-chinese-ai-labs-.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Z.ai and Qwen independently shipped near-identical architectures: 3:1 linear hybrids, compressed indexers, gated residuals, and Muon training.",
-            "The post GLM-5.3-Flash vs Qwen3.8-Flash-Next: Two Chinese AI Labs Independently Converge on the Same Model Architecture appeared first on MarkTechPost ."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/28/glm-5-3-flash-vs-qwen3-8-flash-next-two-chinese-ai-labs-independently-converge-on-the-same-model-architecture/",
-            "try_url": "https://www.marktechpost.com/2026/08/28/glm-5-3-flash-vs-qwen3-8-flash-next-two-chinese-ai-labs-independently-converge-on-the-same-model-architecture/"
-          }
-        },
-        {
-          "title": "Vercel AI Open-Sources vgpu: A TypeScript WebGPU Library for AI Agent Shaders",
-          "link": "https://www.marktechpost.com/2026/08/28/vercel-vgpu-webgpu-library-open-source/",
-          "published_iso": "2026-08-28T17:28:47Z",
-          "published_lt": "2026-08-28 17:28 UTC",
-          "summary": "Vercel has open-sourced vgpu, the WebGPU library it built to ship the shaders on vercel.com. It treats .wgsl files as importable TypeScript modules, runs the same shader in the browser, in headless Node.js via Dawn, and in a deterministic CI mock, and ships a fullscreen effect in 25 KB gzipped.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-09-vercel-ai-open-sources-vgpu-a-typescript-webgpu-library-.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Vercel has open-sourced vgpu, the WebGPU library it built to ship the shaders on vercel.com.",
-            "It treats .wgsl files as importable TypeScript modules, runs the same shader in the browser, in headless Node.js via Dawn, and in a deterministic CI mock, and ships a fullscreen effect in 25 KB gzipped.",
-            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
-            "Veikimo budas: Veikia tiek online, tiek lokaliai."
-          ],
-          "practical": {
-            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/28/vercel-vgpu-webgpu-library-open-source/",
-            "try_url": "https://www.marktechpost.com/2026/08/28/vercel-vgpu-webgpu-library-open-source/"
-          }
-        },
-        {
-          "title": "The Billion Dollar AI Gap Is Collapsing",
-          "link": "https://www.youtube.com/watch?v=LBiNcdGNgrg",
-          "published_iso": "2026-08-28T09:44:44Z",
-          "published_lt": "2026-08-28 09:44 UTC",
-          "summary": "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/papers 📝 The paper and Qwen3.8-Flash-Next are available here: https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf https://qwen.ai/blog?id=qwen3.8-flash-next Sources: https://x.com/analogalok/status/2092697021790708148 ht",
-          "source": "Two Minute Papers",
-          "source_image_url": "https://i1.ytimg.com/vi/LBiNcdGNgrg/hqdefault.jpg",
-          "image_url": "generated-images/2026-08-30-10-the-billion-dollar-ai-gap-is-collapsing.svg",
-          "kind": "video",
-          "video_id": "LBiNcdGNgrg",
-          "bullets_lt": [
-            "❤️ Check out Weights & Biases and sign up for a free demo here: https://wandb.me/papers 📝 The paper and Qwen3.8-Flash-Next are available here: https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf https://qwen.ai/blog?id=qwen3.8-flash-next Sources: https://x.com/analogalok/status/2092697021790708148 ht.",
-            "Kaina: Paminetas nemokamas arba atviro kodo variantas."
-          ],
-          "practical": {
-            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=LBiNcdGNgrg",
-            "try_url": "https://www.youtube.com/watch?v=LBiNcdGNgrg"
-          }
-        },
-        {
-          "title": "Google AI Releases Gemini 3.5 Transcribe: A Speech-to-Text Model Reporting 2.6% Average WER Across 85+ Languages",
-          "link": "https://www.marktechpost.com/2026/08/27/google-ai-releases-gemini-3-5-transcribe-a-speech-to-text-model-reporting-2-6-average-wer-across-85-languages/",
-          "published_iso": "2026-08-28T05:00:38Z",
-          "published_lt": "2026-08-28 05:00 UTC",
-          "summary": "Google has released Gemini 3.5 Transcribe, a speech-to-text model that ships as two separate endpoints rather than one. The streaming endpoint delivers sub-second transcription but drops speaker diarization and word timestamps. The batch endpoint keeps both, at half the cost.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-11-google-ai-releases-gemini-3-5-transcribe-a-speech-to-tex.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Google has released Gemini 3.5 Transcribe, a speech-to-text model that ships as two separate endpoints rather than one.",
-            "The streaming endpoint delivers sub-second transcription but drops speaker diarization and word timestamps.",
-            "The batch endpoint keeps both, at half the cost.",
-            "Prieinamumas: Panasu, kad jau galima bandyti."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Panasu, kad jau galima bandyti.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/27/google-ai-releases-gemini-3-5-transcribe-a-speech-to-text-model-reporting-2-6-average-wer-across-85-languages/",
-            "try_url": "https://www.marktechpost.com/2026/08/27/google-ai-releases-gemini-3-5-transcribe-a-speech-to-text-model-reporting-2-6-average-wer-across-85-languages/"
-          }
-        },
-        {
-          "title": "Cohere Releases Parse 5 (parse-v5.0): A 2.3B Vision Language Model That Turns Enterprise Documents Into Markdown",
-          "link": "https://www.marktechpost.com/2026/08/27/cohere-releases-parse-5-parse-v5-0-a-2-3b-vision-language-model-that-turns-enterprise-documents-into-markdown/",
-          "published_iso": "2026-08-27T20:05:49Z",
-          "published_lt": "2026-08-27 20:05 UTC",
-          "summary": "Cohere has released Parse (parse-v5.0), a 2.3B-parameter vision language model that converts PDFs, slides and images into Markdown with HTML tables, bounding boxes and image descriptions. It runs at $1.50 per 1,000 pages through the API, or on dedicated Model Vault instances from $2,500 a month.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-08-30-12-cohere-releases-parse-5-parse-v5-0-a-2-3b-vision-languag.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Cohere has released Parse (parse-v5.0), a 2.3B-parameter vision language model that converts PDFs, slides and images into Markdown with HTML tables, bounding boxes and image descriptions.",
-            "It runs at $1.50 per 1,000 pages through the API, or on dedicated Model Vault instances from $2,500 a month.",
-            "Kaina: Labiau panasu i mokama sprendima.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API).",
-            "Prieinamumas: Panasu, kad jau galima bandyti."
-          ],
-          "practical": {
-            "kaina": "Labiau panasu i mokama sprendima.",
-            "kainos_detales": "$1.50 per, $2,50",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Panasu, kad jau galima bandyti.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/27/cohere-releases-parse-5-parse-v5-0-a-2-3b-vision-language-model-that-turns-enterprise-documents-into-markdown/",
-            "try_url": "https://www.marktechpost.com/2026/08/27/cohere-releases-parse-5-parse-v5-0-a-2-3b-vision-language-model-that-turns-enterprise-documents-into-markdown/"
           }
         }
       ]
