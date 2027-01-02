@@ -1,7 +1,357 @@
 {
   "topic_lt": "Dirbtinis intelektas ir technologijos",
-  "updated_at_utc": "2027-01-01T15:30:16Z",
+  "updated_at_utc": "2027-01-02T14:11:56Z",
   "digests": [
+    {
+      "digest_date": "2027-01-02",
+      "generated_at_utc": "2027-01-02T14:11:56Z",
+      "item_count": 12,
+      "items": [
+        {
+          "title": "Sabi pristato Nimbus-1, nekontaktinį EEG lustą su 0,5 pF įvestimi",
+          "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+          "published_iso": "2027-01-01T13:30:39Z",
+          "published_lt": "2027-01-01 13:30 UTC",
+          "summary": "Sabi turi detalų Nimbus-1, bekontaktį EEG lustą, kuris nuskaito smegenų signalus per plaukus be gelio. Jo 0,5 pF įvesties talpa yra 40 kartų mažesnė nei TI ADS1299, tačiau įmonė nepaskelbė žmogaus įrašų.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2027-01-02-01-sabi-pristato-nimbus-1-nekontaktini-eeg-lusta-su-0-5-pf-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Sabi turi detalų Nimbus-1, bekontaktį EEG lustą, kuris nuskaito smegenų signalus per plaukus be gelio.",
+            "Jo 0,5 pF įvesties talpa yra 40 kartų mažesnė nei TI ADS1299, tačiau įmonė nepaskelbė žmogaus įrašų.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$50",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Sabi tinklaraštis riboja savo pretenzijas į komercinius lustai.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kas yra distiliavimo ataka? Kaip tai veikia ir apsauga",
+          "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+          "published_iso": "2027-01-01T12:28:34Z",
+          "published_lt": "2027-01-01 12:28 UTC",
+          "summary": "Distiliavimo ataka be leidimo kopijuoja AI modelio gebėjimus. Kažkas modeliui siunčia daugybę raginimų, išsaugo atsakymus ir apmoko juos konkuruojantį modelį. Šiame vadove paaiškinama, kaip tai veikia, kokios yra praneštos kampanijos ir kur nepavyksta gynybos.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2027/01/ckkch9e50km.jpg",
+          "image_url": "generated-images/2027-01-02-02-kas-yra-distiliavimo-ataka-kaip-tai-veikia-ir-apsauga.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Distiliavimo ataka be leidimo kopijuoja AI modelio gebėjimus.",
+            "Kažkas modeliui siunčia daugybę raginimų, išsaugo atsakymus ir apmoko juos konkuruojantį modelį.",
+            "Šiame vadove paaiškinama, kaip tai veikia, kokios yra praneštos kampanijos ir kur nepavyksta gynybos.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+            "try_url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+          }
+        },
+        {
+          "title": "CMU latentinis erdvės programavimas padidina MiniMax-H3 iki 64,9 % Physics-IQ",
+          "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+          "published_iso": "2026-12-31T17:58:14Z",
+          "published_lt": "2026-12-31 17:58 UTC",
+          "summary": "Carnegie Mellon mokslininkai pristato latentinį erdvės programavimą, be mokymo metodą, kai LLM redaguoja užšaldyto generatyvinio modelio latentinius duomenis. Autoriai praneša, kad „Physics-IQ Verified“ MiniMax-H3 padidėjo nuo 39,8% iki 64,9%.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/kzend4jqkik.jpg",
+          "image_url": "generated-images/2027-01-02-03-cmu-latentinis-erdves-programavimas-padidina-minimax-h3-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Carnegie Mellon mokslininkai pristato latentinį erdvės programavimą, be mokymo metodą, kai LLM redaguoja užšaldyto generatyvinio modelio latentinius duomenis.",
+            "Autoriai praneša, kad „Physics-IQ Verified“ MiniMax-H3 padidėjo nuo 39,8% iki 64,9%.",
+            "Kaina: Paminetas nemokamas arba atviro kodo variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Paminetas nemokamas arba atviro kodo variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "AI 2027 m.: ko tikėtis ir kaip mes čia atsidūrėme nuo 2020 m",
+          "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+          "published_iso": "2026-12-31T10:33:17Z",
+          "published_lt": "2026-12-31 10:33 UTC",
+          "summary": "Tikimasi, kad 2027 m. dirbtinio intelekto agentai dirbs ilgiau, kainuos mažiau už tokią pačią kokybę ir turės daugiau tikrinti. Šiame vadove parodyta, kaip dirbtinis intelektas vystėsi nuo 2020 m. iki 2026 m. Jame aprašoma, ką padarė OpenAI, Google, Anthropic, Kimi, DeepSeek ir kiti ir kuriomis 2027 m. prognozėmis pasitikėti.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline-150x150.png",
+          "image_url": "generated-images/2027-01-02-04-ai-2027-m-ko-tiketis-ir-kaip-mes-cia-atsidureme-nuo-2020.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Tikimasi, kad 2027 m.",
+            "dirbtinio intelekto agentai dirbs ilgiau, kainuos mažiau už tokią pačią kokybę ir turės daugiau tikrinti.",
+            "Šiame vadove parodyta, kaip dirbtinis intelektas vystėsi nuo 2020 m.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Klaidos, saugumas ir energijos tiekimas nustatys ribas.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+            "try_url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/"
+          }
+        },
+        {
+          "title": "Kas antropinė ką tik pateko į jūsų kompiuterį",
+          "link": "https://www.youtube.com/watch?v=wcggb08BiX4",
+          "published_iso": "2026-12-31T10:15:08Z",
+          "published_lt": "2026-12-31 10:15 UTC",
+          "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers Šaltiniai: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/Li",
+          "source": "Two Minute Papers",
+          "source_image_url": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+          "image_url": "generated-images/2027-01-02-05-kas-antropine-ka-tik-pateko-i-jusu-kompiuteri.svg",
+          "kind": "video",
+          "video_id": "wcggb08BiX4",
+          "bullets_lt": [
+            "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.com/papers Šaltiniai: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md https://github.com/LiteLoaderCC/Li.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=wcggb08BiX4",
+            "try_url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+          }
+        },
+        {
+          "title": "„Alibaba Qwen“ išleido „Qwen-Audio-4 Live“, ASR ir TTS balso modelius",
+          "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+          "published_iso": "2026-12-31T08:32:43Z",
+          "published_lt": "2026-12-31 08:32 UTC",
+          "summary": "„Alibaba Qwen“ išleido „Qwen-Audio-4“, 3 priglobtų kalbos modelių seriją. Tiesiogiai veikia dvipusis pokalbis už 0,039 USD už aktyvią minutę, ASR apima 153 kalbas, o TTS – 138 kalbas su atskiru balso ir stiliaus valdymu.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/dldqwevclcc.jpg",
+          "image_url": "generated-images/2027-01-02-06-alibaba-qwen-isleido-qwen-audio-4-live-asr-ir-tts-balso-.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Alibaba Qwen“ išleido „Qwen-Audio-4“, 3 priglobtų kalbos modelių seriją.",
+            "Tiesiogiai veikia dvipusis pokalbis už 0,039 USD už aktyvią minutę, ASR apima 153 kalbas, o TTS – 138 kalbas su atskiru balso ir stiliaus valdymu.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.03, $0.00",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Pirmojo plano modelis atsako į paprastus prašymus.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Peržiūrėkite „iOS“ programas „Codex Cloud“.",
+          "link": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+          "published_iso": "2026-12-30T22:48:47Z",
+          "published_lt": "2026-12-30 22:48 UTC",
+          "summary": "Dabar galite prototipuoti ir peržiūrėti iPhone programas iš savo iPhone. Staliniame kompiuteryje arba mobiliajame telefone apibūdinkite savo iOS programos idėją „Codex Cloud“, sąveikaukite su tiesiogine peržiūra kartu su pokalbiu ir kartokite eidami. Peržiūros palaiko „iPhone“ ir „iPad“ programų kūrimą.",
+          "source": "OpenAI",
+          "source_image_url": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+          "image_url": "generated-images/2027-01-02-07-perziurekite-ios-programas-codex-cloud.svg",
+          "kind": "video",
+          "video_id": "jL8TOX4IxLQ",
+          "bullets_lt": [
+            "Dabar galite prototipuoti ir peržiūrėti iPhone programas iš savo iPhone.",
+            "Staliniame kompiuteryje arba mobiliajame telefone apibūdinkite savo iOS programos idėją „Codex Cloud“, sąveikaukite su tiesiogine peržiūra kartu su pokalbiu ir kartokite eidami.",
+            "Peržiūros palaiko „iPhone“ ir „iPad“ programų kūrimą.",
+            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
+          ],
+          "practical": {
+            "kaina": "Neaptikta siame saltinyje.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+            "try_url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+          }
+        },
+        {
+          "title": "Palyginti 15 geriausių agentų diržų: tas pats modelis, kitoks sąskaita",
+          "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+          "published_iso": "2026-12-30T22:40:23Z",
+          "published_lt": "2026-12-30 22:40 UTC",
+          "summary": "Įvertinome 15 agentų rinkinių pagal kainą už vieną išspręstą užduotį, leidimus, modelio pasirinkimą, licenciją ir užklausos dydį. Naudojant tą patį modelį, vienas diržas gali kainuoti 4 kartus daugiau nei kitas. Įrašas 15 geriausių agentų diržų, palyginti: tas pats modelis, kitoks sąskaita, pirmą kartą pasirodė MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
+          "image_url": "generated-images/2027-01-02-08-palyginti-15-geriausiu-agentu-dirzu-tas-pats-modelis-kit.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Įvertinome 15 agentų rinkinių pagal kainą už vieną išspręstą užduotį, leidimus, modelio pasirinkimą, licenciją ir užklausos dydį.",
+            "Naudojant tą patį modelį, vienas diržas gali kainuoti 4 kartus daugiau nei kitas.",
+            "Įrašas 15 geriausių agentų diržų, palyginti: tas pats modelis, kitoks sąskaita, pirmą kartą pasirodė MarkTechPost.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.94, $937, $1,55, $1,63",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas",
+          "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+          "published_iso": "2026-12-30T18:15:29Z",
+          "published_lt": "2026-12-30 18:15 UTC",
+          "summary": "SpannerCG yra atvirojo kodo diagrama iš Google Cloud, kurią AI kodavimo agentai užklausa per MCP, o ne ieško failų. „Google“ teigia iki 50 % mažiau žetonų, tačiau išoriniai testai yra įvairūs. Įrašas „Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas, pirmą kartą pasirodė „MarkTechPost“.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2027-01-02-09-google-cloud-open-sources-spannercg-kodavimo-agentu-kodu.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "SpannerCG yra atvirojo kodo diagrama iš Google Cloud, kurią AI kodavimo agentai užklausa per MCP, o ne ieško failų.",
+            "„Google“ teigia iki 50 % mažiau žetonų, tačiau išoriniai testai yra įvairūs.",
+            "Įrašas „Google Cloud Open-Sources SpannerCG“, kodavimo agentų kodų grafikas, pirmą kartą pasirodė „MarkTechPost“.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "„Google Cloud“ atvirojo kodo SpannerCG – AI kodavimo agentų kodų grafikas, reikalaujantis iki 50 % mažiau prieigos raktų.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "Kas yra agento diržas? Kaip tai veikia, kiek kainuoja ir kur nepavyksta",
+          "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+          "published_iso": "2026-12-30T10:56:04Z",
+          "published_lt": "2026-12-30 10:56 UTC",
+          "summary": "Agento diržas yra AI modelio programinė įranga, leidžianti jam veikti. Jis paleidžia kilpą, suteikia modeliui įrankius, patikrina kiekvieną veiksmą ir nusprendžia, kada sustoti. Šiame vadove paaiškinama, kaip veikia, kiek tai kainuoja ir kur nepavyksta.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning-150x150.png",
+          "image_url": "generated-images/2027-01-02-10-kas-yra-agento-dirzas-kaip-tai-veikia-kiek-kainuoja-ir-k.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "Agento diržas yra AI modelio programinė įranga, leidžianti jam veikti.",
+            "Jis paleidžia kilpą, suteikia modeliui įrankius, patikrina kiekvieną veiksmą ir nusprendžia, kada sustoti.",
+            "Šiame vadove paaiškinama, kaip veikia, kiek tai kainuoja ir kur nepavyksta.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
+            "online_limitai": "Pažiūrėkite, kaip veikia, kiek kainuoja žetonai ir kur nepavyksta.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Alibaba Qwen“ išleido „Qwen-Image-3.5“, skirtą 100 ir daugiau apvalių vaizdų redagavimui",
+          "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "published_iso": "2026-12-30T10:43:15Z",
+          "published_lt": "2026-12-30 10:43 UTC",
+          "summary": "„Alibaba“ „Qwen“ komanda išleido „Qwen-Image-3.5“ – priglobtą vaizdų generavimo ir redagavimo modelį. Jis surinko 1 481 balą „Arena“ vieno vaizdo redagavimo lentoje, priima 10 etaloninių vaizdų ir ima 0,012 USD už 1K išvestį. Nėra jokių svorių.",
+          "source": "MarkTechPost",
+          "source_image_url": "https://www.marktechpost.com/wp-content/uploads/2026/12/qyxyzvhlvhy.jpg",
+          "image_url": "generated-images/2027-01-02-11-alibaba-qwen-isleido-qwen-image-3-5-skirta-100-ir-daugia.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Alibaba“ „Qwen“ komanda išleido „Qwen-Image-3.5“ – priglobtą vaizdų generavimo ir redagavimo modelį.",
+            "Jis surinko 1 481 balą „Arena“ vieno vaizdo redagavimo lentoje, priima 10 etaloninių vaizdų ir ima 0,012 USD už 1K išvestį.",
+            "Nėra jokių svorių.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai.",
+            "Prieinamumas: Panasu, kad jau galima bandyti."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "$0.01",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Panasu, kad jau galima bandyti.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        },
+        {
+          "title": "„Telegram“ išleidžia „TinyASR“, 34 MB kalbos atpažinimo modelį",
+          "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+          "published_iso": "2026-12-29T22:26:25Z",
+          "published_lt": "2026-12-29 22:26 UTC",
+          "summary": "„Telegram“ perkėlė „TinyASR“, savo įrenginyje esančią kalbos atpažinimo biblioteką, iš GPL-3.0 į „Apache 2.0“. Ji apima 75 kalbas 30–38 MiB paketuose, tačiau „Apple Speech“ vis tiek pirmauja anglų kalba. Įrašas Telegrama išleidžia TinyASR, 34 MB kalbos atpažinimo modelį, pirmą kartą pasirodė MarkTechPost.",
+          "source": "MarkTechPost",
+          "source_image_url": "",
+          "image_url": "generated-images/2027-01-02-12-telegram-isleidzia-tinyasr-34-mb-kalbos-atpazinimo-model.svg",
+          "kind": "article",
+          "video_id": "",
+          "bullets_lt": [
+            "„Telegram“ perkėlė „TinyASR“, savo įrenginyje esančią kalbos atpažinimo biblioteką, iš GPL-3.0 į „Apache 2.0“.",
+            "Ji apima 75 kalbas 30–38 MiB paketuose, tačiau „Apple Speech“ vis tiek pirmauja anglų kalba.",
+            "Įrašas Telegrama išleidžia TinyASR, 34 MB kalbos atpažinimo modelį, pirmą kartą pasirodė MarkTechPost.",
+            "Kaina: Yra nemokamas ir mokamas variantas.",
+            "Veikimo budas: Veikia tiek online, tiek lokaliai."
+          ],
+          "practical": {
+            "kaina": "Yra nemokamas ir mokamas variantas.",
+            "kainos_detales": "Neaptikta siame saltinyje.",
+            "veikimo_budas": "Veikia tiek online, tiek lokaliai.",
+            "online_limitai": "Neaptikta siame saltinyje.",
+            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
+            "prieinamumas": "Neaptikta siame saltinyje.",
+            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/category/technology/artificial-intelligence/applications/",
+            "try_url": "https://www.marktechpost.com/category/technology/artificial-intelligence/applications/"
+          }
+        }
+      ]
+    },
     {
       "digest_date": "2027-01-01",
       "generated_at_utc": "2027-01-01T15:30:16Z",
@@ -40040,328 +40390,6 @@
             "prieinamumas": "Neaptikta siame saltinyje.",
             "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=4wjHNgMLeyY",
             "try_url": "https://www.youtube.com/watch?v=4wjHNgMLeyY"
-          }
-        }
-      ]
-    },
-    {
-      "digest_date": "2026-09-01",
-      "generated_at_utc": "2026-09-01T12:16:08Z",
-      "item_count": 12,
-      "items": [
-        {
-          "title": "GLM 5.3: galingas AI tampa beveik nemokamas",
-          "link": "https://www.youtube.com/watch?v=w9RDunJACkc",
-          "published_iso": "2026-09-01T09:04:56Z",
-          "published_lt": "2026-09-01 09:04 UTC",
-          "summary": "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.ai/papers 📝 GLM 5.3 Flash: https://z.ai/blog/glm-5.3-flash Šaltiniai: https://x.com/louszbd/status/2092694163104113016 https://x.com/semianalysis_/status/2092623833630998556 https://x.com/skalskip92/status/2092748209802154201 https://x.com/louszbd/s",
-          "source": "Two Minute Papers",
-          "source_image_url": "https://i4.ytimg.com/vi/w9RDunJACkc/hqdefault.jpg",
-          "image_url": "generated-images/2026-09-01-01-glm-5-3-galingas-ai-tampa-beveik-nemokamas.svg",
-          "kind": "video",
-          "video_id": "w9RDunJACkc",
-          "bullets_lt": [
-            "❤️ Patikrinkite Lambda čia ir prisiregistruokite prie jų GPU debesies: https://lambda.ai/papers 📝 GLM 5.3 Flash: https://z.ai/blog/glm-5.3-flash Šaltiniai: https://x.com/louszbd/status/2092694163104113016 https://x.com/semianalysis_/status/2092623833630998556 https://x.com/skalskip92/status/2092748209802154201 https://x.com/louszbd/s.",
-            "Veikimo budas: Panasu, kad skirta lokaliam paleidimui."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad skirta lokaliam paleidimui.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=w9RDunJACkc",
-            "try_url": "https://www.youtube.com/watch?v=w9RDunJACkc"
-          }
-        },
-        {
-          "title": "„Gradium AI“ išleido naują numatytąjį TTS modelį: 81,0 % kietojo atvejo perdavimo dažnis, esant 216 ms, laikas iki pirmo garso",
-          "link": "https://www.marktechpost.com/2026/08/31/gradium-ai-releases-new-default-tts-model-81-0-hard-case-pass-rate-at-216-ms-time-to-first-audio/",
-          "published_iso": "2026-09-01T03:39:05Z",
-          "published_lt": "2026-09-01 03:39 UTC",
-          "summary": "Greitis ir tikslumas paprastai traukia vienas kitą keičiant tekstą į kalbą. Naujasis numatytasis „Gradium AI“ modelis praneša apie 81,0 % žmogaus įvertintą 500 sunkių sakinių penkiomis kalbomis išlaikymo koeficientą, 216 ms P50 laikas iki pirmojo garso įrašo „Coval“. Vertinimo rinkinys yra atidarytas Hugging Face pagal CC BY 4.0.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-02-gradium-ai-isleido-nauja-numatytaji-tts-modeli-81-0-kiet.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Greitis ir tikslumas paprastai traukia vienas kitą keičiant tekstą į kalbą.",
-            "Naujasis numatytasis „Gradium AI“ modelis praneša apie 81,0 % žmogaus įvertintą 500 sunkių sakinių penkiomis kalbomis išlaikymo koeficientą, 216 ms P50 laikas iki pirmojo garso įrašo „Coval“.",
-            "Vertinimo rinkinys yra atidarytas Hugging Face pagal CC BY 4.0.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/31/gradium-ai-releases-new-default-tts-model-81-0-hard-case-pass-rate-at-216-ms-time-to-first-audio/",
-            "try_url": "https://www.marktechpost.com/2026/08/31/gradium-ai-releases-new-default-tts-model-81-0-hard-case-pass-rate-at-216-ms-time-to-first-audio/"
-          }
-        },
-        {
-          "title": "Keenable AI atvirojo kodo NEEDLE: tiesioginės paieškos etalonas, kuris kiekvieną valandą atkuria užklausų rinkinį",
-          "link": "https://www.marktechpost.com/2026/08/31/keenable-ai-open-sources-needle-a-live-search-benchmark-that-rebuilds-its-query-set-every-hour/",
-          "published_iso": "2026-08-31T23:43:26Z",
-          "published_lt": "2026-08-31 23:43 UTC",
-          "summary": "Kaip palyginti žiniatinklio paieškos API, kai bandomas dalykas gali nuskaityti atsakymo raktą? Paieškos agentas turi gavimo įrankį. Jei auksinės etiketės yra viešame duomenų rinkinyje, agentas gali jas atsisiųsti tarpinio įvertinimo metu ir visiškai praleisti gavimą.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-03-keenable-ai-atvirojo-kodo-needle-tiesiogines-paieskos-et.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Kaip palyginti žiniatinklio paieškos API, kai bandomas dalykas gali nuskaityti atsakymo raktą?",
-            "Paieškos agentas turi gavimo įrankį.",
-            "Jei auksinės etiketės yra viešame duomenų rinkinyje, agentas gali jas atsisiųsti tarpinio įvertinimo metu ir visiškai praleisti gavimą.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/31/keenable-ai-open-sources-needle-a-live-search-benchmark-that-rebuilds-its-query-set-every-hour/",
-            "try_url": "https://www.marktechpost.com/2026/08/31/keenable-ai-open-sources-needle-a-live-search-benchmark-that-rebuilds-its-query-set-every-hour/"
-          }
-        },
-        {
-          "title": "„Google AI“ išleido TimesFM-3: 330M parametrų nulinio kadro pagrindo modelis, skirtas daugiamatėms laiko eilėms prognozuoti",
-          "link": "https://www.marktechpost.com/2026/08/31/google-ai-releases-timesfm-3-a-330m-parameter-zero-shot-foundation-model-for-multivariate-time-series-forecasting/",
-          "published_iso": "2026-08-31T21:20:16Z",
-          "published_lt": "2026-08-31 21:20 UTC",
-          "summary": "„Google Research“ išleido „TimesFM-3“ – 330 mln. parametrų laiko eilučių pagrindo modelį, kuris prognozuoja kelias susijusias eilutes vienu į priekį.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-04-google-ai-isleido-timesfm-3-330m-parametru-nulinio-kadro.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Google Research“ išleido „TimesFM-3“ – 330 mln.",
-            "parametrų laiko eilučių pagrindo modelį, kuris prognozuoja kelias susijusias eilutes vienu į priekį."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/31/google-ai-releases-timesfm-3-a-330m-parameter-zero-shot-foundation-model-for-multivariate-time-series-forecasting/",
-            "try_url": "https://www.marktechpost.com/2026/08/31/google-ai-releases-timesfm-3-a-330m-parameter-zero-shot-foundation-model-for-multivariate-time-series-forecasting/"
-          }
-        },
-        {
-          "title": "„OpenClaw“ išleido „OpenClaw 2.0“: vadovaujamas modelio sąranka, 575 ms valdymo vartotojo sąsajos paleidimas ir viena patikimumo riba kiekvienam šliuzui",
-          "link": "https://www.marktechpost.com/2026/08/30/openclaw-releases-openclaw-2-0-guided-model-setup-575-ms-control-ui-startup-and-one-trust-boundary-per-gateway/",
-          "published_iso": "2026-08-31T05:04:10Z",
-          "published_lt": "2026-08-31 05:04 UTC",
-          "summary": "„OpenClaw Foundation“ išleido v2026.8.1, kurią projektas vadina „OpenClaw 2.0“: 933 bendradarbiai, 569 pirmą kartą dirbantys asmenys ir daugiau nei 16 000 užklausų, ty maždaug pusė visų viešųjų ryšių, kada nors sujungtų į atpirkimo sandorį. Dabar sąranka pakartotinai naudoja esamas prenumeratas, API raktus ir vietinius modelius.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-05-openclaw-isleido-openclaw-2-0-vadovaujamas-modelio-saran.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„OpenClaw Foundation“ išleido v2026.8.1, kurią projektas vadina „OpenClaw 2.0“: 933 bendradarbiai, 569 pirmą kartą dirbantys asmenys ir daugiau nei 16 000 užklausų, ty maždaug pusė visų viešųjų ryšių, kada nors sujungtų į atpirkimo sandorį.",
-            "Dabar sąranka pakartotinai naudoja esamas prenumeratas, API raktus ir vietinius modelius.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/30/openclaw-releases-openclaw-2-0-guided-model-setup-575-ms-control-ui-startup-and-one-trust-boundary-per-gateway/",
-            "try_url": "https://www.marktechpost.com/2026/08/30/openclaw-releases-openclaw-2-0-guided-model-setup-575-ms-control-ui-startup-and-one-trust-boundary-per-gateway/"
-          }
-        },
-        {
-          "title": "Mažiausios delsos išvadų API, skirtos balso ir realiojo laiko agentams: laikas iki pirmojo prieigos rakto TTFT – pirmasis etalonas",
-          "link": "https://www.marktechpost.com/2026/08/30/lowest-latency-inference-apis-for-voice-and-realtime-agents-a-time-to-first-token-ttft-first-benchmark/",
-          "published_iso": "2026-08-30T21:24:38Z",
-          "published_lt": "2026-08-30 21:24 UTC",
-          "summary": "Balso agentai sugenda dėl delsos daug anksčiau nei dėl žvalgybos. Laikas iki pirmojo prieigos rakto yra metrika, kurią dauguma komandų naudoja pasirinkdamos išvados API, ir tai yra tinkamas pradžios ir netinkamas sustojimo taškas.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-06-maziausios-delsos-isvadu-api-skirtos-balso-ir-realiojo-l.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Balso agentai sugenda dėl delsos daug anksčiau nei dėl žvalgybos.",
-            "Laikas iki pirmojo prieigos rakto yra metrika, kurią dauguma komandų naudoja pasirinkdamos išvados API, ir tai yra tinkamas pradžios ir netinkamas sustojimo taškas.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/30/lowest-latency-inference-apis-for-voice-and-realtime-agents-a-time-to-first-token-ttft-first-benchmark/",
-            "try_url": "https://www.marktechpost.com/2026/08/30/lowest-latency-inference-apis-for-voice-and-realtime-agents-a-time-to-first-token-ttft-first-benchmark/"
-          }
-        },
-        {
-          "title": "„Google AI“ pristato „EnvHarness“: programuojamą sluoksnį, kuris statines agentų aplinkas paverčia prisitaikančiais mokymo pasauliais",
-          "link": "https://www.marktechpost.com/2026/08/30/google-ai-introduces-envharness-a-programmable-layer-that-turns-static-agent-environments-into-adaptive-training-worlds/",
-          "published_iso": "2026-08-30T20:23:46Z",
-          "published_lt": "2026-08-30 20:23 UTC",
-          "summary": "„Google Cloud AI Research“ kartu su Vašingtono universitetu Sent Luise ir UNC Chapel Hill išleido „EnvHarness“, „Apache-2.0“ sluoksnį, kuris statinį agento etaloną paverčia tokiu, kuris prisitaiko prie politikos mokymo.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-07-google-ai-pristato-envharness-programuojama-sluoksni-kur.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Google Cloud AI Research“ kartu su Vašingtono universitetu Sent Luise ir UNC Chapel Hill išleido „EnvHarness“, „Apache-2.0“ sluoksnį, kuris statinį agento etaloną paverčia tokiu, kuris prisitaiko prie politikos mokymo.",
-            "Veikimo budas: Panasu, kad veikia online (naršyklė/API)."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Panasu, kad veikia online (naršyklė/API).",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/30/google-ai-introduces-envharness-a-programmable-layer-that-turns-static-agent-environments-into-adaptive-training-worlds/",
-            "try_url": "https://www.marktechpost.com/2026/08/30/google-ai-introduces-envharness-a-programmable-layer-that-turns-static-agent-environments-into-adaptive-training-worlds/"
-          }
-        },
-        {
-          "title": "Anthropic atidaro modelio aparatinės įrangos standarto (MHS) tyrimo peržiūrą: bendra AI agentų specifikacija, skirta saugiai valdyti fizinius įrenginius",
-          "link": "https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/",
-          "published_iso": "2026-08-30T06:12:21Z",
-          "published_lt": "2026-08-30 06:12 UTC",
-          "summary": "„Anthropic“ atidarė „Model Hardware Standard“ (MHS), bendros tvarkyklės specifikacijos, leidžiančios dirbtinio intelekto agentams atrasti ir saugiai valdyti fizinius įrenginius, tyrimo peržiūrą.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-08-anthropic-atidaro-modelio-aparatines-irangos-standarto-m.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Anthropic“ atidarė „Model Hardware Standard“ (MHS), bendros tvarkyklės specifikacijos, leidžiančios dirbtinio intelekto agentams atrasti ir saugiai valdyti fizinius įrenginius, tyrimo peržiūrą."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/anthropic-opens-a-research-preview-of-the-model-hardware-standard-mhs-a-shared-specification-for-ai-agents-to-safely-operate-physical-devices/"
-          }
-        },
-        {
-          "title": "„Ox Alpha“ atskleidimas, „Minimax“ realiuoju laiku, „Qwen Next“, „Hy4“, robotų olimpinės žaidynės: AI NAUJIENOS",
-          "link": "https://www.youtube.com/watch?v=4wjHNgMLeyY",
-          "published_iso": "2026-08-30T03:30:59Z",
-          "published_lt": "2026-08-30 03:30 UTC",
-          "summary": "DIDELĖS AI NAUJIENOS: GLM 5.3 Flash, Qwen 3.8 Flash Next, Minimax FastH3, Hy4 #ai #ainews #aitools #aivideo #agi Ačiū mūsų rėmėjui Luma.",
-          "source": "AI Search",
-          "source_image_url": "https://i1.ytimg.com/vi/4wjHNgMLeyY/hqdefault.jpg",
-          "image_url": "generated-images/2026-09-01-09-ox-alpha-atskleidimas-minimax-realiuoju-laiku-qwen-next-.svg",
-          "kind": "video",
-          "video_id": "4wjHNgMLeyY",
-          "bullets_lt": [
-            "DIDELĖS AI NAUJIENOS: GLM 5.3 Flash, Qwen 3.8 Flash Next, Minimax FastH3, Hy4 #ai #ainews #aitools #aivideo #agi Ačiū mūsų rėmėjui Luma."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.youtube.com/watch?v=4wjHNgMLeyY",
-            "try_url": "https://www.youtube.com/watch?v=4wjHNgMLeyY"
-          }
-        },
-        {
-          "title": "Susipažinkite su „Code-as-World“: agento kilpa, kuri perrašo tikrus vaizdo įrašus į vykdomas MuJoCo fizikos programas",
-          "link": "https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/",
-          "published_iso": "2026-08-30T01:35:02Z",
-          "published_lt": "2026-08-30 01:35 UTC",
-          "summary": "„Code-as-World“ atkuria redaguojamą „MuJoCo“ scenos kodą iš tikro vaizdo įrašo, tada naudoja tuos patikrintus pasaulius fiziniam mąstymui lavinti. Įrašas Susipažinkite su „Kodas kaip pasaulis“: agentų ciklas, perrašantis tikrus vaizdo įrašus į vykdomas MuJoCo fizikos programas, pirmą kartą pasirodė MarkTechPost.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-10-susipazinkite-su-code-as-world-agento-kilpa-kuri-perraso.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "„Code-as-World“ atkuria redaguojamą „MuJoCo“ scenos kodą iš tikro vaizdo įrašo, tada naudoja tuos patikrintus pasaulius fiziniam mąstymui lavinti.",
-            "Įrašas Susipažinkite su „Kodas kaip pasaulis“: agentų ciklas, perrašantis tikrus vaizdo įrašus į vykdomas MuJoCo fizikos programas, pirmą kartą pasirodė MarkTechPost."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/mirros-code-as-world-executable-world-representations/"
-          }
-        },
-        {
-          "title": "Sukurkite individualizuotą paketinio ansamblio orų prognozę naudodami NVIDIA Earth2Studio",
-          "link": "https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/",
-          "published_iso": "2026-08-29T18:57:26Z",
-          "published_lt": "2026-08-29 18:57 UTC",
-          "summary": "Šioje mokymo programoje su NVIDIA Earth2Studio sukuriame ansamblinę orų prognozavimo darbo eigą. Įdiegiame reikiamus „Earth2Studio“ komponentus išsaugodami „Colab“ esamą „PyTorch“ aplinką su CUDA, įkeliame FCN prognozinį modelį ir iš GFS gauname pradines atmosferos sąlygas.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-11-sukurkite-individualizuota-paketinio-ansamblio-oru-progn.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Šioje mokymo programoje su NVIDIA Earth2Studio sukuriame ansamblinę orų prognozavimo darbo eigą.",
-            "Įdiegiame reikiamus „Earth2Studio“ komponentus išsaugodami „Colab“ esamą „PyTorch“ aplinką su CUDA, įkeliame FCN prognozinį modelį ir iš GFS gauname pradines atmosferos sąlygas."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Aptikta: CUDA",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/building-custom-batched-ensemble-weather-forecasting-with-nvidia-earth2studio/"
-          }
-        },
-        {
-          "title": "„Google AI“ išleido „Gemini Omni 1.1 Flash“: 40 sekundžių scenos pratęsimas, pirmojo / paskutinio kadro valdymas ir 4K padidinimas",
-          "link": "https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/",
-          "published_iso": "2026-08-29T14:30:44Z",
-          "published_lt": "2026-08-29 14:30 UTC",
-          "summary": "Mes žiūrime į „Gemini Omni 1.1 Flash“, „Google“ gamybinį atnaujinimą, skirtą vietiniam daugiarūšio vaizdo įrašų generavimo ir redagavimo modeliui.",
-          "source": "MarkTechPost",
-          "source_image_url": "",
-          "image_url": "generated-images/2026-09-01-12-google-ai-isleido-gemini-omni-1-1-flash-40-sekundziu-sce.svg",
-          "kind": "article",
-          "video_id": "",
-          "bullets_lt": [
-            "Mes žiūrime į „Gemini Omni 1.1 Flash“, „Google“ gamybinį atnaujinimą, skirtą vietiniam daugiarūšio vaizdo įrašų generavimo ir redagavimo modeliui."
-          ],
-          "practical": {
-            "kaina": "Neaptikta siame saltinyje.",
-            "kainos_detales": "Neaptikta siame saltinyje.",
-            "veikimo_budas": "Neaptikta siame saltinyje.",
-            "online_limitai": "Neaptikta siame saltinyje.",
-            "lokalus_reikalavimai": "Neaptikta siame saltinyje.",
-            "prieinamumas": "Neaptikta siame saltinyje.",
-            "kur_isbandyti": "Galima tikrinti cia: https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/",
-            "try_url": "https://www.marktechpost.com/2026/08/29/google-ai-releases-gemini-omni-1-1-flash-40-second-scene-extension-first-last-frame-control-and-4k-upscaling/"
           }
         }
       ]
